@@ -143,6 +143,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid #526c91; outline-offs
 .award-list-compact { border-top: 1px solid var(--line); }
 .award-row { display: grid; grid-template-columns: 100px 1fr auto; gap: 20px; align-items: center; padding: 22px 4px; border-bottom: 1px solid var(--line); transition: padding .25s ease, background .25s ease; }.award-row:hover { padding-right: 12px; padding-left: 12px; background: #fafafa; }
 .award-row > span { color: #9999a0; font-size: 9px; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }.award-row h4 { margin: 0 0 5px; font-size: 17px; letter-spacing: -.025em; }.award-row p { margin: 0; color: var(--muted); font-size: 12px; }
+.language-privacy-note { margin-top: 16px; color: #86868b; font-size: 11px; line-height: 1.6; }
 .privacy-note { margin: 34px 0 0; padding-top: 16px; border-top: 1px solid var(--line); color: #86868b; font-size: 10px; line-height: 1.5; white-space: nowrap; }.privacy-note strong { color: #515154; }
 
 .section-dark { overflow: hidden; background: #1d1d1f; color: white; }
@@ -190,6 +191,10 @@ html[lang="ja"] .lang-ja { display: revert !important; }
 .case-section ul { display: grid; gap: 10px; margin: 0; padding-left: 20px; }
 .case-callout { margin-top: 22px; padding: 22px; border: 1px solid var(--line); border-radius: var(--radius-md); background: #fafafa; }
 .case-callout strong { display: block; margin-bottom: 8px; color: #1d1d1f; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.case-evidence-list { display: grid; gap: 10px; margin-top: 14px; }
+.case-evidence-list a { width: fit-content; }
+html[lang="ja"] .case-callout strong.lang-ja { display: block !important; }
+html[lang="ja"] .case-evidence-list a.lang-ja { display: inline-flex !important; }
 .case-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 36px; }
 
 @media (max-width: 900px) {
