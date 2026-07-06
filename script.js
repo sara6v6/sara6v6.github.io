@@ -20,7 +20,7 @@ const translations = {
     a1Title: "全国二等賞", a1Org: "中国大学生コンピュータデザインコンテスト", a1Related: "生物趣味課堂", a2Title: "一等賞", a2Org: "未来教師 教育技能コンテスト", a2Related: "情報技術を活用した授業設計", a3Title: "二等賞", a3Org: "上海市大学生コンピュータ応用能力コンテスト", a3Related: "生物趣味課堂", a4Title: "修了証書", a4Org: "学生研究プロジェクト · 上海師範大学", a4Related: "高齢者向けスマートデバイス・デジタルリテラシー講座", a5Title: "優秀卒業生", a6Title: "専門一等奨学金", a7Title: "三等専門奨学金", a7Org: "上海師範大学 · 2021–2022、2022–2023", university: "上海師範大学", japaneseProficiency: "日本語能力試験", englishProficiency: "英語能力資格", jlptPassed: "合格", jlptDetails: "総合得点：115/180 · 言語知識 50 · 読解 25 · 聴解 40 · 受験日：2023年12月", toeflDetails: "Reading 18 · Listening 22 · Speaking 22 · Writing 20 · 受験日：2025年12月", languagePrivacy: "TOEFLおよびJLPTの原本画像は公開していません。必要に応じて提示可能です。", a8Title: "省級三等賞", a8Org: "全国大学生英語作文コンテスト", a9Title: "三等賞", a9Org: "「人民中国杯」国際日本語翻訳コンテスト",
     representativeEvidenceTitle: "公開用証明資料", representativeEvidenceBody: "公開用の証明書画像では個人情報をマスキングしています。必要に応じて原本を提示可能です。", evidenceProjectGroup: "プロジェクト関連エビデンス", evidenceAcademicGroup: "学業表彰", evidenceLanguageGroup: "語学・コミュニケーション", evidenceChinaDesign: "中国大学生コンピュータデザインコンテスト — 全国二等賞", evidenceShanghaiComputer: "上海市大学生コンピュータ応用能力コンテスト — 二等賞", evidenceStudentResearch: "学生研究プロジェクト結項証明書", evidenceOutstandingGraduate: "優秀卒業生", evidenceFirstScholarship: "専門一等奨学金", evidenceEnglishWriting: "全国大学生英語作文コンテスト — 省級三等賞", evidencePeoplesChina: "「人民中国杯」国際日本語翻訳コンテスト — 三等賞",
     privacyLabel: "プライバシーに関する注記：", privacyBody: "公開用の証明書画像では個人情報をマスキングしています。必要に応じて原本を提示可能です。",
-    linksEyebrow: "出願資料", linksTitle: "審査資料への入口。", linksIntro: "学術審査のために整理した文書、コードリポジトリ、公開プロトタイプ、個人情報をマスキングしたエビデンス資料です。", cv: "履歴書 / CV", cvStatus: "公開用アカデミックCV · 公開中", githubMaterials: "コードリポジトリと公開プロトタイプ", evidenceMaterials: "証明資料", evidenceMaterialsBody: "代表的な公開用証明書とエビデンス資料", portfolio: "ポートフォリオ", reserved: "追加予定", available: "公開中", codeRepos: "コードとリポジトリ", videoDemos: "映像デモ", certificates: "証明書",
+    linksEyebrow: "出願資料", linksTitle: "審査資料への入口。", linksIntro: "学術審査のために整理した文書、コードリポジトリ、公開プロトタイプ、個人情報をマスキングしたエビデンス資料です。", cv: "履歴書", cvStatus: "公開用アカデミックCV", githubMaterials: "コードリポジトリと公開プロトタイプ", evidenceMaterials: "証明資料", evidenceMaterialsBody: "代表的な公開用証明書とエビデンス資料", portfolio: "ポートフォリオ", reserved: "追加予定", available: "公開中", codeRepos: "コードとリポジトリ", videoDemos: "映像デモ", certificates: "証明書",
     contactEyebrow: "連絡先", contactTitle: "仮想身体が人間の経験をどのように拡張するのかを探究したい。", contactBody: "VR拡張、身体化インタラクション、人間中心の没入型システムに関する大学院研究に取り組みたいと考えています。",
     footerPortfolio: "研究・デザイン ポートフォリオ", backTop: "ページ上部へ ↑", toast: "公開資料を追加予定です。"
   }
@@ -33,9 +33,16 @@ const toast = document.querySelector(".toast");
 const backToTop = document.querySelector(".back-to-top");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const englishText = {};
+const isIndexPage = /(^|\/)(index\.html)?$/.test(window.location.pathname);
+const navigationEntry = performance.getEntriesByType("navigation")[0];
+const isReload = navigationEntry?.type === "reload";
 
 if ("scrollRestoration" in history) {
   history.scrollRestoration = "manual";
+}
+
+if (isIndexPage && isReload && window.location.hash) {
+  history.replaceState(null, "", window.location.pathname + window.location.search);
 }
 
 window.addEventListener("load", () => {

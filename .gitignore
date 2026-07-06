@@ -156,3 +156,6 @@ vite.config.ts.timestamp-*
 # Temporary files
 *.tmp
 *.temp
+
+# Private source media and documents
+private_source/
