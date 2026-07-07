@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1300" viewBox="0 0 1800 1300">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L8,3 z" fill="#6e6e73"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="70" y="92" font-size="44" font-weight="700" fill="#1d1d1f" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Design-Based Research Workflow</text>
+<line x1="70" y1="122" x2="1730" y2="122" stroke="#d2d2d7" stroke-width="1.5"/>
+<rect x="70" y="170" width="490" height="610" rx="22" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="1.4"/>
+<text x="98" y="224" font-size="22" font-weight="700" fill="#294d7a" text-anchor="start" font-family="Arial, Helvetica, sans-serif">STAGE 1</text>
+<text x="98" y="262" font-size="31" font-weight="700" fill="#1d1d1f" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Preparation</text>
+<line x1="98" y1="276" x2="532" y2="276" stroke="#d8d8dd" stroke-width="1"/>
+<text x="98" y="336" font-size="22" font-weight="700" fill="#51545c" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Activities</text>
+<rect x="98" y="346" width="434" height="64" rx="13" fill="#ffffff" stroke="#c9c9cf" stroke-width="1.2"/>
+<text x="315.0" y="385.6666666666667" font-size="23" font-weight="400" fill="#32343a" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Literature review</text>
+<rect x="98" y="424" width="434" height="64" rx="13" fill="#ffffff" stroke="#c9c9cf" stroke-width="1.2"/>
+<text x="315.0" y="463.6666666666667" font-size="23" font-weight="400" fill="#32343a" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Learner needs analysis</text>
+<rect x="98" y="502" width="434" height="64" rx="13" fill="#ffffff" stroke="#c9c9cf" stroke-width="1.2"/>
+<text x="315.0" y="541.6666666666666" font-size="23" font-weight="400" fill="#32343a" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Course design</text>
+<text x="98" y="622" font-size="22" font-weight="700" fill="#51545c" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Methods</text>
+<rect x="98" y="634" width="434" height="60" rx="12" fill="#ffffff" stroke="#d2d2d7" stroke-width="1.2"/>
+<text x="315.0" y="671.3333333333334" font-size="22" font-weight="400" fill="#51545c" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Review of prior work</text>
+<rect x="98" y="708" width="434" height="60" rx="12" fill="#ffffff" stroke="#d2d2d7" stroke-width="1.2"/>
+<text x="315.0" y="745.3333333333334" font-size="22" font-weight="400" fill="#51545c" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Preliminary data analysis</text>
+<rect x="655" y="170" width="490" height="610" rx="22" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="1.4"/>
+<text x="683" y="224" font-size="22" font-weight="700" fill="#294d7a" text-anchor="start" font-family="Arial, Helvetica, sans-serif">STAGE 2</text>
+<text x="683" y="262" font-size="31" font-weight="700" fill="#1d1d1f" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Implementation</text>
+<line x1="683" y1="276" x2="1117" y2="276" stroke="#d8d8dd" stroke-width="1"/>
+<text x="683" y="336" font-size="22" font-weight="700" fill="#51545c" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Activities</text>
+<rect x="683" y="346" width="434" height="64" rx="13" fill="#ffffff" stroke="#c9c9cf" stroke-width="1.2"/>
+<text x="900.0" y="372.3266666666667" font-size="23" font-weight="400" fill="#32343a" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Produce and distribute course video content</text>
+<text x="900.0" y="399.0066666666667" font-size="23" font-weight="400" fill="#32343a" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">via online platform</text>
+<rect x="683" y="424" width="434" height="64" rx="13" fill="#ffffff" stroke="#c9c9cf" stroke-width="1.2"/>
+<text x="900.0" y="450.3266666666667" font-size="23" font-weight="400" fill="#32343a" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Administer learning-effect surveys online</text>
+<text x="900.0" y="477.0066666666667" font-size="23" font-weight="400" fill="#32343a" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">and offline</text>
+<rect x="683" y="502" width="434" height="64" rx="13" fill="#ffffff" stroke="#c9c9cf" stroke-width="1.2"/>
+<text x="900.0" y="541.6666666666666" font-size="23" font-weight="400" fill="#32343a" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Revise course materials through iteration</text>
+<text x="683" y="622" font-size="22" font-weight="700" fill="#51545c" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Methods</text>
+<rect x="683" y="634" width="434" height="60" rx="12" fill="#ffffff" stroke="#d2d2d7" stroke-width="1.2"/>
+<text x="900.0" y="671.3333333333334" font-size="22" font-weight="400" fill="#51545c" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Questionnaire survey</text>
+<rect x="683" y="708" width="434" height="60" rx="12" fill="#ffffff" stroke="#d2d2d7" stroke-width="1.2"/>
+<text x="900.0" y="745.3333333333334" font-size="22" font-weight="400" fill="#51545c" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Design-Based Research</text>
+<rect x="1240" y="170" width="490" height="610" rx="22" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="1.4"/>
+<text x="1268" y="224" font-size="22" font-weight="700" fill="#294d7a" text-anchor="start" font-family="Arial, Helvetica, sans-serif">STAGE 3</text>
+<text x="1268" y="262" font-size="31" font-weight="700" fill="#1d1d1f" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Evaluation and Refinement</text>
+<line x1="1268" y1="276" x2="1702" y2="276" stroke="#d8d8dd" stroke-width="1"/>
+<text x="1268" y="336" font-size="22" font-weight="700" fill="#51545c" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Activities</text>
+<rect x="1268" y="346" width="434" height="64" rx="13" fill="#ffffff" stroke="#c9c9cf" stroke-width="1.2"/>
+<text x="1485.0" y="385.6666666666667" font-size="23" font-weight="400" fill="#32343a" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Analyze questionnaire data</text>
+<rect x="1268" y="424" width="434" height="64" rx="13" fill="#ffffff" stroke="#c9c9cf" stroke-width="1.2"/>
+<text x="1485.0" y="463.6666666666667" font-size="23" font-weight="400" fill="#32343a" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Analyze interview feedback</text>
+<rect x="1268" y="502" width="434" height="64" rx="13" fill="#ffffff" stroke="#c9c9cf" stroke-width="1.2"/>
+<text x="1485.0" y="541.6666666666666" font-size="23" font-weight="400" fill="#32343a" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Prepare final project report</text>
+<text x="1268" y="622" font-size="22" font-weight="700" fill="#51545c" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Methods</text>
+<rect x="1268" y="634" width="434" height="60" rx="12" fill="#ffffff" stroke="#d2d2d7" stroke-width="1.2"/>
+<text x="1485.0" y="671.3333333333334" font-size="22" font-weight="400" fill="#51545c" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Focus-group interview</text>
+<rect x="1268" y="708" width="434" height="60" rx="12" fill="#ffffff" stroke="#d2d2d7" stroke-width="1.2"/>
+<text x="1485.0" y="745.3333333333334" font-size="22" font-weight="400" fill="#51545c" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Descriptive and statistical analysis</text>
+<path d="M 575,475 L 635,475" fill="none" stroke="#6e6e73" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M 1160,475 L 1220,475" fill="none" stroke="#6e6e73" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M 315,780 L 315,835" fill="none" stroke="#6e6e73" stroke-width="1.4"/>
+<path d="M 900,780 L 900,835" fill="none" stroke="#6e6e73" stroke-width="1.4"/>
+<path d="M 1485,780 L 1485,835" fill="none" stroke="#6e6e73" stroke-width="1.4"/>
+<line x1="315" y1="835" x2="1485" y2="835" stroke="#6e6e73" stroke-width="1.4"/>
+<path d="M 900,835 L 900,872" fill="none" stroke="#6e6e73" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="585" y="885" width="630" height="95" rx="18" fill="#ffffff" stroke="#b8bbc2" stroke-width="1.5"/>
+<text x="900.0" y="918.3333333333334" font-size="19" font-weight="700" fill="#294d7a" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">FINAL OUTPUT</text>
+<text x="900.0" y="956.8333333333334" font-size="28" font-weight="700" fill="#1d1d1f" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Course development, evaluation, and summary</text>
+<path d="M 900,980 L 900,1022" fill="none" stroke="#6e6e73" stroke-width="1.6"/>
+<line x1="375" y1="1022" x2="1425" y2="1022" stroke="#6e6e73" stroke-width="1.5"/>
+<path d="M 375.0,1022 L 375.0,1048" fill="none" stroke="#6e6e73" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="190" y="1060" width="370" height="78" rx="16" fill="#fbfbfd" stroke="#c9c9cf" stroke-width="1.2"/>
+<text x="375.0" y="1106.3333333333333" font-size="22" font-weight="400" fill="#1d1d1f" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Learner learning situation</text>
+<path d="M 900.0,1022 L 900.0,1048" fill="none" stroke="#6e6e73" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="715" y="1060" width="370" height="78" rx="16" fill="#fbfbfd" stroke="#c9c9cf" stroke-width="1.2"/>
+<text x="900.0" y="1106.3333333333333" font-size="22" font-weight="400" fill="#1d1d1f" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Course iteration and optimization</text>
+<path d="M 1425.0,1022 L 1425.0,1048" fill="none" stroke="#6e6e73" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="1240" y="1060" width="370" height="78" rx="16" fill="#fbfbfd" stroke="#c9c9cf" stroke-width="1.2"/>
+<text x="1425.0" y="1093.5733333333333" font-size="22" font-weight="400" fill="#1d1d1f" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Skill development and teaching</text>
+<text x="1425.0" y="1119.0933333333332" font-size="22" font-weight="400" fill="#1d1d1f" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">mechanism improvement</text>
+<path d="M 375.0,1138 L 375.0,1176" fill="none" stroke="#6e6e73" stroke-width="1.5"/>
+<path d="M 900.0,1138 L 900.0,1176" fill="none" stroke="#6e6e73" stroke-width="1.5"/>
+<path d="M 1425.0,1138 L 1425.0,1176" fill="none" stroke="#6e6e73" stroke-width="1.5"/>
+<line x1="375" y1="1176" x2="1425" y2="1176" stroke="#6e6e73" stroke-width="1.5"/>
+<path d="M 900,1176 L 900,1198" fill="none" stroke="#6e6e73" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="585" y="1210" width="630" height="64" rx="18" fill="#f5f5f7" stroke="#a8abb2" stroke-width="1.4"/>
+<text x="900.0" y="1251.0" font-size="27" font-weight="700" fill="#1d1d1f" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Evidence-informed course refinement</text>
+</svg>
