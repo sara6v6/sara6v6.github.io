@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Methodological case study of research participation in teacher reflection text processing, annotation, and LLM-supported analysis.">
+  <meta name="theme-color" content="#f5f5f7">
+  <title>Teacher Reflection LLM Project | Xiala Dilimulati</title>
+  <link rel="stylesheet" href="../style.css?v=teacher-meta-grid">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="wordmark" href="../index.html#top" aria-label="Xiala Dilimulati home">Xiala Dilimulati</a>
+      <div class="nav-actions">
+        <div class="nav-links" id="nav-links">
+          <a href="../index.html#research" data-i18n="navResearch">Research</a>
+          <a href="../index.html#projects" data-i18n="navProjects">Projects</a>
+          <a href="../index.html#awards" data-i18n="navAwards">Awards</a>
+          <a href="../index.html#portfolio-links" data-i18n="navPortfolio">Portfolio</a>
+          <a href="../index.html#contact" data-i18n="navContact">Contact</a>
+        </div>
+        <div class="language-switch" role="group" aria-label="Language">
+          <button class="language-option active" type="button" data-language="en" aria-pressed="true">EN</button>
+          <span aria-hidden="true">/</span>
+          <button class="language-option" type="button" data-language="ja" aria-pressed="false">JP</button>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span class="sr-only" data-i18n="toggleNavigation">Toggle navigation</span>
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="case-main">
+    <section class="case-hero">
+      <div class="container">
+        <p class="case-kicker lang-en">Case Study / AI-supported educational text analysis</p>
+        <p class="case-kicker lang-ja">ケーススタディ / AI支援による教育テキスト分析</p>
+        <h1 class="case-title lang-en">Teacher Reflection LLM Project</h1>
+        <h1 class="case-title lang-ja">教師の振り返り発話を対象としたLLM研究プロジェクト</h1>
+        <p class="case-summary lang-en">A collaborative research participation project involving teacher reflection text processing, annotation, and analysis for AI-supported reflection research.</p>
+        <p class="case-summary lang-ja">教師の振り返りテキストの処理、アノテーション、分析に参加し、AI支援による省察研究の可能性を検討した共同研究プロジェクトです。</p>
+        <dl class="case-meta case-meta-balanced">
+          <div><dt><span class="lang-en">Institution</span><span class="lang-ja">所属・実施機関</span></dt><dd class="lang-en">Shanghai Normal University, School of Information and Mechanical-Electrical Engineering</dd><dd class="lang-ja">上海師範大学 情報・機電工程学院</dd></div>
+          <div><dt><span class="lang-en">Project context</span><span class="lang-ja">プロジェクト背景</span></dt><dd class="lang-en">Research initiative / Challenge Cup incubation project</dd><dd class="lang-ja">研究イニシアティブ / 「挑戦杯」インキュベーションプロジェクト</dd></div>
+          <div><dt><span class="lang-en">Project title</span><span class="lang-ja">プロジェクト名</span></dt><dd class="lang-en">Large Language Model for Evaluating Teacher Reflection Texts Based on Multi-Task Fusion</dd><dd class="lang-ja">マルチタスク融合に基づく教師の授業振り返り評価大規模言語モデル</dd></div>
+          <div><dt><span class="lang-en">Participation period</span><span class="lang-ja">参加期間</span></dt><dd class="lang-en">Dec 2023 – Apr 2024</dd><dd class="lang-ja">2023年12月 – 2024年4月</dd></div>
+          <div><dt><span class="lang-en">Research focus</span><span class="lang-ja">研究焦点</span></dt><dd class="lang-en">LLM-supported evaluation of teacher reflection texts</dd><dd class="lang-ja">教師の振り返りテキスト評価におけるLLM支援</dd></div>
+          <div><dt><span class="lang-en">Role</span><span class="lang-ja">担当</span></dt><dd class="lang-en">Research participation — text preprocessing, annotation support, coding support, consistency checking, and preliminary analysis</dd><dd class="lang-ja">研究参加 — テキスト前処理、アノテーション支援、コーディング支援、一貫性確認、予備的分析</dd></div>
+        </dl>
+        <p class="case-note lang-en">Original teacher reflection data and private research materials are not publicly released. This page presents a redacted methodological summary only.</p>
+        <p class="case-note lang-ja">教師の振り返り原文データおよび私的な研究資料は公開していません。本ページでは、個人情報に配慮した方法論的要約のみを提示しています。</p>
+        <div class="case-actions"><a class="button button-dark" href="../index.html#projects" data-i18n="backPortfolio">Back to Portfolio</a></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container case-layout">
+        <aside class="case-sidebar" aria-label="Case study sections">
+          <a href="#overview"><span class="lang-en">Overview</span><span class="lang-ja">概要</span></a>
+          <a href="#context"><span class="lang-en">Research Context</span><span class="lang-ja">研究背景</span></a>
+          <a href="#workflow"><span class="lang-en">Annotation Workflow</span><span class="lang-ja">アノテーション手順</span></a>
+          <a href="#method-evidence"><span class="lang-en">Methodological Evidence</span><span class="lang-ja">方法論的エビデンス</span></a>
+          <a href="#analysis"><span class="lang-en">AI-Supported Analysis</span><span class="lang-ja">AI支援分析</span></a>
+          <a href="#analysis-demo"><span class="lang-en">Analysis Demo</span><span class="lang-ja">分析例</span></a>
+          <a href="#contribution"><span class="lang-en">Contribution</span><span class="lang-ja">担当内容</span></a>
+          <a href="#skills"><span class="lang-en">Research Skills</span><span class="lang-ja">研究スキル</span></a>
+          <a href="#privacy"><span class="lang-en">Privacy and Limitations</span><span class="lang-ja">公開範囲と限界</span></a>
+          <a href="#reflection"><span class="lang-en">Reflection</span><span class="lang-ja">振り返り</span></a>
+        </aside>
+
+        <article class="case-content">
+          <section class="case-section" id="overview">
+            <h2 class="lang-en">Overview</h2><h2 class="lang-ja">概要</h2>
+            <p class="lang-en">This case study summarizes my participation in a collaborative research project on teacher reflection texts and LLM-supported analysis. The work focused on preparing reflection data for analysis, supporting annotation and coding, and considering how language models may assist educational reflection research without replacing human interpretation.</p>
+            <p class="lang-ja">本ケーススタディは、教師の振り返りテキストとLLM支援分析に関する共同研究への参加経験を要約したものです。振り返りデータを分析可能な形に整理し、アノテーションやコーディングを支援し、言語モデルが人間の解釈を置き換えるのではなく教育的省察研究を補助する可能性を検討しました。</p>
+            <p class="lang-en">This project was conducted as part of a research initiative at the School of Information and Mechanical-Electrical Engineering, Shanghai Normal University, focused on developing a large-language-model-based approach for evaluating teacher reflection texts. My participation centered on research support tasks, including text preprocessing, annotation organization, coding support, consistency checking, and preliminary analysis.</p>
+            <p class="lang-ja">本プロジェクトは、上海師範大学 情報・機電工程学院における、教師の振り返りテキスト評価を支援する大規模言語モデルに関する研究イニシアティブの一部として実施されました。私の参加は、テキスト前処理、アノテーション整理、コーディング支援、一貫性確認、予備的分析などの研究支援業務を中心とするものでした。</p>
+          </section>
+
+          <section class="case-section" id="context">
+            <h2 class="lang-en">Research Context</h2><h2 class="lang-ja">研究背景</h2>
+            <p class="lang-en">Teacher reflection is a qualitative research object that can reveal how educators notice classroom events, interpret learner behavior, and connect practice with pedagogical reasoning. Because reflection texts are context-dependent and ethically sensitive, AI-supported analysis must be treated as an assistive layer rather than an automatic judgement system.</p>
+            <p class="lang-ja">教師の省察は、授業中の出来事への気づき、学習者行動の解釈、実践と教育的判断の接続を読み取るための質的研究対象です。一方で、省察テキストは文脈依存性が高く倫理的配慮も必要であるため、AI支援分析は自動判定システムではなく、人間の解釈を補助する層として扱う必要があります。</p>
+          </section>
+
+          <section class="case-section" id="workflow">
+            <h2 class="lang-en">Data Processing and Annotation Workflow</h2><h2 class="lang-ja">データ処理とアノテーション手順</h2>
+            <p class="lang-en">The methodological workflow included text cleaning, format normalization, segmentation into analyzable units, annotation support, consistency checking, and organization of coded materials for later interpretation. The purpose was to make reflection texts easier to compare while preserving the interpretive role of human researchers.</p>
+            <p class="lang-ja">方法論的な作業には、テキストの整形、形式の統一、分析単位への分割、アノテーション支援、一貫性確認、コーディング済み資料の整理が含まれます。目的は、省察テキストを比較可能にしつつ、人間の研究者による解釈の役割を維持することでした。</p>
+            <p class="lang-en">Text preprocessing focused on making reflection materials analyzable while protecting privacy. Steps included removing teacher names and school identifiers, standardizing paragraph boundaries, splitting long reflections into analyzable reflection units, and flagging ambiguous segments for human review. This preprocessing stage helped ensure that later coding focused on pedagogical meaning rather than personally identifiable context.</p>
+            <p class="lang-ja">テキスト前処理では、プライバシーを保護しながら振り返り資料を分析可能な形に整理することを重視しました。教師名や学校を特定しうる情報の除去、段落境界の整理、長い振り返り文の分析単位への分割、判断が難しい箇所の人手確認対象としての記録などを行いました。この前処理により、後続のコーディングでは個人を特定しうる文脈ではなく、教育的意味に焦点を当てられるようにしました。</p>
+          </section>
+
+          <section class="case-section" id="method-evidence">
+            <h2 class="lang-en">Methodological evidence</h2><h2 class="lang-ja">方法論的エビデンス</h2>
+            <p class="lang-en">Because the original teacher reflection texts and private research materials cannot be publicly released, this page provides a privacy-safe methodological sample showing the kind of coding and analysis workflow used in the project. The sample structure is illustrative and does not reproduce original participant data.</p>
+            <p class="lang-ja">教師の振り返りテキストや非公開研究資料は公開できないため、本ページでは、プロジェクトで用いたコーディングと分析の流れを示す公開用の方法論的サンプルを提示しています。このサンプル構造は説明用であり、元の参加者データを再現するものではありません。</p>
+
+            <div class="method-workflow" aria-label="Teacher reflection analysis workflow">
+              <span class="lang-en">Raw reflection text</span><span class="lang-ja">振り返り原文</span>
+              <span class="workflow-arrow" aria-hidden="true">→</span>
+              <span class="lang-en">De-identification and cleaning</span><span class="lang-ja">匿名化と整形</span>
+              <span class="workflow-arrow" aria-hidden="true">→</span>
+              <span class="lang-en">Human coding / annotation</span><span class="lang-ja">人間によるコーディング / アノテーション</span>
+              <span class="workflow-arrow" aria-hidden="true">→</span>
+              <span class="lang-en">LLM-assisted pattern exploration</span><span class="lang-ja">LLM支援によるパターン探索</span>
+              <span class="workflow-arrow" aria-hidden="true">→</span>
+              <span class="lang-en">Human review and interpretation</span><span class="lang-ja">人間による確認と解釈</span>
+            </div>
+            <p class="method-note lang-en">LLM support is positioned as an analytical aid, not as a replacement for human qualitative judgment.</p>
+            <p class="method-note lang-ja">LLMは分析支援として位置づけられ、人間による質的判断を置き換えるものではありません。</p>
+
+            <div class="method-table-block">
+              <h3 class="lang-en">Example coding schema</h3><h3 class="lang-ja">コーディング枠組みの例</h3>
+              <p class="lang-en">Coding consistency was supported through repeated checking of selected segments. Previously coded reflection units were re-examined after an interval, and categorization decisions were compared against the coding criteria. When discrepancies appeared, the segment was re-read in context and the coding rule was clarified. This process helped reduce arbitrary labeling and strengthened the reliability of qualitative interpretation.</p>
+              <p class="lang-ja">コーディングの一貫性を高めるため、一部のセグメントを時間を置いて再確認しました。以前に分類した振り返り単位をコーディング基準と照合し、判断のずれが見られた場合には文脈を読み直し、分類基準を明確化しました。この過程により、恣意的なラベリングを避け、質的解釈の信頼性を高めることを目指しました。</p>
+              <div class="table-scroll">
+                <table class="method-table">
+                  <thead>
+                    <tr>
+                      <th><span class="lang-en">Dimension</span><span class="lang-ja">次元</span></th>
+                      <th><span class="lang-en">Coding focus</span><span class="lang-ja">コーディング焦点</span></th>
+                      <th><span class="lang-en">Example indicator</span><span class="lang-ja">指標例</span></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="lang-en">Teaching challenge</span><span class="lang-ja">授業上の課題</span></td>
+                      <td><span class="lang-en">Problems or difficulties noticed by the teacher.</span><span class="lang-ja">教師が気づいた問題や困難。</span></td>
+                      <td><span class="lang-en">Mentions of student misunderstanding, classroom management difficulty, or task-design problems.</span><span class="lang-ja">学習者の誤解、授業運営上の困難、課題設計上の問題への言及。</span></td>
+                    </tr>
+                    <tr>
+                      <td><span class="lang-en">Instructional response</span><span class="lang-ja">授業上の対応</span></td>
+                      <td><span class="lang-en">How the teacher adjusted or planned instruction.</span><span class="lang-ja">教師が授業をどのように調整・計画したか。</span></td>
+                      <td><span class="lang-en">Mentions of redesigning examples, changing explanation order, or adding scaffolding.</span><span class="lang-ja">例示の再設計、説明順序の変更、足場かけの追加への言及。</span></td>
+                    </tr>
+                    <tr>
+                      <td><span class="lang-en">Learner evidence</span><span class="lang-ja">学習者に関する根拠</span></td>
+                      <td><span class="lang-en">Observations about student behavior or learning outcomes.</span><span class="lang-ja">学習者の行動や学習成果に関する観察。</span></td>
+                      <td><span class="lang-en">Mentions of participation, questions, work quality, or misconceptions.</span><span class="lang-ja">参加状況、質問、成果物の質、誤概念への言及。</span></td>
+                    </tr>
+                    <tr>
+                      <td><span class="lang-en">Reflective depth</span><span class="lang-ja">省察の深さ</span></td>
+                      <td><span class="lang-en">Whether the reflection describes, explains, evaluates, or proposes improvement.</span><span class="lang-ja">省察が記述、説明、評価、改善提案のどこに位置づくか。</span></td>
+                      <td><span class="lang-en">Movement from simple description toward causal reasoning and future action.</span><span class="lang-ja">単純な記述から因果的な説明や今後の行動計画への移行。</span></td>
+                    </tr>
+                    <tr>
+                      <td><span class="lang-en">Emotion and attitude</span><span class="lang-ja">感情と態度</span></td>
+                      <td><span class="lang-en">Affective stance toward teaching, students, or self-improvement.</span><span class="lang-ja">授業、学習者、自己改善に対する感情的・態度的姿勢。</span></td>
+                      <td><span class="lang-en">Expressions of uncertainty, confidence, frustration, responsibility, or motivation.</span><span class="lang-ja">不確かさ、自信、困難感、責任感、意欲の表現。</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="method-note lang-en">This table is a public methodological template. It does not contain original teacher reflection excerpts.</p>
+              <p class="method-note lang-ja">この表は公開用の方法論的テンプレートであり、元の教師の振り返り本文は含んでいません。</p>
+            </div>
+
+            <div class="annotation-template">
+              <h3 class="lang-en">Privacy-safe annotation record template</h3><h3 class="lang-ja">公開用アノテーション記録テンプレート</h3>
+              <dl>
+                <div><dt>Record ID</dt><dd>T-000</dd></div>
+                <div><dt>Text status</dt><dd>De-identified / not publicly shown</dd></div>
+                <div><dt>Segment type</dt><dd>Reflection unit</dd></div>
+                <div><dt>Primary code</dt><dd>Instructional response</dd></div>
+                <div><dt>Secondary code</dt><dd>Learner evidence</dd></div>
+                <div><dt>Reflective level</dt><dd>Explanation / evaluation / improvement planning</dd></div>
+                <div><dt>Human review</dt><dd>Required</dd></div>
+                <div><dt>LLM support</dt><dd>Suggested categories only</dd></div>
+                <div><dt>Notes</dt><dd>Analyst checks context before interpretation</dd></div>
+              </dl>
+              <p class="method-note lang-en">This template shows the structure of the annotation workflow only; it is not a real participant record.</p>
+              <p class="method-note lang-ja">このテンプレートはアノテーション作業の構造のみを示すものであり、実際の参加者記録ではありません。</p>
+            </div>
+          </section>
+
+          <section class="case-section" id="analysis">
+            <h2 class="lang-en">AI-Supported Analysis Logic</h2><h2 class="lang-ja">AI支援分析の考え方</h2>
+            <p class="lang-en">In this project, LLMs were considered as possible tools for assisted categorization, pattern exploration, and reflection-theme comparison. Human review remained necessary for checking context, resolving ambiguous cases, and avoiding overinterpretation. This positioning helped me understand AI as a research instrument that requires methodological control.</p>
+            <p class="lang-ja">本プロジェクトでは、LLMを分類支援、パターン探索、省察テーマの比較を補助する道具として捉えました。文脈確認、曖昧な事例の判断、過度な解釈の回避には人間によるレビューが不可欠です。この位置づけを通じて、AIを方法論的な統制が必要な研究手段として理解しました。</p>
+            <p class="lang-en">LLM-assisted analysis was treated as a support process rather than an automatic coding decision. Prompts were designed to ask the model to suggest possible coding categories or reflection patterns for a de-identified text segment. Model outputs were treated as candidate labels only. Final interpretation required human review of the segment, comparison with the coding schema, and attention to educational context.</p>
+            <p class="lang-ja">LLM支援分析は、自動的なコーディング決定ではなく、分析を補助する過程として位置づけました。プロンプトでは、匿名化されたテキストセグメントに対して、可能なコーディングカテゴリや振り返りパターンの候補を提示させる形を想定しました。モデルの出力は候補ラベルとして扱い、最終的な解釈は、人間による文脈確認、コーディング枠組みとの照合、教育的文脈への配慮に基づいて行うものとしました。</p>
+          </section>
+
+          <section class="case-section" id="analysis-demo">
+            <h2 class="lang-en">Illustrative analysis demo</h2><h2 class="lang-ja">分析フレームワークの例</h2>
+            <p class="lang-en">The following example is a privacy-safe mock demonstration. It does not reproduce original teacher reflection data. It shows how a de-identified reflection segment could move through an LLM-assisted coding workflow.</p>
+            <p class="lang-ja">以下は公開用の模擬例であり、元の教師の振り返りデータを再現するものではありません。匿名化された振り返りセグメントが、LLM支援型のコーディング過程をどのように通過するかを示すものです。</p>
+
+            <div class="analysis-pipeline" aria-label="Illustrative LLM-supported coding pipeline">
+              <span class="lang-en">Mock segment</span><span class="lang-ja">模擬セグメント</span>
+              <span class="workflow-arrow" aria-hidden="true">→</span>
+              <span class="lang-en">Candidate labels</span><span class="lang-ja">候補ラベル</span>
+              <span class="workflow-arrow" aria-hidden="true">→</span>
+              <span class="lang-en">Human review</span><span class="lang-ja">人間による確認</span>
+              <span class="workflow-arrow" aria-hidden="true">→</span>
+              <span class="lang-en">Final codes</span><span class="lang-ja">最終コード</span>
+            </div>
+
+            <div class="analysis-demo-card">
+              <article>
+                <span class="demo-step">01</span>
+                <h3 class="lang-en">Mock input segment</h3><h3 class="lang-ja">模擬入力セグメント</h3>
+                <p class="demo-label lang-en">Mock example; not original project data.</p>
+                <p class="demo-label lang-ja">模擬例であり、元のプロジェクトデータではありません。</p>
+                <blockquote class="lang-en">“Students seemed confused when I changed the order of examples, and I am not sure whether the problem was my explanation or the task design itself.”</blockquote>
+                <blockquote class="lang-ja">「例の提示順を変えたところ、生徒が混乱しているように見えた。原因が自分の説明にあるのか、課題設計そのものにあるのか判断が難しい。」</blockquote>
+              </article>
+              <article>
+                <span class="demo-step">02</span>
+                <h3 class="lang-en">Prompt intention</h3><h3 class="lang-ja">プロンプト意図</h3>
+                <p class="lang-en">Ask the model to suggest possible coding categories based on the coding schema, while avoiding final judgment.</p>
+                <p class="lang-ja">コーディング枠組みに基づき、可能なカテゴリ候補を提示させる。ただし、最終判断は行わせない。</p>
+                <p class="prompt-summary lang-en">“Identify possible reflection-coding categories for this de-identified segment. Return candidate labels and a brief rationale. Do not make a final coding decision.”</p>
+                <p class="prompt-summary lang-ja">匿名化されたセグメントについて、候補カテゴリと簡潔な根拠を提示させる。最終的なコーディング判断は行わせない。</p>
+              </article>
+              <article>
+                <span class="demo-step">03</span>
+                <h3 class="lang-en">LLM-suggested candidate codes</h3><h3 class="lang-ja">LLMが提示する候補コード</h3>
+                <ul class="lang-en">
+                  <li>Teaching challenge</li>
+                  <li>Instructional response</li>
+                  <li>Reflective depth: explanation level</li>
+                </ul>
+                <ul class="lang-ja">
+                  <li>教学上の課題</li>
+                  <li>授業上の対応</li>
+                  <li>振り返りの深さ：説明レベル</li>
+                </ul>
+              </article>
+              <article>
+                <span class="demo-step">04</span>
+                <h3 class="lang-en">Human review</h3><h3 class="lang-ja">人間による確認</h3>
+                <p class="lang-en">The analyst checks the surrounding context and notes that the key issue is not only confusion, but the teacher’s attempt to reason about possible causes. The segment therefore requires a reflective-depth judgment in addition to topic coding.</p>
+                <p class="lang-ja">分析者は前後の文脈を確認し、重要なのは単なる混乱の記述だけでなく、教師が原因を推論しようとしている点であると判断する。そのため、トピック分類に加えて、振り返りの深さに関する判断が必要となる。</p>
+              </article>
+              <article>
+                <span class="demo-step">05</span>
+                <h3 class="lang-en">Final coding decision</h3><h3 class="lang-ja">最終コーディング判断</h3>
+                <p class="lang-en"><strong>Final codes:</strong> Teaching challenge; Instructional response; Reflective depth — explanation level.</p>
+                <p class="lang-ja"><strong>最終コード：</strong>教学上の課題、授業上の対応、振り返りの深さ — 説明レベル。</p>
+                <p class="lang-en"><strong>Decision note:</strong> LLM output is used as a candidate-label aid. The final interpretation depends on human review and the coding criteria.</p>
+                <p class="lang-ja"><strong>判断メモ：</strong>LLMの出力は候補ラベルの支援として扱い、最終的な解釈は人間による確認とコーディング基準に基づいて行う。</p>
+              </article>
+            </div>
+            <p class="method-note lang-en">This demonstration shows the methodological logic of the project: LLMs can help surface possible categories, but educational interpretation requires human review, transparent coding criteria, and awareness of classroom context.</p>
+            <p class="method-note lang-ja">この例は、プロジェクトの方法論的ロジックを示すものです。LLMは可能なカテゴリ候補を提示する支援にはなりますが、教育的解釈には、人間による確認、明確なコーディング基準、授業文脈への理解が必要です。</p>
+          </section>
+
+          <section class="case-section" id="contribution">
+            <h2 class="lang-en">My Contribution</h2><h2 class="lang-ja">担当内容</h2>
+            <p class="lang-en">My role was limited to research support rather than project leadership. I contributed to text preprocessing, annotation organization, coding support, consistency checking, preliminary analysis of teacher reflection materials, and human review of AI-suggested categories. Through this work, I learned how AI-supported analysis must be combined with human review, transparent coding criteria, and careful privacy protection.</p>
+            <p class="lang-ja">私の役割はプロジェクト全体の主導ではなく、研究支援に位置づけられるものでした。教師の振り返り資料に関するテキスト前処理、アノテーション整理、コーディング支援、一貫性確認、予備的分析、AIが提示したカテゴリ候補の人手確認に関わりました。この経験を通じて、AI支援分析には人間による確認、明確なコーディング基準、慎重なプライバシー保護が不可欠であることを学びました。</p>
+          </section>
+
+          <section class="case-section" id="skills">
+            <h2 class="lang-en">Research Skills Demonstrated</h2><h2 class="lang-ja">示された研究スキル</h2>
+            <ul class="case-list lang-en">
+              <li>Preparing qualitative educational text for structured analysis.</li>
+              <li>Supporting annotation and coding logic for reflection research.</li>
+              <li>Checking consistency across coded materials and analysis categories.</li>
+              <li>Understanding the limits of LLM-assisted interpretation in educational research.</li>
+              <li>Handling sensitive educational data with privacy-aware judgement.</li>
+            </ul>
+            <ul class="case-list lang-ja">
+              <li>教育に関する質的テキストを構造的分析に向けて整理する力。</li>
+              <li>省察研究におけるアノテーションとコーディングの考え方を支援する力。</li>
+              <li>コーディング済み資料と分析カテゴリの一貫性を確認する力。</li>
+              <li>教育研究におけるLLM支援解釈の限界を理解する力。</li>
+              <li>センシティブな教育データをプライバシーに配慮して扱う判断力。</li>
+            </ul>
+          </section>
+
+          <section class="case-section" id="privacy">
+            <h2 class="lang-en">Privacy and Limitations</h2><h2 class="lang-ja">公開範囲と限界</h2>
+            <p class="lang-en">This public page does not include original reflection texts, private research materials, dataset details, model outputs, evaluation metrics, or unpublished findings. It is intended as a methodological summary of research participation, not as a completed LLM product case.</p>
+            <p class="lang-ja">本公開ページには、教師の振り返り原文、私的研究資料、データセットの詳細、モデル出力、評価指標、未公開の知見は含めていません。本ページは研究参加の方法論的要約であり、完成したLLMプロダクト事例として提示するものではありません。</p>
+            <div class="case-callout">
+              <strong class="lang-en">Evidence boundary</strong><strong class="lang-ja">エビデンスの範囲</strong>
+              <p class="lang-en">This case study does not present unpublished research findings or original teacher data. It is included as evidence of research participation and methodological experience in educational text analysis.</p>
+              <p class="lang-ja">本ケーススタディは、未公開の研究成果や教師の原文データを提示するものではありません。教育テキスト分析における研究参加経験と方法論的経験を示す資料として掲載しています。</p>
+            </div>
+          </section>
+
+          <section class="case-section" id="reflection">
+            <h2 class="lang-en">Reflection</h2><h2 class="lang-ja">振り返り</h2>
+            <p class="lang-en">This project strengthened my understanding of AI-supported educational research as a balance between computational assistance and human-centered interpretation. It also connects my educational technology background with my broader interest in HCI: how systems can support reflection, judgement, and learning without flattening the complexity of human experience.</p>
+            <p class="lang-ja">本プロジェクトを通じて、AI支援教育研究は計算的支援と人間中心の解釈のバランスの上に成り立つことを学びました。また、システムが省察、判断、学習を支援しながら、人間経験の複雑さを単純化しすぎないためには何が必要かというHCIへの関心とも接続しています。</p>
+          </section>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><p>© <span id="year"></span> Xiala Dilimulati</p><p data-i18n="footerPortfolio">Research & Design Portfolio</p><button class="back-to-top" type="button" data-i18n="backTop" aria-label="Back to top">Back to top ↑</button></div></footer>
+  <div class="toast" role="status" aria-live="polite" data-i18n="toast">Public materials are available where linked.</div>
+</body>
+</html>
