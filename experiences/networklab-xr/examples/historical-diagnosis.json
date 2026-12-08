@@ -1,0 +1,943 @@
+{
+  "schema_version": 1,
+  "app_version": "1.0.0",
+  "simulation_version": "broadcast-1",
+  "id": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+  "source": "developer_test",
+  "condition": "indirect",
+  "set": "A",
+  "mode": "research",
+  "input": "mouse",
+  "device": "desktop",
+  "assignment": "operator-selected",
+  "started_at": "2026-12-07T13:38:24.443Z",
+  "status": "ended",
+  "attempts": [
+    {
+      "id": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "set": "A",
+      "stage": 1,
+      "status": "completed",
+      "prediction": "Check for a decoder mismatch",
+      "explanation": "Platform received AVC while the receiver expected HEVC.",
+      "readings": [
+        {
+          "device": "srv",
+          "active": false,
+          "detail": "Platform receives no stream",
+          "headroom": null,
+          "revision": 0,
+          "stage": 0
+        },
+        {
+          "device": "srv",
+          "active": true,
+          "detail": "Platform receiving AVC",
+          "headroom": null,
+          "revision": 0,
+          "stage": 1
+        }
+      ],
+      "tests": [
+        {
+          "stage": 0,
+          "revision": 1,
+          "playback": true,
+          "video": 5,
+          "headroom": 1.5591999999999997,
+          "platform": true
+        },
+        {
+          "stage": 1,
+          "revision": 1,
+          "playback": true,
+          "video": 5,
+          "headroom": 1.5591999999999997,
+          "platform": true
+        }
+      ],
+      "cases": [
+        {
+          "stage": 0,
+          "prediction": "Check for missing platform ingress",
+          "explanation": "Platform was silent until the uplink was repaired."
+        },
+        {
+          "stage": 1,
+          "prediction": "Check for a decoder mismatch",
+          "explanation": "Platform received AVC while the receiver expected HEVC."
+        }
+      ],
+      "hints": 0,
+      "state": {
+        "links": {
+          "video": "enc-video",
+          "audio": "enc-audio",
+          "lan": "sw-lan",
+          "trunk": "rt-trunk",
+          "wan": "srv-wan",
+          "stream": "rx-stream"
+        },
+        "codec": "AVC",
+        "decoder": "AVC",
+        "video": 5,
+        "audio": 0.128,
+        "nominal": 8,
+        "factor": 0.9,
+        "revision": 1
+      }
+    },
+    {
+      "id": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "set": "A",
+      "stage": 0,
+      "status": "completed",
+      "prediction": "Lower video rate to fit the available margin.",
+      "explanation": "The lower rate leaves positive headroom.",
+      "readings": [
+        {
+          "device": "rt",
+          "active": true,
+          "detail": "Router ingress present",
+          "headroom": -1.740800000000001,
+          "revision": 0,
+          "stage": 0
+        }
+      ],
+      "tests": [
+        {
+          "stage": 0,
+          "revision": 0,
+          "playback": false,
+          "video": 8,
+          "headroom": -1.740800000000001,
+          "platform": true
+        },
+        {
+          "stage": 0,
+          "revision": 1,
+          "playback": true,
+          "video": 4,
+          "headroom": 2.6591999999999993,
+          "platform": true
+        }
+      ],
+      "cases": [
+        {
+          "stage": 0,
+          "prediction": "Lower video rate to fit the available margin.",
+          "explanation": "The lower rate leaves positive headroom."
+        }
+      ],
+      "hints": 0,
+      "state": {
+        "links": {
+          "video": "enc-video",
+          "audio": "enc-audio",
+          "lan": "sw-lan",
+          "trunk": "rt-trunk",
+          "wan": "srv-wan",
+          "stream": "rx-stream"
+        },
+        "codec": "AVC",
+        "decoder": "AVC",
+        "video": 4,
+        "audio": 0.128,
+        "nominal": 8,
+        "factor": 0.9,
+        "revision": 1
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "78d3ca74-bfec-4319-b1dd-5b6aab5d2004",
+      "seq": 1,
+      "time_ms": 0,
+      "visible_ms": 0,
+      "timestamp": "2026-12-07T13:38:24.443Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 0,
+      "type": "session_started",
+      "detail": {}
+    },
+    {
+      "id": "bc1056da-3ca6-47f1-a571-0234b3b0fa73",
+      "seq": 2,
+      "time_ms": 0,
+      "visible_ms": 0,
+      "timestamp": "2026-12-07T13:38:24.443Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 0,
+      "type": "task_started",
+      "detail": {
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        }
+      }
+    },
+    {
+      "id": "e94b84ff-dfe3-4017-a175-5f91da669b82",
+      "seq": 3,
+      "time_ms": 47,
+      "visible_ms": 47,
+      "timestamp": "2026-12-07T13:38:24.490Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 0,
+      "type": "baseline_submitted",
+      "detail": {}
+    },
+    {
+      "id": "47b2d574-f3b9-446c-8a1d-0ebe146404b6",
+      "seq": 4,
+      "time_ms": 132,
+      "visible_ms": 132,
+      "timestamp": "2026-12-07T13:38:24.574Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 0,
+      "type": "hypothesis_recorded",
+      "detail": {
+        "text": "Check for missing platform ingress"
+      }
+    },
+    {
+      "id": "9f0da1ef-7039-4e37-9807-12127b7b000e",
+      "seq": 5,
+      "time_ms": 213,
+      "visible_ms": 213,
+      "timestamp": "2026-12-07T13:38:24.656Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 0,
+      "type": "signal_checkpoint_inspected",
+      "detail": {
+        "device": "srv",
+        "active": false,
+        "detail": "Platform receives no stream",
+        "headroom": null,
+        "revision": 0,
+        "stage": 0
+      }
+    },
+    {
+      "id": "d536e029-f869-4d45-a12b-e50c8810c4e7",
+      "seq": 6,
+      "time_ms": 217,
+      "visible_ms": 217,
+      "timestamp": "2026-12-07T13:38:24.659Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 0,
+      "type": "source_port_selected",
+      "detail": {
+        "id": "wan"
+      }
+    },
+    {
+      "id": "f98dd3ad-d420-43d0-9ff0-071cf27897e3",
+      "seq": 7,
+      "time_ms": 221,
+      "visible_ms": 221,
+      "timestamp": "2026-12-07T13:38:24.663Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 0,
+      "type": "destination_port_selected",
+      "detail": {
+        "id": "srv-wan"
+      }
+    },
+    {
+      "id": "bcf96164-9f4b-4f92-a381-64e03e061adb",
+      "seq": 8,
+      "time_ms": 281,
+      "visible_ms": 281,
+      "timestamp": "2026-12-07T13:38:24.724Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 0,
+      "type": "connection_confirmed",
+      "detail": {
+        "id": "wan",
+        "target": "srv-wan"
+      }
+    },
+    {
+      "id": "027ed1ea-48da-47e3-8e46-c4a78a7a0977",
+      "seq": 9,
+      "time_ms": 281,
+      "visible_ms": 281,
+      "timestamp": "2026-12-07T13:38:24.724Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 0,
+      "type": "connection_attempted",
+      "detail": {
+        "kind": "connect",
+        "id": "wan",
+        "target": "srv-wan"
+      }
+    },
+    {
+      "id": "9af56254-ec70-4b9b-9cbe-4cbf63ffcd0b",
+      "seq": 10,
+      "time_ms": 281,
+      "visible_ms": 281,
+      "timestamp": "2026-12-07T13:38:24.724Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 0,
+      "type": "connection_created",
+      "detail": {
+        "kind": "connect",
+        "id": "wan",
+        "target": "srv-wan",
+        "before": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        },
+        "after": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream",
+            "wan": "srv-wan"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "8428bdc3-d45e-4546-8557-2bd66e197a55",
+      "seq": 11,
+      "time_ms": 348,
+      "visible_ms": 348,
+      "timestamp": "2026-12-07T13:38:24.791Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 0,
+      "type": "system_tested",
+      "detail": {
+        "stage": 0,
+        "revision": 1,
+        "playback": true,
+        "video": 5,
+        "headroom": 1.5591999999999997,
+        "platform": true,
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream",
+            "wan": "srv-wan"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "5795ea05-2ade-4029-a1fe-c77371276d9e",
+      "seq": 12,
+      "time_ms": 442,
+      "visible_ms": 442,
+      "timestamp": "2026-12-07T13:38:24.885Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 1,
+      "type": "explanation_submitted",
+      "detail": {
+        "case": 0,
+        "text": "Platform was silent until the uplink was repaired."
+      }
+    },
+    {
+      "id": "580be680-0663-4c7a-a0da-abe5967b86e0",
+      "seq": 13,
+      "time_ms": 442,
+      "visible_ms": 442,
+      "timestamp": "2026-12-07T13:38:24.885Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 1,
+      "type": "fault_presented",
+      "detail": {
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "HEVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        }
+      }
+    },
+    {
+      "id": "28dac46a-7f85-49b6-bcd2-451e92b02f96",
+      "seq": 14,
+      "time_ms": 527,
+      "visible_ms": 527,
+      "timestamp": "2026-12-07T13:38:24.970Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 1,
+      "type": "hypothesis_recorded",
+      "detail": {
+        "text": "Check for a decoder mismatch"
+      }
+    },
+    {
+      "id": "0a21944c-d0b1-4d7b-9e41-8760164ea7ac",
+      "seq": 15,
+      "time_ms": 567,
+      "visible_ms": 567,
+      "timestamp": "2026-12-07T13:38:25.010Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 1,
+      "type": "signal_checkpoint_inspected",
+      "detail": {
+        "device": "srv",
+        "active": true,
+        "detail": "Platform receiving AVC",
+        "headroom": null,
+        "revision": 0,
+        "stage": 1
+      }
+    },
+    {
+      "id": "e45845cb-22aa-4d36-8672-339b73cbdd00",
+      "seq": 16,
+      "time_ms": 639,
+      "visible_ms": 639,
+      "timestamp": "2026-12-07T13:38:25.082Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 1,
+      "type": "configuration_changed",
+      "detail": {
+        "kind": "decoder",
+        "value": "AVC",
+        "before": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "HEVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        },
+        "after": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "caa07b3c-0641-4f61-9874-c0770d2ecda7",
+      "seq": 17,
+      "time_ms": 706,
+      "visible_ms": 706,
+      "timestamp": "2026-12-07T13:38:25.149Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 1,
+      "type": "system_tested",
+      "detail": {
+        "stage": 1,
+        "revision": 1,
+        "playback": true,
+        "video": 5,
+        "headroom": 1.5591999999999997,
+        "platform": true,
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "0774da4f-c49c-401b-a23b-8155ce457b11",
+      "seq": 18,
+      "time_ms": 778,
+      "visible_ms": 778,
+      "timestamp": "2026-12-07T13:38:25.221Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 1,
+      "type": "explanation_submitted",
+      "detail": {
+        "case": 1,
+        "text": "Platform received AVC while the receiver expected HEVC."
+      }
+    },
+    {
+      "id": "1a2f9336-3676-46bc-a4cd-34ade984c96a",
+      "seq": 19,
+      "time_ms": 778,
+      "visible_ms": 778,
+      "timestamp": "2026-12-07T13:38:25.221Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "b20cbf81-7443-4538-bfde-147c630d4a2a",
+      "task": "diagnose",
+      "stage": 1,
+      "type": "task_completed",
+      "detail": {
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "6d81d77e-110b-4976-8552-053b9db66208",
+      "seq": 20,
+      "time_ms": 939,
+      "visible_ms": 939,
+      "timestamp": "2026-12-07T13:38:25.383Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "stage": 0,
+      "type": "task_started",
+      "detail": {
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 8,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        }
+      }
+    },
+    {
+      "id": "cfc982e2-010b-4ee0-810c-aab8f7398fe9",
+      "seq": 21,
+      "time_ms": 1012,
+      "visible_ms": 1012,
+      "timestamp": "2026-12-07T13:38:25.456Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "stage": 0,
+      "type": "hypothesis_recorded",
+      "detail": {
+        "text": "Lower video rate to fit the available margin."
+      }
+    },
+    {
+      "id": "02e11ee5-7ea5-430a-a7c4-cb7e42bf9d89",
+      "seq": 22,
+      "time_ms": 1087,
+      "visible_ms": 1087,
+      "timestamp": "2026-12-07T13:38:25.531Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "stage": 0,
+      "type": "signal_checkpoint_inspected",
+      "detail": {
+        "device": "rt",
+        "active": true,
+        "detail": "Router ingress present",
+        "headroom": -1.740800000000001,
+        "revision": 0,
+        "stage": 0
+      }
+    },
+    {
+      "id": "29c1ddee-3dde-4094-b072-bdadbe2e0d32",
+      "seq": 23,
+      "time_ms": 1162,
+      "visible_ms": 1162,
+      "timestamp": "2026-12-07T13:38:25.606Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "stage": 0,
+      "type": "system_tested",
+      "detail": {
+        "stage": 0,
+        "revision": 0,
+        "playback": false,
+        "video": 8,
+        "headroom": -1.740800000000001,
+        "platform": true,
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 8,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        }
+      }
+    },
+    {
+      "id": "b34b5173-347a-49cd-8abb-df71d9fa34b4",
+      "seq": 24,
+      "time_ms": 1228,
+      "visible_ms": 1228,
+      "timestamp": "2026-12-07T13:38:25.672Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "stage": 0,
+      "type": "configuration_changed",
+      "detail": {
+        "kind": "video",
+        "value": 4,
+        "before": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 8,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        },
+        "after": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 4,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "5d5f7d81-cd71-4d2b-a745-6dc87c5dfad1",
+      "seq": 25,
+      "time_ms": 1302,
+      "visible_ms": 1302,
+      "timestamp": "2026-12-07T13:38:25.746Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "stage": 0,
+      "type": "system_tested",
+      "detail": {
+        "stage": 0,
+        "revision": 1,
+        "playback": true,
+        "video": 4,
+        "headroom": 2.6591999999999993,
+        "platform": true,
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 4,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "f3e16e7c-fabf-4eeb-9a2f-464093aad50d",
+      "seq": 26,
+      "time_ms": 1390,
+      "visible_ms": 1390,
+      "timestamp": "2026-12-07T13:38:25.834Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "stage": 0,
+      "type": "explanation_submitted",
+      "detail": {
+        "case": 0,
+        "text": "The lower rate leaves positive headroom."
+      }
+    },
+    {
+      "id": "8eb242a1-1a33-4322-b4a5-d6707be96583",
+      "seq": 27,
+      "time_ms": 1390,
+      "visible_ms": 1390,
+      "timestamp": "2026-12-07T13:38:25.834Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "stage": 0,
+      "type": "task_completed",
+      "detail": {
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 4,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "d5d2a3a3-2fbd-4111-9207-f358fce74ab1",
+      "seq": 28,
+      "time_ms": 1662,
+      "visible_ms": 1662,
+      "timestamp": "2026-12-07T13:38:26.106Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "stage": 0,
+      "type": "paused",
+      "detail": {}
+    },
+    {
+      "id": "9d801b52-8333-489d-8774-c054ad6164be",
+      "seq": 29,
+      "time_ms": 1662,
+      "visible_ms": 1662,
+      "timestamp": "2026-12-07T13:38:27.032Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "stage": 0,
+      "type": "session_resumed",
+      "detail": {}
+    },
+    {
+      "id": "145333b7-27ea-409f-b2e5-c2f8c8712363",
+      "seq": 30,
+      "time_ms": 1816,
+      "visible_ms": 1816,
+      "timestamp": "2026-12-07T13:38:27.186Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "stage": 0,
+      "type": "post_submitted",
+      "detail": {}
+    },
+    {
+      "id": "57478808-8a38-485e-bcfb-5a8a691735a5",
+      "seq": 31,
+      "time_ms": 1816,
+      "visible_ms": 1816,
+      "timestamp": "2026-12-07T13:38:27.186Z",
+      "session": "c5dc7ea2-2b9c-491c-97ae-539782aba7d1",
+      "condition": "indirect",
+      "attempt": "03d914d4-b7ee-45bf-883e-9ebe9f3b6104",
+      "task": "capacity",
+      "stage": 0,
+      "type": "session_ended",
+      "detail": {}
+    }
+  ],
+  "poses": [],
+  "pre": {
+    "response": "Inspect ingress."
+  },
+  "post": {
+    "transfer": "",
+    "agency": null
+  },
+  "clock": 2033.6000000238419,
+  "visible": 2033.6000000238419
+}

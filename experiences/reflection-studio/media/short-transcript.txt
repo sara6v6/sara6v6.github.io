@@ -1,0 +1,14 @@
+00:00:00.000  Mark the words that report what happened.
+标出原文中 可观察到的课堂行为。
+
+00:00:02.140  File your own reading first.
+先保存你自己的判断。
+
+00:00:04.191  Reveal the recorded suggestion.
+查看模型建议实录。
+
+00:00:06.233  The quote gives an observation. The reason offers an explanation.
+引文记录的是观察。 模型理由提出了成因。
+
+00:00:09.747  Leave the question open. File a reason for your decision.
+将分歧暂时保留， 记录复核理由。

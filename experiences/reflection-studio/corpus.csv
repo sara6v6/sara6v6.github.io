@@ -1,0 +1,73 @@
+document,segment,parallel_language,synthetic_source,context,text,start_cp,end_cp,split,version
+D01,D01.01,en,2026 invented passage,Seminar discussion,"After I asked for a reason, the room went quiet. Three students kept writing on their cards.",0,92,calibration,1.0
+D01,D01.01,zh-Hans,2026 invented passage,研讨课讨论,我追问理由后，教室安静下来。三名学生继续在卡片上写字。,0,27,calibration,1.0
+D01,D01.02,en,2026 invented passage,Seminar discussion,I took the silence to mean the question was too hard. I had not yet read the cards.,93,176,calibration,1.0
+D01,D01.02,zh-Hans,2026 invented passage,研讨课讨论,我当时以为沉默说明问题太难。但我还没有看过卡片。,28,52,calibration,1.0
+D01,D01.03,en,2026 invented passage,Seminar discussion,"When I invited partners to compare cards, two pairs disagreed about the same example. I could hear their reasons from the aisle.",177,305,calibration,1.0
+D01,D01.03,zh-Hans,2026 invented passage,研讨课讨论,我请同桌比较卡片后，有两组对同一个例子产生分歧。我在过道里听到了他们的理由。,53,91,calibration,1.0
+D01,D01.04,en,2026 invented passage,Seminar discussion,Perhaps the pause gave them time to compose an answer. It could also have been reluctance to speak first.,306,411,calibration,1.0
+D01,D01.04,zh-Hans,2026 invented passage,研讨课讨论,那段停顿也许让他们有时间组织答案。也可能是没人愿意先发言。,92,121,calibration,1.0
+D01,D01.05,en,2026 invented passage,Seminar discussion,I felt uneasy and supplied my own example before anyone volunteered. I wonder whose reasoning I interrupted.,412,520,calibration,1.0
+D01,D01.05,zh-Hans,2026 invented passage,研讨课讨论,我有些不安，在有人主动发言前就举了自己的例子。我想知道我打断了谁的思考。,122,158,calibration,1.0
+D01,D01.06,en,2026 invented passage,Seminar discussion,Next time I will collect one card before opening discussion. I will compare what was written with what was later said aloud.,521,645,calibration,1.0
+D01,D01.06,zh-Hans,2026 invented passage,研讨课讨论,下次我会在讨论前先收一张卡片。我会对照当时写下的内容与之后说出的理由。,159,194,calibration,1.0
+D02,D02.01,en,2026 invented passage,Fractions workshop,Two strips had the same length but different folds. A pair chose the strip with more pieces as the larger fraction.,0,115,development,1.0
+D02,D02.01,zh-Hans,2026 invented passage,分数工作坊,两张纸条一样长，折痕却不同。一组学生把块数更多的纸条选为较大的分数。,0,34,development,1.0
+D02,D02.02,en,2026 invented passage,Fractions workshop,I labelled their choice a counting mistake in my notes. The task card had asked which strip had more parts.,116,223,development,1.0
+D02,D02.02,zh-Hans,2026 invented passage,分数工作坊,我在笔记中把这个选择记成计数错误。但任务卡问的确实是哪张纸条分成更多块。,35,71,development,1.0
+D02,D02.03,en,2026 invented passage,Fractions workshop,I covered the wording and asked them to mark one half on each strip. Both marks landed at the fold in the middle.,224,337,development,1.0
+D02,D02.03,zh-Hans,2026 invented passage,分数工作坊,我遮住题目文字，请他们在两张纸上标出一半。两个标记都落在中间的折痕上。,72,107,development,1.0
+D02,D02.04,en,2026 invented passage,Fractions workshop,"Had I scored only the first response, I would have missed the second demonstration. That does not settle how they compare unfamiliar fractions.",338,481,development,1.0
+D02,D02.04,zh-Hans,2026 invented passage,分数工作坊,如果我只给第一次回答评分，就会错过第二次展示。这仍不能说明他们如何比较陌生的分数。,108,149,development,1.0
+D02,D02.05,en,2026 invented passage,Fractions workshop,One learner pointed to an unmarked end and said that one. My note does not say which strip was on top.,482,584,development,1.0
+D02,D02.05,zh-Hans,2026 invented passage,分数工作坊,一名学生指着没有标记的一端说是那个。我的记录没有说明哪张纸条在上面。,150,184,development,1.0
+D02,D02.06,en,2026 invented passage,Fractions workshop,For the next group I will separate the two questions on the card. I want to see whether choices change when the whole is held constant.,585,720,development,1.0
+D02,D02.06,zh-Hans,2026 invented passage,分数工作坊,下一组使用的卡片上，我会把两个问题分开。我想观察整体相同时，他们的选择会不会改变。,185,226,development,1.0
+D03,D03.01,en,2026 invented passage,Classroom technology,The poll displayed six responses while twelve tablets were on the tables. I could not tell which devices had submitted.,0,119,development,1.0
+D03,D03.01,zh-Hans,2026 invented passage,课堂技术,桌上放着十二台平板，投票界面却只显示六份回答。我无法判断哪些设备已提交。,0,36,development,1.0
+D03,D03.02,en,2026 invented passage,Classroom technology,I nearly called the missing responses disengagement. One screen was still waiting for the network.,120,218,development,1.0
+D03,D03.02,zh-Hans,2026 invented passage,课堂技术,我差点把未提交的回答视为没有参与。一台设备的屏幕还在等待网络。,37,68,development,1.0
+D03,D03.03,en,2026 invented passage,Classroom technology,I handed out paper slips with the same choices. A learner asked whether the first answer would count twice.,219,326,development,1.0
+D03,D03.03,zh-Hans,2026 invented passage,课堂技术,我发了印有相同选项的纸条。一名学生问最初的答案是否会算两次。,69,99,development,1.0
+D03,D03.04,en,2026 invented passage,Classroom technology,"The second tally was higher, although some slips may have repeated a vote. I cannot infer a change in understanding from those totals.",327,461,development,1.0
+D03,D03.04,zh-Hans,2026 invented passage,课堂技术,第二次计数更高，但有些纸条可能重复了投票。我无法据此推断理解发生变化。,100,135,development,1.0
+D03,D03.05,en,2026 invented passage,Classroom technology,The timer on my desk ended the round. I had written nothing about how long each group could actually connect.,462,571,development,1.0
+D03,D03.05,zh-Hans,2026 invented passage,课堂技术,桌上的计时器响起，这一轮结束了。我没有记录每组实际能够联网的时间。,136,169,development,1.0
+D03,D03.06,en,2026 invented passage,Classroom technology,I will give each group one submission token and a paper alternative. I will check the return of tokens before interpreting the counts.,572,706,development,1.0
+D03,D03.06,zh-Hans,2026 invented passage,课堂技术,我会给每组一个提交标记，并提供纸质选项。在解释计数前我会先核对收回的标记。,170,207,development,1.0
+D04,D04.01,en,2026 invented passage,Feedback conference,I circled a missing reason in the margin of a draft. On the next page the learner added another example instead.,0,112,development,1.0
+D04,D04.01,zh-Hans,2026 invented passage,反馈面谈,我在草稿页边圈出了缺失的理由。学生却在下一页又加了一个例子。,0,30,development,1.0
+D04,D04.02,en,2026 invented passage,Feedback conference,At our conference I asked the learner to read my note aloud. They read the word expand and skipped the question beneath it.,113,236,development,1.0
+D04,D04.02,zh-Hans,2026 invented passage,反馈面谈,面谈时我请学生读出我的评语。学生读了“展开”，跳过了下面的问题。,31,63,development,1.0
+D04,D04.03,en,2026 invented passage,Feedback conference,I thought the revision showed an unwillingness to explain. A crowded margin could equally have hidden the question.,237,352,development,1.0
+D04,D04.03,zh-Hans,2026 invented passage,反馈面谈,我曾认为这次修改说明学生不愿解释。也有可能只是页边太拥挤，问题没有被看到。,64,101,development,1.0
+D04,D04.04,en,2026 invented passage,Feedback conference,"The entry names Rowan Vale at Lantern Quay School. The draft label is STUDENT-DEMO-407 and the reply address is rowan@example.invalid. The teacher contact on the mock cover is Mira Demo, +1 202-555-0143.",353,556,development,1.0
+D04,D04.04,zh-Hans,2026 invented passage,反馈面谈,记录中写着灯湾学校的罗文同学。草稿编号是 STUDENT-DEMO-407，回复邮箱是 rowan@example.invalid。 模拟封面上的教师联系人是米拉示例，电话为 +1 202-555-0143。,102,206,development,1.0
+D04,D04.05,en,2026 invented passage,Feedback conference,The only pupil who edits the Wednesday radio programme brought the draft. Even without a name that detail might identify the writer locally.,557,697,development,1.0
+D04,D04.05,zh-Hans,2026 invented passage,反馈面谈,草稿是周三广播节目的唯一学生编辑带来的。即使没有姓名，这个细节也可能在当地指向作者。,207,249,development,1.0
+D04,D04.06,en,2026 invented passage,Feedback conference,I will place one question on a separate slip. I will ask the writer to paraphrase it before changing the paragraph.,698,813,development,1.0
+D04,D04.06,zh-Hans,2026 invented passage,反馈面谈,我会把一个问题单独写在纸条上。我会请作者在修改段落前用自己的话复述问题。,250,286,development,1.0
+D05,D05.01,en,2026 invented passage,Differentiated design,I put picture cards beside a written set of instructions. Three groups collected both sets rather than choosing one.,0,116,development,1.0
+D05,D05.01,zh-Hans,2026 invented passage,差异化教学,我把图片卡放在文字说明旁边。三个小组都拿了两套材料，没有只选其中一套。,0,35,development,1.0
+D05,D05.02,en,2026 invented passage,Differentiated design,The longest explanation came from a group using the pictures. Their recorder also knew the example from home.,117,226,development,1.0
+D05,D05.02,zh-Hans,2026 invented passage,差异化教学,使用图片的小组给出了最长的解释。他们的记录员在家也接触过这个例子。,36,69,development,1.0
+D05,D05.03,en,2026 invented passage,Differentiated design,I had assumed that two formats offered equal access. The pictures were on the high shelf and I fetched them for one table.,227,349,development,1.0
+D05,D05.03,zh-Hans,2026 invented passage,差异化教学,我原以为两种形式意味着同样容易获取。图片卡却放在高架子上，其中一桌还需要我帮忙取。,70,111,development,1.0
+D05,D05.04,en,2026 invented passage,Differentiated design,A student moved a card to the doorway. I cannot reconstruct the reason from my note.,350,434,development,1.0
+D05,D05.04,zh-Hans,2026 invented passage,差异化教学,一名学生把卡片挪到门口。我无法从笔记还原原因。,112,135,development,1.0
+D05,D05.05,en,2026 invented passage,Differentiated design,I was pleased when the groups shared their sets. I did not ask whether anyone had wanted a different material.,435,545,development,1.0
+D05,D05.05,zh-Hans,2026 invented passage,差异化教学,看到不同小组分享材料时我很高兴。我没有问过是否有人想要别的材料。,136,168,development,1.0
+D05,D05.06,en,2026 invented passage,Differentiated design,I will put both formats at each table and let learners switch. I will record which information each group cites in its explanation.,546,677,development,1.0
+D05,D05.06,zh-Hans,2026 invented passage,差异化教学,我会在每一桌放好两种材料，让学习者自由切换。我会记录各组在解释中引用了哪些信息。,169,209,development,1.0
+D06,D06.01,en,2026 invented passage,Participation and classroom routines,"My tally counted hands in the air, but the task also invited written responses. The display board held notes from three tables.",0,127,held-out,1.0
+D06,D06.01,zh-Hans,2026 invented passage,参与与课堂常规,我的计数只记录了举手，但任务也允许书面回答。展示板上贴着三桌的便条。,0,34,held-out,1.0
+D06,D06.02,en,2026 invented passage,Participation and classroom routines,I described one table as quiet in the summary. Their paper included two objections that nobody read aloud.,128,234,held-out,1.0
+D06,D06.02,zh-Hans,2026 invented passage,参与与课堂常规,我在总结里说其中一桌很安静。他们的纸上有两条没人读出来的反对意见。,35,68,held-out,1.0
+D06,D06.03,en,2026 invented passage,Participation and classroom routines,The reporting rule gave the same speaker a turn in every round. It may have made contributions from other seats less visible.,235,360,held-out,1.0
+D06,D06.03,zh-Hans,2026 invented passage,参与与课堂常规,汇报规则让同一名发言者每轮都能发言。其他座位上的贡献因此可能更不容易被看到。,69,107,held-out,1.0
+D06,D06.04,en,2026 invented passage,Participation and classroom routines,I asked a different reporter to read an objection without naming its author. Several learners asked for the original example again.,361,492,held-out,1.0
+D06,D06.04,zh-Hans,2026 invented passage,参与与课堂常规,我请另一位汇报者匿名读出一条异议。随后几名学生要求再听一次原来的例子。,108,143,held-out,1.0
+D06,D06.05,en,2026 invented passage,Participation and classroom routines,The attendance sheet was under the box of pens. That detail tells me little about the discussion.,493,590,held-out,1.0
+D06,D06.05,zh-Hans,2026 invented passage,参与与课堂常规,点名表放在笔盒下。这个细节几乎不能说明讨论情况。,144,168,held-out,1.0
+D06,D06.06,en,2026 invented passage,Participation and classroom routines,Next time I will log written and spoken contributions separately. I will ask whose ideas reached the summary and which rule shaped that selection.,591,737,held-out,1.0
+D06,D06.06,zh-Hans,2026 invented passage,参与与课堂常规,下次我会分别记录书面和口头贡献。我会问哪些人的想法进入了总结，以及是哪条规则影响了这个选择。,169,215,held-out,1.0

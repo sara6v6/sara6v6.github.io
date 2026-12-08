@@ -1,0 +1,27 @@
+{
+  "requestUTF8": "{\"model\": \"local\", \"messages\": [{\"role\": \"user\", \"content\": \"Select one candidate code and one verbatim evidence sentence. Choose a rationale and alternative from the schema. Abstain with NONE if evidence is insufficient. No teacher evaluation. Definitions: {\\\"OBS\\\": \\\"An observable action or artefact is described.\\\", \\\"INT\\\": \\\"The writer gives a possible meaning to an event.\\\", \\\"ALT\\\": \\\"A second plausible account qualifies the first.\\\", \\\"UNC\\\": \\\"The writer names a limit on what the record can establish.\\\", \\\"ACT\\\": \\\"A future teaching move specifies what to observe or compare.\\\", \\\"GAP\\\": \\\"A causal or mental-state claim exceeds the evidence available in this passage and its context.\\\"}\\nSynthetic excerpt: For the next group I will separate the two questions on the card. I want to see whether choices change when the whole is held constant.\"}], \"temperature\": 0, \"seed\": 42, \"max_tokens\": 240, \"response_format\": {\"type\": \"json_schema\", \"json_schema\": {\"name\": \"coding\", \"schema\": {\"type\": \"object\", \"properties\": {\"code\": {\"type\": \"string\", \"enum\": [\"OBS\", \"INT\", \"ALT\", \"UNC\", \"ACT\", \"GAP\", \"NONE\"]}, \"quote\": {\"type\": \"string\", \"enum\": [\"For the next group I will separate the two questions on the card.\", \"I want to see whether choices change when the whole is held constant.\"]}, \"rationale\": {\"type\": \"string\", \"enum\": [\"The wording reports a visible action.\", \"The writer offers a possible explanation.\", \"The writer names a limit to what is known.\", \"The writer proposes another action.\", \"Context is insufficient to choose a code.\"]}, \"alternative\": {\"type\": \"string\", \"enum\": [\"Consider whether the surrounding passage changes this reading.\", \"An observation and an interpretation may coexist.\", \"A missing explanation is not evidence of a cause.\"]}}, \"required\": [\"code\", \"quote\", \"rationale\", \"alternative\"], \"additionalProperties\": false}}}}",
+  "run": {
+    "id": "SM2-D02.06",
+    "segment": "D02.06",
+    "book": "1.0",
+    "model": "SmolLM2-135M-Instruct Q4_K_M",
+    "weightsSha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "source": "recorded_local_model",
+    "language": "en",
+    "timestamp": "2026-12-06T17:57:53.426784+00:00",
+    "promptVersion": "constrained-en-1",
+    "requestSha256": "09ec9023b96949c8fe850603436d0577d54d529e8acf0962130d3f806c0aca1c",
+    "reviewRequired": true,
+    "responseSha256": "2d8b53e658f81261488781b74afbe3bea5f7c6a49d0ebaffba40e59cd06bd966",
+    "code": "INT",
+    "quote": "I want to see whether choices change when the whole is held constant.",
+    "rationale": "The writer offers a possible explanation.",
+    "alternative": "A missing explanation is not evidence of a cause.",
+    "span": [
+      66,
+      135
+    ],
+    "status": "valid"
+  },
+  "responseUTF8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"code\\\": \\\"INT\\\",\\n  \\\"quote\\\": \\\"I want to see whether choices change when the whole is held constant.\\\",\\n  \\\"rationale\\\": \\\"The writer offers a possible explanation.\\\",\\n  \\\"alternative\\\": \\\"A missing explanation is not evidence of a cause.\\\"}\"}}],\"created\":1796579874,\"model\":\"bench/small.gguf\",\"system_fingerprint\":\"b11146-7fe450e19\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":66,\"prompt_tokens\":195,\"total_tokens\":261,\"prompt_tokens_details\":{\"cached_tokens\":161}},\"id\":\"chatcmpl-SHUHQ2w6UWd9YwuVLSDP7lfJoaPtZUWU\",\"timings\":{\"cache_n\":161,\"prompt_n\":34,\"prompt_ms\":122.918,\"prompt_per_token_ms\":3.6152352941176473,\"prompt_per_second\":276.60716900698026,\"predicted_n\":66,\"predicted_ms\":563.64,\"predicted_per_token_ms\":8.671384615384616,\"predicted_per_second\":115.32183663331205}}"
+}

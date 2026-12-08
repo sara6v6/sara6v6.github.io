@@ -1,0 +1,20 @@
+00:00:00.000  Which change could restore a constrained broadcast?
+哪项改变能使受限直播恢复？
+
+00:00:06.342  Lower the target video rate. Test the resulting configuration.
+降低视频目标码率，测试所得配置。
+
+00:00:13.496  Save the reason for this test. A reviewer will judge the argument.
+为这次测试保存理由，由评阅者判断论证。
+
+00:00:20.639  Freeze this design together with its matching tests.
+冻结该方案，同时关联匹配的测试。
+
+00:00:27.727  A reviewer awards points for a specific criterion.
+评阅者按具体细项给分。
+
+00:00:34.825  Two points out of two reviewed. The other twelve criteria are open.
+已评细项得2分，满分2分。其余十二项仍未评。
+
+00:00:40.858  Export the review and its snapshot. The full rubric is worth 50 points.
+导出评阅记录和快照。完整量规满分50分。

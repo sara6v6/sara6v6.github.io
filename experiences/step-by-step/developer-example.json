@@ -1,0 +1,481 @@
+{
+  "schema": 2,
+  "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e",
+  "task": "health",
+  "source": "studio",
+  "channel": null,
+  "kind": "developer_test",
+  "mode": "independent",
+  "variant": 1,
+  "started": 1796552829963,
+  "screen": "done",
+  "stack": [
+    "home",
+    "entry",
+    "clinic",
+    "dept",
+    "date",
+    "review",
+    "date"
+  ],
+  "picks": {
+    "clinic": 1,
+    "dept": 1,
+    "day": 2,
+    "time": 2
+  },
+  "status": "complete",
+  "hint": 0,
+  "events": [
+    {
+      "seq": 1,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.1",
+      "type": "started",
+      "at": 1796552829963,
+      "elapsedMs": 0,
+      "actor": "system",
+      "before": {
+        "screen": "home",
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "home",
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 2,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.2",
+      "type": "screen_opened",
+      "at": 1796552830462,
+      "elapsedMs": 499,
+      "actor": "learner",
+      "before": {
+        "screen": "home",
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "other",
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 3,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.3",
+      "type": "back",
+      "at": 1796552831481,
+      "elapsedMs": 1518,
+      "actor": "learner",
+      "before": {
+        "screen": "other",
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "home",
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 4,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.4",
+      "type": "screen_opened",
+      "at": 1796552832496,
+      "elapsedMs": 2533,
+      "actor": "learner",
+      "before": {
+        "screen": "home",
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "entry",
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 5,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.5",
+      "type": "screen_opened",
+      "at": 1796552833515,
+      "elapsedMs": 3552,
+      "actor": "learner",
+      "before": {
+        "screen": "entry",
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "clinic",
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 6,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.6",
+      "type": "selected",
+      "at": 1796552834565,
+      "elapsedMs": 4602,
+      "actor": "learner",
+      "before": {
+        "screen": "clinic",
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "clinic",
+        "picks": {
+          "clinic": 1
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "target": "clinic",
+      "value": 1
+    },
+    {
+      "seq": 7,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.7",
+      "type": "screen_opened",
+      "at": 1796552834565,
+      "elapsedMs": 4602,
+      "actor": "learner",
+      "before": {
+        "screen": "clinic",
+        "picks": {
+          "clinic": 1
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "dept",
+        "picks": {
+          "clinic": 1
+        },
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 8,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.8",
+      "type": "selected",
+      "at": 1796552835579,
+      "elapsedMs": 5616,
+      "actor": "learner",
+      "before": {
+        "screen": "dept",
+        "picks": {
+          "clinic": 1
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "dept",
+        "picks": {
+          "clinic": 1,
+          "dept": 1
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "target": "dept",
+      "value": 1
+    },
+    {
+      "seq": 9,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.9",
+      "type": "screen_opened",
+      "at": 1796552835579,
+      "elapsedMs": 5616,
+      "actor": "learner",
+      "before": {
+        "screen": "dept",
+        "picks": {
+          "clinic": 1,
+          "dept": 1
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "date",
+        "picks": {
+          "clinic": 1,
+          "dept": 1
+        },
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 10,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.10",
+      "type": "selected",
+      "at": 1796552836596,
+      "elapsedMs": 6633,
+      "actor": "learner",
+      "before": {
+        "screen": "date",
+        "picks": {
+          "clinic": 1,
+          "dept": 1
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "date",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "target": "day",
+      "value": 2
+    },
+    {
+      "seq": 11,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.11",
+      "type": "selected",
+      "at": 1796552837647,
+      "elapsedMs": 7684,
+      "actor": "learner",
+      "before": {
+        "screen": "date",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "date",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "target": "time",
+      "value": 0
+    },
+    {
+      "seq": 12,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.12",
+      "type": "screen_opened",
+      "at": 1796552837648,
+      "elapsedMs": 7685,
+      "actor": "learner",
+      "before": {
+        "screen": "date",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "review",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 13,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.13",
+      "type": "review_feedback",
+      "at": 1796552838663,
+      "elapsedMs": 8700,
+      "actor": "learner",
+      "before": {
+        "screen": "review",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "review",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "fields": [
+        "time"
+      ]
+    },
+    {
+      "seq": 14,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.14",
+      "type": "screen_opened",
+      "at": 1796552839765,
+      "elapsedMs": 9802,
+      "actor": "learner",
+      "before": {
+        "screen": "review",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "date",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 15,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.15",
+      "type": "selected",
+      "at": 1796552840847,
+      "elapsedMs": 10884,
+      "actor": "learner",
+      "before": {
+        "screen": "date",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "date",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 2
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "target": "time",
+      "value": 2
+    },
+    {
+      "seq": 16,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.16",
+      "type": "screen_opened",
+      "at": 1796552840847,
+      "elapsedMs": 10884,
+      "actor": "learner",
+      "before": {
+        "screen": "date",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 2
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "review",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 2
+        },
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 17,
+      "id": "7890f09f-e490-4fc9-9d6e-529c89c2ad7e.17",
+      "type": "completed",
+      "at": 1796552841999,
+      "elapsedMs": 12036,
+      "actor": "learner",
+      "before": {
+        "screen": "review",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 2
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "done",
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 2
+        },
+        "hint": 0,
+        "status": "complete"
+      }
+    }
+  ],
+  "visibleMs": 12018.700000047684,
+  "activeMs": 12018.700000047684,
+  "initialPrefs": {},
+  "edit": false
+}

@@ -1,0 +1,743 @@
+{
+  "version": "1.0",
+  "source": "2026 synthetic demonstration",
+  "languages": [
+    "en",
+    "zh-Hans"
+  ],
+  "offsets": "Unicode code points, half-open; segments separated by newline",
+  "documents": [
+    {
+      "id": "D01",
+      "title": [
+        "Waiting for an answer",
+        "等待一个回答"
+      ],
+      "context": [
+        "Seminar discussion",
+        "研讨课讨论"
+      ],
+      "split": "calibration",
+      "segments": [
+        {
+          "id": "D01.01",
+          "doc": "D01",
+          "text": [
+            "After I asked for a reason, the room went quiet. Three students kept writing on their cards.",
+            "我追问理由后，教室安静下来。三名学生继续在卡片上写字。"
+          ],
+          "bounds": [
+            [
+              0,
+              92
+            ],
+            [
+              0,
+              27
+            ]
+          ]
+        },
+        {
+          "id": "D01.02",
+          "doc": "D01",
+          "text": [
+            "I took the silence to mean the question was too hard. I had not yet read the cards.",
+            "我当时以为沉默说明问题太难。但我还没有看过卡片。"
+          ],
+          "bounds": [
+            [
+              93,
+              176
+            ],
+            [
+              28,
+              52
+            ]
+          ]
+        },
+        {
+          "id": "D01.03",
+          "doc": "D01",
+          "text": [
+            "When I invited partners to compare cards, two pairs disagreed about the same example. I could hear their reasons from the aisle.",
+            "我请同桌比较卡片后，有两组对同一个例子产生分歧。我在过道里听到了他们的理由。"
+          ],
+          "bounds": [
+            [
+              177,
+              305
+            ],
+            [
+              53,
+              91
+            ]
+          ]
+        },
+        {
+          "id": "D01.04",
+          "doc": "D01",
+          "text": [
+            "Perhaps the pause gave them time to compose an answer. It could also have been reluctance to speak first.",
+            "那段停顿也许让他们有时间组织答案。也可能是没人愿意先发言。"
+          ],
+          "bounds": [
+            [
+              306,
+              411
+            ],
+            [
+              92,
+              121
+            ]
+          ]
+        },
+        {
+          "id": "D01.05",
+          "doc": "D01",
+          "text": [
+            "I felt uneasy and supplied my own example before anyone volunteered. I wonder whose reasoning I interrupted.",
+            "我有些不安，在有人主动发言前就举了自己的例子。我想知道我打断了谁的思考。"
+          ],
+          "bounds": [
+            [
+              412,
+              520
+            ],
+            [
+              122,
+              158
+            ]
+          ]
+        },
+        {
+          "id": "D01.06",
+          "doc": "D01",
+          "text": [
+            "Next time I will collect one card before opening discussion. I will compare what was written with what was later said aloud.",
+            "下次我会在讨论前先收一张卡片。我会对照当时写下的内容与之后说出的理由。"
+          ],
+          "bounds": [
+            [
+              521,
+              645
+            ],
+            [
+              159,
+              194
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "title": [
+        "The folded strip",
+        "折起的纸条"
+      ],
+      "context": [
+        "Fractions workshop",
+        "分数工作坊"
+      ],
+      "split": "development",
+      "segments": [
+        {
+          "id": "D02.01",
+          "doc": "D02",
+          "text": [
+            "Two strips had the same length but different folds. A pair chose the strip with more pieces as the larger fraction.",
+            "两张纸条一样长，折痕却不同。一组学生把块数更多的纸条选为较大的分数。"
+          ],
+          "bounds": [
+            [
+              0,
+              115
+            ],
+            [
+              0,
+              34
+            ]
+          ]
+        },
+        {
+          "id": "D02.02",
+          "doc": "D02",
+          "text": [
+            "I labelled their choice a counting mistake in my notes. The task card had asked which strip had more parts.",
+            "我在笔记中把这个选择记成计数错误。但任务卡问的确实是哪张纸条分成更多块。"
+          ],
+          "bounds": [
+            [
+              116,
+              223
+            ],
+            [
+              35,
+              71
+            ]
+          ]
+        },
+        {
+          "id": "D02.03",
+          "doc": "D02",
+          "text": [
+            "I covered the wording and asked them to mark one half on each strip. Both marks landed at the fold in the middle.",
+            "我遮住题目文字，请他们在两张纸上标出一半。两个标记都落在中间的折痕上。"
+          ],
+          "bounds": [
+            [
+              224,
+              337
+            ],
+            [
+              72,
+              107
+            ]
+          ]
+        },
+        {
+          "id": "D02.04",
+          "doc": "D02",
+          "text": [
+            "Had I scored only the first response, I would have missed the second demonstration. That does not settle how they compare unfamiliar fractions.",
+            "如果我只给第一次回答评分，就会错过第二次展示。这仍不能说明他们如何比较陌生的分数。"
+          ],
+          "bounds": [
+            [
+              338,
+              481
+            ],
+            [
+              108,
+              149
+            ]
+          ]
+        },
+        {
+          "id": "D02.05",
+          "doc": "D02",
+          "text": [
+            "One learner pointed to an unmarked end and said that one. My note does not say which strip was on top.",
+            "一名学生指着没有标记的一端说是那个。我的记录没有说明哪张纸条在上面。"
+          ],
+          "bounds": [
+            [
+              482,
+              584
+            ],
+            [
+              150,
+              184
+            ]
+          ]
+        },
+        {
+          "id": "D02.06",
+          "doc": "D02",
+          "text": [
+            "For the next group I will separate the two questions on the card. I want to see whether choices change when the whole is held constant.",
+            "下一组使用的卡片上，我会把两个问题分开。我想观察整体相同时，他们的选择会不会改变。"
+          ],
+          "bounds": [
+            [
+              585,
+              720
+            ],
+            [
+              185,
+              226
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "title": [
+        "When the poll froze",
+        "投票停住时"
+      ],
+      "context": [
+        "Classroom technology",
+        "课堂技术"
+      ],
+      "split": "development",
+      "segments": [
+        {
+          "id": "D03.01",
+          "doc": "D03",
+          "text": [
+            "The poll displayed six responses while twelve tablets were on the tables. I could not tell which devices had submitted.",
+            "桌上放着十二台平板，投票界面却只显示六份回答。我无法判断哪些设备已提交。"
+          ],
+          "bounds": [
+            [
+              0,
+              119
+            ],
+            [
+              0,
+              36
+            ]
+          ]
+        },
+        {
+          "id": "D03.02",
+          "doc": "D03",
+          "text": [
+            "I nearly called the missing responses disengagement. One screen was still waiting for the network.",
+            "我差点把未提交的回答视为没有参与。一台设备的屏幕还在等待网络。"
+          ],
+          "bounds": [
+            [
+              120,
+              218
+            ],
+            [
+              37,
+              68
+            ]
+          ]
+        },
+        {
+          "id": "D03.03",
+          "doc": "D03",
+          "text": [
+            "I handed out paper slips with the same choices. A learner asked whether the first answer would count twice.",
+            "我发了印有相同选项的纸条。一名学生问最初的答案是否会算两次。"
+          ],
+          "bounds": [
+            [
+              219,
+              326
+            ],
+            [
+              69,
+              99
+            ]
+          ]
+        },
+        {
+          "id": "D03.04",
+          "doc": "D03",
+          "text": [
+            "The second tally was higher, although some slips may have repeated a vote. I cannot infer a change in understanding from those totals.",
+            "第二次计数更高，但有些纸条可能重复了投票。我无法据此推断理解发生变化。"
+          ],
+          "bounds": [
+            [
+              327,
+              461
+            ],
+            [
+              100,
+              135
+            ]
+          ]
+        },
+        {
+          "id": "D03.05",
+          "doc": "D03",
+          "text": [
+            "The timer on my desk ended the round. I had written nothing about how long each group could actually connect.",
+            "桌上的计时器响起，这一轮结束了。我没有记录每组实际能够联网的时间。"
+          ],
+          "bounds": [
+            [
+              462,
+              571
+            ],
+            [
+              136,
+              169
+            ]
+          ]
+        },
+        {
+          "id": "D03.06",
+          "doc": "D03",
+          "text": [
+            "I will give each group one submission token and a paper alternative. I will check the return of tokens before interpreting the counts.",
+            "我会给每组一个提交标记，并提供纸质选项。在解释计数前我会先核对收回的标记。"
+          ],
+          "bounds": [
+            [
+              572,
+              706
+            ],
+            [
+              170,
+              207
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "title": [
+        "Reading the margin",
+        "读懂页边的批注"
+      ],
+      "context": [
+        "Feedback conference",
+        "反馈面谈"
+      ],
+      "split": "development",
+      "segments": [
+        {
+          "id": "D04.01",
+          "doc": "D04",
+          "text": [
+            "I circled a missing reason in the margin of a draft. On the next page the learner added another example instead.",
+            "我在草稿页边圈出了缺失的理由。学生却在下一页又加了一个例子。"
+          ],
+          "bounds": [
+            [
+              0,
+              112
+            ],
+            [
+              0,
+              30
+            ]
+          ]
+        },
+        {
+          "id": "D04.02",
+          "doc": "D04",
+          "text": [
+            "At our conference I asked the learner to read my note aloud. They read the word expand and skipped the question beneath it.",
+            "面谈时我请学生读出我的评语。学生读了“展开”，跳过了下面的问题。"
+          ],
+          "bounds": [
+            [
+              113,
+              236
+            ],
+            [
+              31,
+              63
+            ]
+          ]
+        },
+        {
+          "id": "D04.03",
+          "doc": "D04",
+          "text": [
+            "I thought the revision showed an unwillingness to explain. A crowded margin could equally have hidden the question.",
+            "我曾认为这次修改说明学生不愿解释。也有可能只是页边太拥挤，问题没有被看到。"
+          ],
+          "bounds": [
+            [
+              237,
+              352
+            ],
+            [
+              64,
+              101
+            ]
+          ]
+        },
+        {
+          "id": "D04.04",
+          "doc": "D04",
+          "text": [
+            "The entry names Rowan Vale at Lantern Quay School. The draft label is STUDENT-DEMO-407 and the reply address is rowan@example.invalid. The teacher contact on the mock cover is Mira Demo, +1 202-555-0143.",
+            "记录中写着灯湾学校的罗文同学。草稿编号是 STUDENT-DEMO-407，回复邮箱是 rowan@example.invalid。 模拟封面上的教师联系人是米拉示例，电话为 +1 202-555-0143。"
+          ],
+          "bounds": [
+            [
+              353,
+              556
+            ],
+            [
+              102,
+              206
+            ]
+          ]
+        },
+        {
+          "id": "D04.05",
+          "doc": "D04",
+          "text": [
+            "The only pupil who edits the Wednesday radio programme brought the draft. Even without a name that detail might identify the writer locally.",
+            "草稿是周三广播节目的唯一学生编辑带来的。即使没有姓名，这个细节也可能在当地指向作者。"
+          ],
+          "bounds": [
+            [
+              557,
+              697
+            ],
+            [
+              207,
+              249
+            ]
+          ]
+        },
+        {
+          "id": "D04.06",
+          "doc": "D04",
+          "text": [
+            "I will place one question on a separate slip. I will ask the writer to paraphrase it before changing the paragraph.",
+            "我会把一个问题单独写在纸条上。我会请作者在修改段落前用自己的话复述问题。"
+          ],
+          "bounds": [
+            [
+              698,
+              813
+            ],
+            [
+              250,
+              286
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "title": [
+        "A choice of materials",
+        "材料的选择"
+      ],
+      "context": [
+        "Differentiated design",
+        "差异化教学"
+      ],
+      "split": "development",
+      "segments": [
+        {
+          "id": "D05.01",
+          "doc": "D05",
+          "text": [
+            "I put picture cards beside a written set of instructions. Three groups collected both sets rather than choosing one.",
+            "我把图片卡放在文字说明旁边。三个小组都拿了两套材料，没有只选其中一套。"
+          ],
+          "bounds": [
+            [
+              0,
+              116
+            ],
+            [
+              0,
+              35
+            ]
+          ]
+        },
+        {
+          "id": "D05.02",
+          "doc": "D05",
+          "text": [
+            "The longest explanation came from a group using the pictures. Their recorder also knew the example from home.",
+            "使用图片的小组给出了最长的解释。他们的记录员在家也接触过这个例子。"
+          ],
+          "bounds": [
+            [
+              117,
+              226
+            ],
+            [
+              36,
+              69
+            ]
+          ]
+        },
+        {
+          "id": "D05.03",
+          "doc": "D05",
+          "text": [
+            "I had assumed that two formats offered equal access. The pictures were on the high shelf and I fetched them for one table.",
+            "我原以为两种形式意味着同样容易获取。图片卡却放在高架子上，其中一桌还需要我帮忙取。"
+          ],
+          "bounds": [
+            [
+              227,
+              349
+            ],
+            [
+              70,
+              111
+            ]
+          ]
+        },
+        {
+          "id": "D05.04",
+          "doc": "D05",
+          "text": [
+            "A student moved a card to the doorway. I cannot reconstruct the reason from my note.",
+            "一名学生把卡片挪到门口。我无法从笔记还原原因。"
+          ],
+          "bounds": [
+            [
+              350,
+              434
+            ],
+            [
+              112,
+              135
+            ]
+          ]
+        },
+        {
+          "id": "D05.05",
+          "doc": "D05",
+          "text": [
+            "I was pleased when the groups shared their sets. I did not ask whether anyone had wanted a different material.",
+            "看到不同小组分享材料时我很高兴。我没有问过是否有人想要别的材料。"
+          ],
+          "bounds": [
+            [
+              435,
+              545
+            ],
+            [
+              136,
+              168
+            ]
+          ]
+        },
+        {
+          "id": "D05.06",
+          "doc": "D05",
+          "text": [
+            "I will put both formats at each table and let learners switch. I will record which information each group cites in its explanation.",
+            "我会在每一桌放好两种材料，让学习者自由切换。我会记录各组在解释中引用了哪些信息。"
+          ],
+          "bounds": [
+            [
+              546,
+              677
+            ],
+            [
+              169,
+              209
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "title": [
+        "Whose turn counts",
+        "谁的发言被记录"
+      ],
+      "context": [
+        "Participation and classroom routines",
+        "参与与课堂常规"
+      ],
+      "split": "held-out",
+      "segments": [
+        {
+          "id": "D06.01",
+          "doc": "D06",
+          "text": [
+            "My tally counted hands in the air, but the task also invited written responses. The display board held notes from three tables.",
+            "我的计数只记录了举手，但任务也允许书面回答。展示板上贴着三桌的便条。"
+          ],
+          "bounds": [
+            [
+              0,
+              127
+            ],
+            [
+              0,
+              34
+            ]
+          ]
+        },
+        {
+          "id": "D06.02",
+          "doc": "D06",
+          "text": [
+            "I described one table as quiet in the summary. Their paper included two objections that nobody read aloud.",
+            "我在总结里说其中一桌很安静。他们的纸上有两条没人读出来的反对意见。"
+          ],
+          "bounds": [
+            [
+              128,
+              234
+            ],
+            [
+              35,
+              68
+            ]
+          ]
+        },
+        {
+          "id": "D06.03",
+          "doc": "D06",
+          "text": [
+            "The reporting rule gave the same speaker a turn in every round. It may have made contributions from other seats less visible.",
+            "汇报规则让同一名发言者每轮都能发言。其他座位上的贡献因此可能更不容易被看到。"
+          ],
+          "bounds": [
+            [
+              235,
+              360
+            ],
+            [
+              69,
+              107
+            ]
+          ]
+        },
+        {
+          "id": "D06.04",
+          "doc": "D06",
+          "text": [
+            "I asked a different reporter to read an objection without naming its author. Several learners asked for the original example again.",
+            "我请另一位汇报者匿名读出一条异议。随后几名学生要求再听一次原来的例子。"
+          ],
+          "bounds": [
+            [
+              361,
+              492
+            ],
+            [
+              108,
+              143
+            ]
+          ]
+        },
+        {
+          "id": "D06.05",
+          "doc": "D06",
+          "text": [
+            "The attendance sheet was under the box of pens. That detail tells me little about the discussion.",
+            "点名表放在笔盒下。这个细节几乎不能说明讨论情况。"
+          ],
+          "bounds": [
+            [
+              493,
+              590
+            ],
+            [
+              144,
+              168
+            ]
+          ]
+        },
+        {
+          "id": "D06.06",
+          "doc": "D06",
+          "text": [
+            "Next time I will log written and spoken contributions separately. I will ask whose ideas reached the summary and which rule shaped that selection.",
+            "下次我会分别记录书面和口头贡献。我会问哪些人的想法进入了总结，以及是哪条规则影响了这个选择。"
+          ],
+          "bounds": [
+            [
+              591,
+              737
+            ],
+            [
+              169,
+              215
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

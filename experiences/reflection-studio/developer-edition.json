@@ -1,0 +1,98 @@
+{
+  "source": "Developer browser exercise",
+  "project": "37f82493-4b4c-4485-96ae-2b08e4502547",
+  "record": "dd4767be-39b4-4bae-8789-f75a17675ade",
+  "unit": "D01.01",
+  "recordVersion": "1.0",
+  "code": "OBS",
+  "before": {
+    "id": "OBS",
+    "name": [
+      "Reported observation",
+      "课堂观察"
+    ],
+    "parent": "Evidence",
+    "definition": [
+      "An observable action or artefact is described.",
+      "描述可见的行动或作品。"
+    ],
+    "include": [
+      "A count, quotation or visible mark.",
+      "计数、原话或可见标记。"
+    ],
+    "exclude": [
+      "An inference about why it happened.",
+      "对其成因的推断。"
+    ],
+    "anchor": [
+      "Three cards were still blank.",
+      "三张卡片仍是空白。"
+    ],
+    "boundary": [
+      "They must have been lost.",
+      "他们一定没懂。"
+    ],
+    "overlap": [
+      "Co-code only when a separate textual cue meets the other definition.",
+      "只有另一条文本线索满足其他定义时才并列编码。"
+    ],
+    "source": "2026 developer-authored operational definition",
+    "active": true
+  },
+  "after": {
+    "id": "OBS",
+    "name": [
+      "Reported observation",
+      "课堂观察"
+    ],
+    "parent": "Evidence",
+    "definition": [
+      "The writer reports a perceptible action, spoken words or an inspectable artefact. A claim about why silence occurred requires separate evidence.",
+      "描述可见的行动或作品。"
+    ],
+    "include": [
+      "A count, quotation or visible mark.",
+      "计数、原话或可见标记。"
+    ],
+    "exclude": [
+      "An inference about why it happened.",
+      "对其成因的推断。"
+    ],
+    "anchor": [
+      "Three cards were still blank.",
+      "三张卡片仍是空白。"
+    ],
+    "boundary": [
+      "They must have been lost.",
+      "他们一定没懂。"
+    ],
+    "overlap": [
+      "Co-code only when a separate textual cue meets the other definition.",
+      "只有另一条文本线索满足其他定义时才并列编码。"
+    ],
+    "source": "2026 developer-authored operational definition",
+    "active": true
+  },
+  "version": "1.1",
+  "events": [
+    {
+      "sequence": 5,
+      "time": "2026-12-06T19:17:54.883Z",
+      "type": "codebook_draft",
+      "version": "1.1"
+    },
+    {
+      "sequence": 6,
+      "time": "2026-12-06T19:17:54.950Z",
+      "type": "codebook_rename",
+      "code": "OBS",
+      "version": "1.1"
+    },
+    {
+      "sequence": 7,
+      "time": "2026-12-06T19:17:54.984Z",
+      "type": "codebook_frozen",
+      "version": "1.1"
+    }
+  ]
+}

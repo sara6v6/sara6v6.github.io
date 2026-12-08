@@ -1,0 +1,21 @@
+{
+  "requestUTF8": "{\"model\": \"local\", \"messages\": [{\"role\": \"user\", \"content\": \"Read the fictional teaching note. Propose one short open code, an exact phrase copied from the text as evidence, and a missing piece of context. Do not score the teacher. Text: After I asked for a reason, the room went quiet. Three students kept writing on their cards.\"}], \"temperature\": 0, \"seed\": 42, \"max_tokens\": 160, \"response_format\": {\"type\": \"json_schema\", \"json_schema\": {\"name\": \"concept\", \"schema\": {\"type\": \"object\", \"properties\": {\"concept\": {\"type\": \"string\", \"maxLength\": 100}, \"quote\": {\"type\": \"string\", \"maxLength\": 100}, \"missingContext\": {\"type\": \"string\", \"maxLength\": 100}}, \"required\": [\"concept\", \"quote\", \"missingContext\"], \"additionalProperties\": false}}}}",
+  "responseUTF8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"concept\\\": \\\"The room went quiet.\\\",\\n  \\\"quote\\\": \\\"The room went quiet.\\\",\\n  \\\"missingContext\\\": \\\"The room went quiet.\\\"\\n}\"}}],\"created\":1796580568,\"model\":\"bench/small.gguf\",\"system_fingerprint\":\"b11146-7fe450e19\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":45,\"prompt_tokens\":88,\"total_tokens\":133,\"prompt_tokens_details\":{\"cached_tokens\":24}},\"id\":\"chatcmpl-jK4Gbiynw3vUfkLwaK5ABpAt0MsNZwcn\",\"timings\":{\"cache_n\":24,\"prompt_n\":64,\"prompt_ms\":300.311,\"prompt_per_token_ms\":4.692359375,\"prompt_per_second\":213.11240680494555,\"predicted_n\":45,\"predicted_ms\":259.234,\"predicted_per_token_ms\":5.891681818181818,\"predicted_per_second\":169.73082234583427}}",
+  "run": {
+    "id": "OPEN-D01.01",
+    "segment": "D01.01",
+    "promptVersion": "open-en-1",
+    "model": "SmolLM2-135M-Instruct Q4_K_M",
+    "language": "en",
+    "source": "recorded_local_model",
+    "requestSha256": "4a10c6a30f1e9e977582b27a85bc4d0ec96a0ed9a6c9ea95310e1358234f480f",
+    "responseSha256": "c7b195bc254d8a542cee9d560216d3b6ac755803d5e5881094fcaa4a74bd8a63",
+    "timestamp": "2026-12-06T18:09:28.938142+00:00",
+    "output": {
+      "concept": "The room went quiet.",
+      "quote": "The room went quiet.",
+      "missingContext": "The room went quiet."
+    },
+    "valid": false
+  }
+}

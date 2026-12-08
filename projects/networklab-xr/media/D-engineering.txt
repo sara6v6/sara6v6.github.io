@@ -1,0 +1,32 @@
+00:00:00.000  An independent diagnosis can start at the router. The operator reconnects the uplink and tests playback.
+自主诊断可以从路由器开始。操作者重新连接上行线并测试接收端。
+
+00:00:05.667  The receiver is dark. Follow the uplink from router output to platform input.
+接收端黑屏。从路由器输出沿上行线查到平台输入。
+
+00:00:08.271  Select the same uplink and the same platform input. The cable stays at rest.
+选择同一根上行线及同一个平台输入，此时线缆仍在原位。
+
+00:00:12.422  Confirm the endpoint pair to submit the command.
+确认两个端点，提交连接命令。
+
+00:00:16.033  One accepted link updates the topology and signal display. The receiver now plays the field feed.
+同一次连接更新了拓扑与信号流，接收端现在播放现场画面。
+
+00:00:21.467  Compare router margin across two saved tests. The explanation refers to the revised test.
+对照两次正式测试的路由器余量。解释关联修改后的测试。
+
+00:00:24.933  Inspect a frozen developer run. Its rejected patch and accepted patch have separate event records.
+查看冻结的开发记录。被拒绝的接线与成功接线各有独立事件。
+
+00:00:33.290  The path connects measured plug positions within each grab. Exported JSON keeps the original events.
+轨迹只连接同次抓取中的插头坐标。JSON 保留原始事件。
+
+00:00:35.438  Independent Python checks reject altered records, including false test links and incorrect pose provenance.
+独立 Python 校验拒绝篡改记录，包括错误测试引用和错误轨迹来源。
+
+00:00:39.267  Open the capacity record. Inspect the response timing, tested settings and selected changes.
+打开容量记录，查看回答时序、测试配置及变更字段。
+
+00:00:47.267  An explanation retains its test reference. The mixed XR record also preserves three display segments.
+解释保留测试引用。混合 XR 记录还保留三个显示区段。

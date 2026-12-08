@@ -1,0 +1,265 @@
+{
+  "schema": 2,
+  "id": "dc18fbc2-be9a-4d6f-92bb-efdf2d464d93",
+  "task": "health",
+  "source": "studio",
+  "channel": null,
+  "kind": "developer_test",
+  "mode": "independent",
+  "variant": 1,
+  "goal": [
+    1,
+    1,
+    2,
+    2
+  ],
+  "started": 1796557985322,
+  "screen": "done",
+  "stack": [
+    "review",
+    "date"
+  ],
+  "picks": {
+    "clinic": 1,
+    "dept": 1,
+    "day": 2,
+    "time": 2
+  },
+  "status": "complete",
+  "hint": 0,
+  "events": [
+    {
+      "seq": 1,
+      "id": "dc18fbc2-be9a-4d6f-92bb-efdf2d464d93.1",
+      "type": "started",
+      "at": 1796557985322,
+      "elapsedMs": 0,
+      "visibleMs": 0,
+      "activeMs": 0,
+      "actor": "system",
+      "before": {
+        "screen": "home",
+        "editing": false,
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "home",
+        "editing": false,
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 2,
+      "id": "dc18fbc2-be9a-4d6f-92bb-efdf2d464d93.2",
+      "type": "draft_opened",
+      "at": 1796557985325,
+      "elapsedMs": 3,
+      "visibleMs": 3,
+      "activeMs": 3,
+      "actor": "system",
+      "before": {
+        "screen": "home",
+        "editing": false,
+        "picks": {},
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "review",
+        "editing": false,
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "category": "scenario_setup"
+    },
+    {
+      "seq": 3,
+      "id": "dc18fbc2-be9a-4d6f-92bb-efdf2d464d93.3",
+      "type": "access",
+      "at": 1796557985405,
+      "elapsedMs": 83,
+      "visibleMs": 83,
+      "activeMs": 83,
+      "actor": "learner",
+      "before": {
+        "screen": "review",
+        "editing": false,
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "review",
+        "editing": false,
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "preference": "contrast",
+      "value": true
+    },
+    {
+      "seq": 4,
+      "id": "dc18fbc2-be9a-4d6f-92bb-efdf2d464d93.4",
+      "type": "screen_opened",
+      "at": 1796557986071,
+      "elapsedMs": 749,
+      "visibleMs": 749,
+      "activeMs": 749,
+      "actor": "learner",
+      "before": {
+        "screen": "review",
+        "editing": true,
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "date",
+        "editing": true,
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 5,
+      "id": "dc18fbc2-be9a-4d6f-92bb-efdf2d464d93.5",
+      "type": "selected",
+      "at": 1796557986671,
+      "elapsedMs": 1349,
+      "visibleMs": 1349,
+      "activeMs": 1349,
+      "actor": "learner",
+      "before": {
+        "screen": "date",
+        "editing": true,
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 0
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "date",
+        "editing": true,
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 2
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "target": "time",
+      "value": 2
+    },
+    {
+      "seq": 6,
+      "id": "dc18fbc2-be9a-4d6f-92bb-efdf2d464d93.6",
+      "type": "screen_opened",
+      "at": 1796557986671,
+      "elapsedMs": 1349,
+      "visibleMs": 1349,
+      "activeMs": 1349,
+      "actor": "learner",
+      "before": {
+        "screen": "date",
+        "editing": true,
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 2
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "review",
+        "editing": true,
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 2
+        },
+        "hint": 0,
+        "status": "open"
+      }
+    },
+    {
+      "seq": 7,
+      "id": "dc18fbc2-be9a-4d6f-92bb-efdf2d464d93.7",
+      "type": "completed",
+      "at": 1796557987255,
+      "elapsedMs": 1933,
+      "visibleMs": 1933,
+      "activeMs": 1933,
+      "actor": "learner",
+      "before": {
+        "screen": "review",
+        "editing": false,
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 2
+        },
+        "hint": 0,
+        "status": "open"
+      },
+      "after": {
+        "screen": "done",
+        "editing": false,
+        "picks": {
+          "clinic": 1,
+          "dept": 1,
+          "day": 2,
+          "time": 2
+        },
+        "hint": 0,
+        "status": "complete"
+      },
+      "category": "service_confirmation"
+    }
+  ],
+  "visibleMs": 1932.7999999523163,
+  "activeMs": 1932.7999999523163,
+  "initialPrefs": {},
+  "edit": false
+}

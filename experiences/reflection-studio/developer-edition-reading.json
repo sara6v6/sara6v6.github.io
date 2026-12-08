@@ -1,0 +1,36 @@
+{
+  "source": "Recorded developer demonstration",
+  "record": {
+    "id": "dd4767be-39b4-4bae-8789-f75a17675ade",
+    "segment": "D01.01",
+    "book": "1.0",
+    "run": "SM2-D01.01",
+    "initial": {
+      "codes": [
+        "OBS"
+      ],
+      "span": {
+        "quote": "After I asked for a reason, the room went quiet.",
+        "start": 0,
+        "end": 48,
+        "language": "en"
+      },
+      "memo": "Developer exercise: the writer reports silence, without giving its cause.",
+      "at": "2026-12-06T19:17:54.751Z"
+    },
+    "final": {
+      "codes": [
+        "OBS"
+      ],
+      "span": {
+        "quote": "After I asked for a reason, the room went quiet.",
+        "start": 0,
+        "end": 48,
+        "language": "en"
+      },
+      "memo": "Developer exercise: the writer reports silence, without giving its cause.",
+      "at": "2026-12-06T19:17:54.817Z",
+      "decision": "retain"
+    }
+  }
+}

@@ -1,0 +1,1614 @@
+[
+  {
+    "id": "F1",
+    "area": "foundation",
+    "title": [
+      "Find an app on the home screen",
+      "在主屏找到应用"
+    ],
+    "situation": [
+      "A neighbour has sent news about the community garden. Two icons use the same colour.",
+      "邻居发来了社区花园的消息。主屏上有两个颜色相近的图标。"
+    ],
+    "concept": [
+      "The app name tells you which service you are opening. Home returns to your starting place without deleting anything.",
+      "应用名称说明将打开什么服务。回到主屏不会删除内容。"
+    ],
+    "goals": [
+      [
+        "Find where you can read the garden message.",
+        "找到可以阅读花园消息的地方。"
+      ],
+      [
+        "Find where you can check the day of the garden meeting.",
+        "找到可以查看花园会议日期的地方。"
+      ]
+    ],
+    "records": [
+      [
+        "Inbox · letters from neighbours",
+        "收件箱 · 邻里消息"
+      ],
+      [
+        "Calendar · dates and meetings",
+        "日历 · 日期与会议"
+      ],
+      [
+        "Photos · saved pictures",
+        "相册 · 已存图片"
+      ]
+    ],
+    "worked": [
+      "An envelope can lead to an inbox. Check the name and the screen heading after you open it.",
+      "信封图标可能指向收件箱。打开后再核对应用名和页标题。"
+    ],
+    "recover": [
+      "If pictures appear, return Home and read the other names. On a different phone the same tool may occupy another position.",
+      "看到照片时，返回主屏再读名称。另一部手机上的同类应用可能位于不同位置。"
+    ],
+    "question": [
+      "Would moving an icon change which app it opens?",
+      "移动图标会改变它打开的应用吗？"
+    ],
+    "answers": [
+      [
+        "Its name and service stay the same.",
+        "名称和服务仍然相同。"
+      ],
+      [
+        "Its position defines the service.",
+        "位置决定应用功能。"
+      ]
+    ]
+  },
+  {
+    "id": "F2",
+    "area": "foundation",
+    "title": [
+      "Keep your place while navigating",
+      "切换页面时保留位置"
+    ],
+    "situation": [
+      "You opened the details of a bus stop halfway down a list. You want to see the neighbouring stops again.",
+      "你在列表中段打开了一个车站详情，想再看看相邻车站。"
+    ],
+    "concept": [
+      "Back retraces one screen. Home leaves the service. Scrolling changes what is visible on the current screen.",
+      "返回通常退回上一页。主页离开当前服务。滚动只改变本页可见的内容。"
+    ],
+    "goals": [
+      [
+        "Return one level to the stop list.",
+        "返回上一级站点列表。"
+      ],
+      [
+        "Leave the stops service for the device launcher.",
+        "离开站点服务，回到设备主屏。"
+      ]
+    ],
+    "records": [
+      [
+        "Back · stop list",
+        "返回 · 站点列表"
+      ],
+      [
+        "Home · all apps",
+        "主页 · 全部应用"
+      ],
+      [
+        "Further down · later stops",
+        "向下滚动 · 后续站点"
+      ]
+    ],
+    "worked": [
+      "Read the destination heading. A list of stops means you are still in the travel service.",
+      "查看目标页面标题。站点列表说明你仍在出行服务中。"
+    ],
+    "recover": [
+      "If you reach the launcher, reopen Travel. If you are still on Details, look for the navigation control rather than scrolling further.",
+      "若到达主屏，重新打开出行；若仍在详情页，找导航控件，无需继续滚动。"
+    ],
+    "question": [
+      "The detail page is still visible after scrolling. What changed?",
+      "滚动后仍是详情页，什么改变了？"
+    ],
+    "answers": [
+      [
+        "Your place within the page.",
+        "本页的阅读位置。"
+      ],
+      [
+        "The service you are using.",
+        "正在使用的服务。"
+      ]
+    ]
+  },
+  {
+    "id": "F3",
+    "area": "foundation",
+    "title": [
+      "Find a service and inspect its source",
+      "查找服务并确认来源"
+    ],
+    "situation": [
+      "Two search results give different library opening times. One is an old discussion post.",
+      "两个搜索结果给出了不同的图书馆开放时间，其中一个是旧讨论帖。"
+    ],
+    "concept": [
+      "A search result points to a source. Check who maintains it and whether the information applies to your branch and date.",
+      "搜索结果指向信息来源。核对发布者、分馆及适用日期。"
+    ],
+    "goals": [
+      [
+        "Find opening hours for the East branch today.",
+        "查看东馆今天的开放时间。"
+      ],
+      [
+        "Find the current closure notice for the West branch.",
+        "查找西馆当前闭馆通知。"
+      ]
+    ],
+    "records": [
+      [
+        "Library directory · East · updated today",
+        "图书馆名录 · 东馆 · 今日更新"
+      ],
+      [
+        "Library directory · West · current notices",
+        "图书馆名录 · 西馆 · 当前通知"
+      ],
+      [
+        "Neighbourhood forum · both branches · last year",
+        "邻里论坛 · 两馆 · 去年"
+      ]
+    ],
+    "worked": [
+      "The East directory identifies the branch and carries a current update. A familiar result title alone does not establish its date.",
+      "东馆名录标明分馆和更新时间。熟悉的标题本身不能证明信息仍然有效。"
+    ],
+    "recover": [
+      "When a search is empty, check the sample connection status and shorten the search. In another service look for the publisher and update date.",
+      "没有结果时查看模拟联网状态，再缩短搜索内容。在其他服务中也可找发布者和更新时间。"
+    ],
+    "question": [
+      "Which detail helps resolve two different opening times?",
+      "两个开放时间不同时，哪项信息有帮助？"
+    ],
+    "answers": [
+      [
+        "The branch and update date.",
+        "分馆与更新日期。"
+      ],
+      [
+        "Which result appears first.",
+        "哪条结果排在第一。"
+      ]
+    ]
+  },
+  {
+    "id": "F4",
+    "area": "foundation",
+    "title": [
+      "Decide what can be shared",
+      "判断哪些信息可以分享"
+    ],
+    "situation": [
+      "Someone helping with a practice account asks what is on your screen. No actual account information is needed.",
+      "有人帮助你使用模拟账号，询问屏幕内容。练习无需真实账号信息。"
+    ],
+    "concept": [
+      "A password protects access. A one-time code may approve a sign-in or action. A public help-page title can identify where you are without revealing either.",
+      "密码保护入口。一次性验证码可能批准登录或操作。公开帮助页标题可说明所在页面，无需透露凭据。"
+    ],
+    "goals": [
+      [
+        "Choose information suitable for describing the help page to a companion.",
+        "选择适合向陪练者说明所在帮助页的信息。"
+      ],
+      [
+        "Choose the setting that keeps a shared practice device from remembering a sign-in.",
+        "选择让共用练习设备不记住登录状态的设置。"
+      ]
+    ],
+    "records": [
+      [
+        "Public help-page title",
+        "公开帮助页标题"
+      ],
+      [
+        "Sign out after this visit",
+        "本次结束后退出账号"
+      ],
+      [
+        "Read out a verification code",
+        "念出验证码"
+      ]
+    ],
+    "worked": [
+      "Describe the public page title. You can ask for help without handing someone a sign-in credential.",
+      "可以说出公开页面标题。求助无需把登录凭据交给他人。"
+    ],
+    "recover": [
+      "If a prompt asks for a code unexpectedly, stop and revisit the service independently. This activity has no credential fields.",
+      "意外被要求提供验证码时，请暂停并独立进入服务核实。本活动没有凭据输入框。"
+    ],
+    "question": [
+      "Which can safely identify where you need help?",
+      "哪项可以用来说明在哪里需要帮助？"
+    ],
+    "answers": [
+      [
+        "The public screen heading.",
+        "公开的页面标题。"
+      ],
+      [
+        "A one-time sign-in code.",
+        "一次性登录验证码。"
+      ]
+    ]
+  },
+  {
+    "id": "F5",
+    "area": "foundation",
+    "title": [
+      "Distinguish a draft from a saved record",
+      "区分草稿和已保存记录"
+    ],
+    "situation": [
+      "You filled in a collection request. A family member asks whether it was actually saved.",
+      "你填好了自提申请，家人问是否真的保存了。"
+    ],
+    "concept": [
+      "A draft holds choices. Confirmation commits them. A history entry with a matching reference is evidence that the service recorded them.",
+      "草稿保留选择，确认才会提交。有对应编号的历史记录可以作为服务已记录的证据。"
+    ],
+    "goals": [
+      [
+        "Find evidence that collection C14 was saved.",
+        "找到自提 C14 已保存的证据。"
+      ],
+      [
+        "Find the request you can still edit before submission.",
+        "找到尚可在提交前修改的申请。"
+      ]
+    ],
+    "records": [
+      [
+        "History · C14 · confirmed",
+        "历史 · C14 · 已确认"
+      ],
+      [
+        "Draft · C18 · editable",
+        "草稿 · C18 · 可修改"
+      ],
+      [
+        "Service home · start a request",
+        "服务主页 · 新建申请"
+      ]
+    ],
+    "worked": [
+      "Match the reference and status. A filled form can look complete even before the service records it.",
+      "同时核对编号和状态。表单填好后，即使尚未保存也可能看似完成。"
+    ],
+    "recover": [
+      "If there is no receipt, check history before starting again. A second submission may create a duplicate.",
+      "没有看到确认单时先检查历史，再考虑重办，以免重复提交。"
+    ],
+    "question": [
+      "What distinguishes a saved request?",
+      "怎样区分已保存申请？"
+    ],
+    "answers": [
+      [
+        "A matching reference in history.",
+        "历史中有对应编号。"
+      ],
+      [
+        "All fields in the form are filled.",
+        "表单的字段都已填好。"
+      ]
+    ]
+  },
+  {
+    "id": "H1",
+    "area": "health",
+    "title": [
+      "Read a digital appointment",
+      "读懂数字预约"
+    ],
+    "situation": [
+      "Two desks at one clinic share the same entrance. Your brief names the department as well as the building.",
+      "同一门诊有两个科室共用入口。预约要求既有机构名也有科室名。"
+    ],
+    "concept": [
+      "The clinic is the provider. A department is a service within it. A slot combines a day and a time.",
+      "门诊是服务机构，科室是其中一种服务。时段由日期和时间共同确定。"
+    ],
+    "goals": [
+      [
+        "Find Willow General Care on Tuesday at ten.",
+        "找到柳树门诊全科周二十点的时段。"
+      ],
+      [
+        "Find Willow Eye Care on Tuesday at ten.",
+        "找到柳树门诊眼科周二十点的时段。"
+      ]
+    ],
+    "records": [
+      [
+        "Willow · General Care · Tue 10:00",
+        "柳树 · 全科 · 周二 10:00"
+      ],
+      [
+        "Willow · Eye Care · Tue 10:00",
+        "柳树 · 眼科 · 周二 10:00"
+      ],
+      [
+        "Willow · General Care · Thu 10:00",
+        "柳树 · 全科 · 周四 10:00"
+      ]
+    ],
+    "worked": [
+      "The provider and hour match several rows. Read the department and weekday before keeping a slot.",
+      "多行的机构和钟点相同。保留时段前还要看科室和星期。"
+    ],
+    "recover": [
+      "Reopen the field that differs. When changing departments, check whether the former slot is still offered.",
+      "重新打开不符字段。更换科室后，请再检查原时段是否仍然可选。"
+    ],
+    "question": [
+      "Two rows show ten o’clock. What else identifies the slot?",
+      "两行都是十点，还要核对什么？"
+    ],
+    "answers": [
+      [
+        "Provider, department and day.",
+        "机构、科室与日期。"
+      ],
+      [
+        "The font size of the time.",
+        "时间的字号。"
+      ]
+    ]
+  },
+  {
+    "id": "H2",
+    "area": "health",
+    "title": [
+      "Correct a visit before confirming",
+      "确认前修正预约"
+    ],
+    "situation": [
+      "A draft shows the right clinic but an earlier time than the one you intended.",
+      "草稿中的门诊正确，时段却比预期早。"
+    ],
+    "concept": [
+      "Review brings the fields together. Editing one field lets you preserve the rest of the draft.",
+      "核对页汇总各字段，逐项修改可以保留草稿其余内容。"
+    ],
+    "goals": [
+      [
+        "Keep the Thursday visit and move it to 14:00.",
+        "保留周四预约，修改为 14:00。"
+      ],
+      [
+        "Keep Thursday and move the draft to 10:00.",
+        "保留周四，将草稿改为 10:00。"
+      ]
+    ],
+    "records": [
+      [
+        "Thursday 14:00 · available",
+        "周四 14:00 · 可选"
+      ],
+      [
+        "Thursday 10:00 · available",
+        "周四 10:00 · 可选"
+      ],
+      [
+        "Friday 14:00 · available",
+        "周五 14:00 · 可选"
+      ]
+    ],
+    "worked": [
+      "Open the time row, choose the available slot, then reread the whole slip before confirming.",
+      "打开时段一行，选择可约时段，再通读预约单后确认。"
+    ],
+    "recover": [
+      "If the weekday moved too, reopen the date. In the full clinic practise editing a real draft and inspect the saved visit.",
+      "若星期也改变，请重新打开日期。在完整门诊中练习修改草稿，再查看已保存预约。"
+    ],
+    "question": [
+      "The time is wrong but the clinic is right. Where can you begin?",
+      "时段不对但门诊正确，可以从哪里开始？"
+    ],
+    "answers": [
+      [
+        "Edit the time on the draft.",
+        "在草稿中修改时段。"
+      ],
+      [
+        "Create a second visit immediately.",
+        "马上新建第二个预约。"
+      ]
+    ]
+  },
+  {
+    "id": "H3",
+    "area": "health",
+    "title": [
+      "Manage a booking at another provider",
+      "在另一机构管理预约"
+    ],
+    "situation": [
+      "A confirmed visit is in your history. You need to change it without creating a second appointment.",
+      "历史中已有已确认预约。你需要变更它，同时避免重复预约。"
+    ],
+    "concept": [
+      "Change reopens a saved visit. Cancel withdraws that visit. A new request starts a different record.",
+      "修改会重新打开现有预约；取消会撤回这条预约；新建则产生另一条记录。"
+    ],
+    "goals": [
+      [
+        "Keep the visit reference and arrange another time.",
+        "保留原预约编号并调整时段。"
+      ],
+      [
+        "Withdraw the saved visit you no longer need.",
+        "撤回已不需要的已保存预约。"
+      ]
+    ],
+    "records": [
+      [
+        "Change the saved visit",
+        "变更已保存预约"
+      ],
+      [
+        "Cancel the saved visit",
+        "取消已保存预约"
+      ],
+      [
+        "Start a new request",
+        "新建预约"
+      ]
+    ],
+    "worked": [
+      "Start with the reference in history. A second provider may ask for the time before showing matching days.",
+      "从历史记录中的编号开始。另一机构可能先让你选时间，再显示对应日期。"
+    ],
+    "recover": [
+      "Read the status again after saving or cancelling. At Orchard Clinic try the time-first calendar and check the final reference.",
+      "保存或取消后再读状态。尝试果园门诊先时间后日期的日历，最后核对编号。"
+    ],
+    "question": [
+      "After requesting cancellation, what should you inspect?",
+      "请求取消后应检查什么？"
+    ],
+    "answers": [
+      [
+        "The status of the same reference.",
+        "原编号的当前状态。"
+      ],
+      [
+        "Whether the clinic is still listed.",
+        "门诊是否还在目录里。"
+      ]
+    ]
+  },
+  {
+    "id": "S1",
+    "area": "safety",
+    "title": [
+      "Read an unexpected request",
+      "读懂意外请求"
+    ],
+    "situation": [
+      "A delivery message uses an official-looking heading and urges you to act before noon.",
+      "一条配送消息用了正式的标题，催促你中午前处理。"
+    ],
+    "concept": [
+      "Read what the sender wants you to do. Urgency is a reason to slow down; appearance alone cannot authenticate the sender.",
+      "先读清发送者想让你做什么。催促值得放慢处理，外观本身不能证明身份。"
+    ],
+    "goals": [
+      [
+        "Find the request asking for an unexpected payment.",
+        "找出要求意外缴费的请求。"
+      ],
+      [
+        "Find the notice that gives a collection deadline without asking for money.",
+        "找到只说明取件期限、没有要求付款的通知。"
+      ]
+    ],
+    "records": [
+      [
+        "Parcel 28 · fee requested today",
+        "包裹 28 · 要求今日付费"
+      ],
+      [
+        "Parcel 31 · collect by Friday · no fee",
+        "包裹 31 · 周五前自取 · 无费用"
+      ],
+      [
+        "Branch news · new opening hours",
+        "网点消息 · 新开放时间"
+      ]
+    ],
+    "worked": [
+      "A deadline appears in both notices. The requested action distinguishes sending money from collecting a parcel.",
+      "两种通知都可能有期限，实际要求可以区分汇款与领取包裹。"
+    ],
+    "recover": [
+      "If you opened the wrong notice, return to the inbox. Describe the requested action before deciding whether to trust the claim.",
+      "打开错通知可以返回收件箱。先描述对方要求的操作，再判断该如何核实。"
+    ],
+    "question": [
+      "Does a deadline alone prove a notice is fraudulent?",
+      "截止时间本身能证明诈骗吗？"
+    ],
+    "answers": [
+      [
+        "Its claim still needs checking.",
+        "仍需要核实其内容。"
+      ],
+      [
+        "Yes, every deadline is fraudulent.",
+        "有期限的通知都是诈骗。"
+      ]
+    ]
+  },
+  {
+    "id": "S2",
+    "area": "safety",
+    "title": [
+      "Choose an independent source",
+      "选择独立核实渠道"
+    ],
+    "situation": [
+      "A message offers its own help button as proof of a charge. How could you check the claim separately?",
+      "消息用自己的帮助按钮证明费用属实。如何独立核实？"
+    ],
+    "concept": [
+      "A second page supplied by the sender can repeat the same claim. Open a directory you already know from outside the message.",
+      "发送者提供的另一页可能只是重复同一主张。应从消息之外自行打开熟悉的名录。"
+    ],
+    "goals": [
+      [
+        "Find the delivery record without following the sender’s route.",
+        "避开发送者给的路径，找到配送记录。"
+      ],
+      [
+        "Find the library record without using a contact listed in the notice.",
+        "不使用通知内的联系人，找到图书馆记录。"
+      ]
+    ],
+    "records": [
+      [
+        "Device directory · delivery desk",
+        "设备名录 · 配送服务台"
+      ],
+      [
+        "Device directory · library desk",
+        "设备名录 · 图书馆服务台"
+      ],
+      [
+        "Message attachment · help desk",
+        "消息附件 · 帮助台"
+      ]
+    ],
+    "worked": [
+      "Leave the message first. Open the saved service directory, choose the delivery desk and match the reference.",
+      "先离开消息。自行打开服务名录，选择配送台并比对编号。"
+    ],
+    "recover": [
+      "If you are still inside the attachment, use Home. A trusted channel should be independently accessible next time too.",
+      "若仍在附件中，请回到主屏。下次也应能独立找到可信渠道。"
+    ],
+    "question": [
+      "A second page repeats the fee. What matters about that page?",
+      "第二个页面也显示费用，关键是什么？"
+    ],
+    "answers": [
+      [
+        "How you reached its source.",
+        "通过什么路径到达其来源。"
+      ],
+      [
+        "How often the fee appears.",
+        "费用出现了多少次。"
+      ]
+    ]
+  },
+  {
+    "id": "S3",
+    "area": "safety",
+    "title": [
+      "Decide when evidence is incomplete",
+      "证据不全时如何决定"
+    ],
+    "situation": [
+      "A pickup notice says Desk B. The service record may agree, contradict it, or have no desk information yet.",
+      "取件通知写着 B 台。服务记录可能相符、矛盾，也可能尚未给出服务台信息。"
+    ],
+    "concept": [
+      "Agreement, contradiction and missing information support different responses. A missing entry alone does not prove fraud.",
+      "相符、矛盾和缺少信息对应不同处理方式。记录缺失本身不能证明诈骗。"
+    ],
+    "goals": [
+      [
+        "Notice B · directory B. Choose a response based on the comparison.",
+        "通知 B 台，名录 B 台。根据比对决定处理方式。"
+      ],
+      [
+        "Notice B · directory has no desk entry. Choose a response based on the comparison.",
+        "通知 B 台，名录暂无服务台信息。根据比对决定处理方式。"
+      ]
+    ],
+    "records": [
+      [
+        "Keep the notice",
+        "保留通知"
+      ],
+      [
+        "Set aside and check later",
+        "暂缓并稍后核实"
+      ],
+      [
+        "Report a conflicting claim",
+        "举报矛盾主张"
+      ]
+    ],
+    "worked": [
+      "Read the record independently first. When it agrees, the reminder can be kept. A verified conflict warrants a different action.",
+      "先独立查看记录。若相符可以保留提醒；已核实的冲突则需要不同处置。"
+    ],
+    "recover": [
+      "If information is missing, pause before any irreversible action. The full inbox also offers a conflicting fee claim to investigate.",
+      "信息不全时，在任何不可撤销的操作前暂停。完整收件箱还提供有费用冲突的情境。"
+    ],
+    "question": [
+      "The directory has no entry yet. What does that establish?",
+      "名录暂时没有记录，能得出什么结论？"
+    ],
+    "answers": [
+      [
+        "There is insufficient evidence to decide.",
+        "目前证据不足。"
+      ],
+      [
+        "The sender has certainly lied.",
+        "发送者一定在说谎。"
+      ]
+    ]
+  },
+  {
+    "id": "T1",
+    "area": "travel",
+    "title": [
+      "Follow a route to its endpoint",
+      "沿路线查找终点"
+    ],
+    "situation": [
+      "Two services pass Market. Only one finishes at the library.",
+      "两条线路都经过市场，但只有一条以图书馆为终点。"
+    ],
+    "concept": [
+      "A stop is a place on a route. The destination is where you intend to arrive. A stop mentioned midway may not be the endpoint.",
+      "站点是线路上的地点，目的地是你要到达的地方。线路中途出现的站名未必是终点。"
+    ],
+    "goals": [
+      [
+        "Find a service that finishes at the library.",
+        "找到以图书馆为终点的线路。"
+      ],
+      [
+        "Find a service that finishes at the park.",
+        "找到以公园为终点的线路。"
+      ]
+    ],
+    "records": [
+      [
+        "Pier → Market → Library",
+        "码头 → 市场 → 图书馆"
+      ],
+      [
+        "Pier → Market → Park",
+        "码头 → 市场 → 公园"
+      ],
+      [
+        "Library → Market → Pier",
+        "图书馆 → 市场 → 码头"
+      ]
+    ],
+    "worked": [
+      "Trace the line in its travel direction. The same labels can appear on a return service in reverse order.",
+      "按行进方向追踪线路。返程可能以相反顺序出现相同站名。"
+    ],
+    "recover": [
+      "Reopen route details and check the final stop. A schematic shows connections and may not show actual distances.",
+      "重新打开详情核对终点。路线示意表达连接关系，未必表示真实距离。"
+    ],
+    "question": [
+      "The library appears halfway along the line. Is it the endpoint?",
+      "线路中途出现图书馆，它就是终点吗？"
+    ],
+    "answers": [
+      [
+        "Check the ordered stops and direction.",
+        "查看站点顺序和方向。"
+      ],
+      [
+        "Every named stop is an endpoint.",
+        "每个有名称的站都是终点。"
+      ]
+    ]
+  },
+  {
+    "id": "T2",
+    "area": "travel",
+    "title": [
+      "Weigh time against transfers",
+      "权衡用时与换乘"
+    ],
+    "situation": [
+      "You can reach the same library by staying on one service or by changing vehicles.",
+      "到同一图书馆，可以直达，也可以换乘。"
+    ],
+    "concept": [
+      "A transfer means leaving one service and boarding another. Compare the time and number of changes against this trip’s needs.",
+      "换乘意味着下车再搭乘另一趟。请结合本次需要比较用时和换乘数。"
+    ],
+    "goals": [
+      [
+        "Choose the journey with no vehicle change.",
+        "选择无需换车的行程。"
+      ],
+      [
+        "Choose the quickest journey when one change is acceptable.",
+        "可以接受一次换乘，选择用时最短的行程。"
+      ]
+    ],
+    "records": [
+      [
+        "River line · 32 min · direct",
+        "滨河线 · 32 分钟 · 直达"
+      ],
+      [
+        "Market link · 22 min · one change",
+        "市场联络线 · 22 分钟 · 换乘一次"
+      ],
+      [
+        "Hill link · 28 min · two changes",
+        "山道线 · 28 分钟 · 换乘两次"
+      ]
+    ],
+    "worked": [
+      "The direct route takes longer here. It still fits a brief that asks you to stay on one vehicle.",
+      "本例直达较慢，但符合全程无需换车的要求。"
+    ],
+    "recover": [
+      "When plans change, open the route row again. Explain the trade-off to a companion before saving.",
+      "计划改变时重新打开路线一行，先向同伴解释取舍，再保存。"
+    ],
+    "question": [
+      "Must the shortest time always win?",
+      "用时最短的一定最合适吗？"
+    ],
+    "answers": [
+      [
+        "Compare the stated travel preference.",
+        "需要结合本次出行偏好。"
+      ],
+      [
+        "Yes, time overrides all other needs.",
+        "是，时间优先于其他需求。"
+      ]
+    ]
+  },
+  {
+    "id": "T3",
+    "area": "travel",
+    "title": [
+      "Recover when a journey changes",
+      "行程变化后重新规划"
+    ],
+    "situation": [
+      "The usual bridge stop is closed. Your saved itinerary still lists it.",
+      "常用的桥头站关闭，收藏行程却仍显示该站。"
+    ],
+    "concept": [
+      "A saved route is a previous plan. Recheck current stop availability and the destination before relying on it.",
+      "收藏线路是先前计划。使用前应重新核对可用站点和终点。"
+    ],
+    "goals": [
+      [
+        "Reach the library using an open stop.",
+        "从开放站点到达图书馆。"
+      ],
+      [
+        "Reach the clinic using an open stop.",
+        "从开放站点到达门诊。"
+      ]
+    ],
+    "records": [
+      [
+        "Market open → Library",
+        "市场开放 → 图书馆"
+      ],
+      [
+        "Square open → Clinic",
+        "广场开放 → 门诊"
+      ],
+      [
+        "Bridge closed → Library",
+        "桥头关闭 → 图书馆"
+      ]
+    ],
+    "worked": [
+      "Retain the destination and replace the unavailable leg. Read the revised itinerary before saving it.",
+      "保留目的地，替换不可用的一段，保存前阅读更新后的行程。"
+    ],
+    "recover": [
+      "If a favourite still shows the old stop, inspect and replace the saved plan. Real travel needs current operator information.",
+      "收藏中仍显示旧站时，请查看并替换方案。真实出行应看运营方的最新信息。"
+    ],
+    "question": [
+      "Does a saved itinerary show that its stops are open today?",
+      "已保存行程能证明今天站点开放吗？"
+    ],
+    "answers": [
+      [
+        "Check current availability.",
+        "还要查当前可用情况。"
+      ],
+      [
+        "Saving guarantees availability.",
+        "保存就代表可用。"
+      ]
+    ]
+  },
+  {
+    "id": "P1",
+    "area": "shop",
+    "title": [
+      "Compare product and pack size",
+      "比较商品与包装规格"
+    ],
+    "situation": [
+      "A shopping list asks for a single cloth. The same picture appears on several packs.",
+      "清单需要一块抹布，好几种包装使用同样的图片。"
+    ],
+    "concept": [
+      "A product name, pack size and price describe different things. One pack may contain several items.",
+      "品名、包装规格和价格是不同字段。一包可能含多件。"
+    ],
+    "goals": [
+      [
+        "Find one cloth in a single pack.",
+        "找到单块装抹布。"
+      ],
+      [
+        "Find the pair sold together as one pack.",
+        "找到两块一包装的商品。"
+      ]
+    ],
+    "records": [
+      [
+        "Cotton cloth · 1 per pack · ¥4",
+        "棉抹布 · 1 块装 · 4 元"
+      ],
+      [
+        "Cotton cloth · 2 per pack · ¥7",
+        "棉抹布 · 2 块装 · 7 元"
+      ],
+      [
+        "Paper towels · 2 rolls · ¥9",
+        "厨房纸 · 2 卷装 · 9 元"
+      ]
+    ],
+    "worked": [
+      "Read the unit beside the price before choosing the item. Two pieces in one pack is still one basket line.",
+      "选购前先读价格旁的单位。两件一包仍可对应购物篮的一行。"
+    ],
+    "recover": [
+      "Open product details again if the picture is familiar but the unit differs. In another shop look for size or contents.",
+      "图片熟悉但单位不符时，重新查看详情。在其他商店可查找规格或内含数量。"
+    ],
+    "question": [
+      "Two pieces per pack and quantity one means what?",
+      "两件装且数量为一是什么意思？"
+    ],
+    "answers": [
+      [
+        "One pack containing two pieces.",
+        "一包含两件。"
+      ],
+      [
+        "Two separate packs.",
+        "两包商品。"
+      ]
+    ]
+  },
+  {
+    "id": "P2",
+    "area": "shop",
+    "title": [
+      "Adjust basket quantities",
+      "调整购物篮数量"
+    ],
+    "situation": [
+      "A bag was added twice when you meant to add it once.",
+      "本来只想加一个袋子，却点了两次。"
+    ],
+    "concept": [
+      "Quantity counts units of the selected product. The line total is unit price multiplied by quantity.",
+      "数量表示所选商品的份数，小计等于单价乘以份数。"
+    ],
+    "goals": [
+      [
+        "Prepare one bag at ¥3 each.",
+        "准备一个单价 3 元的袋子。"
+      ],
+      [
+        "Prepare two bags at ¥3 each.",
+        "准备两个单价 3 元的袋子。"
+      ]
+    ],
+    "records": [
+      [
+        "1 bag · ¥3",
+        "1 个 · 3 元"
+      ],
+      [
+        "2 bags · ¥6",
+        "2 个 · 6 元"
+      ],
+      [
+        "3 bags · ¥9",
+        "3 个 · 9 元"
+      ]
+    ],
+    "worked": [
+      "Read the resulting quantity after a press. If the field says two, a further plus means three.",
+      "按一次后先看数量。显示二时，再按加号会变成三。"
+    ],
+    "recover": [
+      "Decrease an excess unit and inspect the updated total. The full basket lets you increase and decrease quantities directly.",
+      "多了一件可减少一件，再检查小计。完整购物篮可以直接增减数量。"
+    ],
+    "question": [
+      "Two ¥3 bags should show which line total?",
+      "两个单价三元的袋子应显示多少小计？"
+    ],
+    "answers": [
+      [
+        "¥6.",
+        "6 元。"
+      ],
+      [
+        "¥3.",
+        "3 元。"
+      ]
+    ]
+  },
+  {
+    "id": "P3",
+    "area": "shop",
+    "title": [
+      "Check fulfilment before saving",
+      "保存前核对取货方式"
+    ],
+    "situation": [
+      "The basket has the right items, but the collection desk may be wrong.",
+      "购物篮商品正确，自提点却可能不对。"
+    ],
+    "concept": [
+      "A basket is an editable list. Collection and delivery describe different ways of receiving the same goods.",
+      "购物篮是可编辑清单，自提和配送是取得同一商品的不同方式。"
+    ],
+    "goals": [
+      [
+        "Arrange collection at the east desk.",
+        "安排在东服务台自取。"
+      ],
+      [
+        "Arrange collection at the west desk.",
+        "安排在西服务台自取。"
+      ]
+    ],
+    "records": [
+      [
+        "East desk · collection",
+        "东台 · 自提"
+      ],
+      [
+        "West desk · collection",
+        "西台 · 自提"
+      ],
+      [
+        "Delivery · next morning",
+        "配送 · 次日上午"
+      ]
+    ],
+    "worked": [
+      "Check goods, quantity, total and collection point together. A total alone cannot confirm the destination.",
+      "一起核对商品、数量、小计和自提点。金额正确不能证明地点正确。"
+    ],
+    "recover": [
+      "Return to fulfilment, change the desk and save the revised basket. No practice action charges an account.",
+      "返回取货方式修改地点，再保存购物篮。练习不会扣费。"
+    ],
+    "question": [
+      "The total matches. What still needs checking?",
+      "总金额相符，还要看什么？"
+    ],
+    "answers": [
+      [
+        "Pickup location or delivery method.",
+        "取货点或配送方式。"
+      ],
+      [
+        "Nothing else can differ.",
+        "其他信息一定也正确。"
+      ]
+    ]
+  },
+  {
+    "id": "D1",
+    "area": "meal",
+    "title": [
+      "Read a menu and its portions",
+      "读懂菜单与份量"
+    ],
+    "situation": [
+      "You are choosing a meal for one. A menu photo shows a dish and an optional side together.",
+      "你在为一人点餐，菜单图片把主菜与可选配菜摆在一起。"
+    ],
+    "concept": [
+      "A main dish is the item ordered. A side or topping can be an extra choice. The picture may show more than the base order includes.",
+      "主菜是所点商品，配菜和加料可能要另外选择。图片可能比基础餐包含的内容更多。"
+    ],
+    "goals": [
+      [
+        "Choose a single noodle bowl without a side.",
+        "选择一份不含配菜的面。"
+      ],
+      [
+        "Choose the set that includes a bowl and vegetables.",
+        "选择包含面和蔬菜的套餐。"
+      ]
+    ],
+    "records": [
+      [
+        "Noodle bowl · single",
+        "面碗 · 单份"
+      ],
+      [
+        "Noodle set · with vegetables",
+        "面套餐 · 含蔬菜"
+      ],
+      [
+        "Vegetable side · extra",
+        "蔬菜配菜 · 加点"
+      ]
+    ],
+    "worked": [
+      "Look for the included items. A vegetable side by itself is a different order from a bowl with vegetables.",
+      "查看包含的商品。单点蔬菜与包含蔬菜的面不是同一份餐。"
+    ],
+    "recover": [
+      "Reopen the menu details and compare the item line before adding it. Where ingredients matter, verify them with the real provider.",
+      "返回菜单详情，比对商品行后再添加。涉及成分时需向实际商家核实。"
+    ],
+    "question": [
+      "A photo shows a side dish. How can you tell whether it is included?",
+      "图片上有配菜，怎样确认是否包含？"
+    ],
+    "answers": [
+      [
+        "Read the set contents.",
+        "查看套餐内容。"
+      ],
+      [
+        "Assume everything pictured is included.",
+        "图片里的一定全部包含。"
+      ]
+    ]
+  },
+  {
+    "id": "D2",
+    "area": "meal",
+    "title": [
+      "Change a dish without adding a second one",
+      "修改菜品而不重复加购"
+    ],
+    "situation": [
+      "Your meal ticket already has a dish. A companion asks for a different topping.",
+      "餐单已有一道菜，同伴想换一种配料。"
+    ],
+    "concept": [
+      "Editing options changes one line. Adding the dish again can leave both versions on the ticket.",
+      "修改选项会更改原来一行，再加一次可能会留下两份。"
+    ],
+    "goals": [
+      [
+        "Keep one bowl and choose spring onion.",
+        "保留一碗并选择葱花。"
+      ],
+      [
+        "Keep one bowl and choose the plain option.",
+        "保留一碗并选择原味。"
+      ]
+    ],
+    "records": [
+      [
+        "One bowl · spring onion",
+        "一碗 · 葱花"
+      ],
+      [
+        "One bowl · plain",
+        "一碗 · 原味"
+      ],
+      [
+        "Two bowls · both versions",
+        "两碗 · 两种口味"
+      ]
+    ],
+    "worked": [
+      "Read both the quantity and topping after making a change. A plain option is only the labelled selection in this fictional menu.",
+      "修改后同时核对数量和配料。原味仅表示本虚构菜单中的选项。"
+    ],
+    "recover": [
+      "Remove any duplicate and reread the ticket. For actual allergies ask the provider about ingredients and preparation.",
+      "删除重复项，再读餐单。真实过敏情况需向商家核实成分和制作方式。"
+    ],
+    "question": [
+      "Which field reveals an accidentally duplicated meal?",
+      "哪个字段能发现重复点餐？"
+    ],
+    "answers": [
+      [
+        "Quantity on the order.",
+        "订单数量。"
+      ],
+      [
+        "The restaurant name.",
+        "餐厅名称。"
+      ]
+    ]
+  },
+  {
+    "id": "D3",
+    "area": "meal",
+    "title": [
+      "Match an order to a pickup ticket",
+      "核对订单与取餐凭据"
+    ],
+    "situation": [
+      "Two pickup slips show the same dish at different desks and times.",
+      "两张取餐单的菜相同，地点和时间却不同。"
+    ],
+    "concept": [
+      "The ticket identifies the order, the pickup desk and when it will be ready. A draft may still change.",
+      "凭据标明订单、取餐台和时间，草稿则仍可修改。"
+    ],
+    "goals": [
+      [
+        "Find the confirmed lunch order at Desk A.",
+        "找到 A 台已确认的午餐订单。"
+      ],
+      [
+        "Find the confirmed evening order at Desk B.",
+        "找到 B 台已确认的晚餐订单。"
+      ]
+    ],
+    "records": [
+      [
+        "A12 · Desk A · 12:00 · saved",
+        "A12 · A 台 · 12:00 · 已保存"
+      ],
+      [
+        "B18 · Desk B · 18:00 · saved",
+        "B18 · B 台 · 18:00 · 已保存"
+      ],
+      [
+        "A19 · Desk A · 12:00 · draft",
+        "A19 · A 台 · 12:00 · 草稿"
+      ]
+    ],
+    "worked": [
+      "Use the saved status together with desk and time. A matching dish name alone is ambiguous.",
+      "同时查看保存状态、服务台和时间，菜名相同不足以区分。"
+    ],
+    "recover": [
+      "If the ticket is still editable, review it before confirming. Locate the final reference rather than submitting twice.",
+      "若餐单仍可修改，请确认前再核对。应寻找最终编号，避免重复提交。"
+    ],
+    "question": [
+      "Two identical bowls are ready. Which one is yours in the simulation?",
+      "两碗相同的餐好了，怎样核对模拟订单？"
+    ],
+    "answers": [
+      [
+        "Match the pickup reference and desk.",
+        "比对取餐编号和服务台。"
+      ],
+      [
+        "Choose the first matching photo.",
+        "选第一张相同的图片。"
+      ]
+    ]
+  },
+  {
+    "id": "B1",
+    "area": "living",
+    "title": [
+      "Find the right household service",
+      "找到对应的生活服务"
+    ],
+    "situation": [
+      "The corridor light needs repair. A household directory lists several desks.",
+      "楼道灯需要维修，生活服务名录列有多个窗口。"
+    ],
+    "concept": [
+      "A service category describes the work a desk handles. A billing desk can explain charges but may not arrange a repair.",
+      "服务类别说明窗口处理什么业务。账务台能解释费用，但可能不安排维修。"
+    ],
+    "goals": [
+      [
+        "Find the desk for a shared-area repair.",
+        "找到公共区域维修窗口。"
+      ],
+      [
+        "Find the desk that explains a statement.",
+        "找到账单咨询窗口。"
+      ]
+    ],
+    "records": [
+      [
+        "Maintenance · shared areas",
+        "维修 · 公共区域"
+      ],
+      [
+        "Accounts · statement enquiries",
+        "账务 · 账单查询"
+      ],
+      [
+        "Deliveries · parcel pickup",
+        "配送 · 取件"
+      ]
+    ],
+    "worked": [
+      "Check the scope of the desk before opening a request. The title and service description work together.",
+      "发起申请前先读服务范围。窗口名称和说明需要结合阅读。"
+    ],
+    "recover": [
+      "If the category is wrong, return to the directory and choose another desk. No real address or account is needed here.",
+      "类别错误时返回名录重新选择。本练习无需真实地址或账号。"
+    ],
+    "question": [
+      "Which description points to a repair enquiry?",
+      "哪种说明指向报修服务？"
+    ],
+    "answers": [
+      [
+        "Responsibility for maintenance.",
+        "负责设施维修。"
+      ],
+      [
+        "A notice about statement dates.",
+        "账单日期通知。"
+      ]
+    ]
+  },
+  {
+    "id": "B2",
+    "area": "living",
+    "title": [
+      "Read the period on a statement",
+      "读懂账单周期"
+    ],
+    "situation": [
+      "Two statements arrived on the same date, but they cover different months.",
+      "两张账单同一天收到，涵盖月份却不同。"
+    ],
+    "concept": [
+      "Issue date says when a statement was made. Service period says which use it covers. Amount and reference identify the line to check.",
+      "出单日期说明生成时间，服务周期说明涵盖期间。金额和编号帮助定位账目。"
+    ],
+    "goals": [
+      [
+        "Find April water use for ¥36.",
+        "找到四月用水 36 元的记录。"
+      ],
+      [
+        "Find May water use for ¥39.",
+        "找到五月用水 39 元的记录。"
+      ]
+    ],
+    "records": [
+      [
+        "W04 · April · ¥36",
+        "W04 · 四月 · 36 元"
+      ],
+      [
+        "W05 · May · ¥39",
+        "W05 · 五月 · 39 元"
+      ],
+      [
+        "E04 · April electricity · ¥36",
+        "E04 · 四月电费 · 36 元"
+      ]
+    ],
+    "worked": [
+      "A matching amount can belong to another service. Read the period, service and reference together.",
+      "相同金额可能来自其他服务。请一起核对周期、类型和编号。"
+    ],
+    "recover": [
+      "Return to the statement list when the period differs. In another service look for billing period rather than notification date.",
+      "周期不符时返回清单。在其他服务里找账期，不要只看通知日期。"
+    ],
+    "question": [
+      "A bill issued in May can cover what period?",
+      "五月出具的账单对应哪个月份？"
+    ],
+    "answers": [
+      [
+        "Read the service period printed on it.",
+        "查看标明的服务周期。"
+      ],
+      [
+        "It must cover May.",
+        "一定是五月。"
+      ]
+    ]
+  },
+  {
+    "id": "B3",
+    "area": "living",
+    "title": [
+      "Recognise a duplicate reminder",
+      "识别重复提醒"
+    ],
+    "situation": [
+      "A second notice arrives after a household statement was marked processed.",
+      "一笔家庭账单处理后又收到一条提醒。"
+    ],
+    "concept": [
+      "Repeated references can point to one obligation. Similar amounts alone do not establish duplication.",
+      "相同编号可能指向同一笔账目，仅金额相同不能证明重复。"
+    ],
+    "goals": [
+      [
+        "Locate the reminder for processed reference W04.",
+        "找到已处理编号 W04 的提醒。"
+      ],
+      [
+        "Locate the new statement W05 awaiting review.",
+        "找到待核对的新账单 W05。"
+      ]
+    ],
+    "records": [
+      [
+        "W04 · processed · reminder copy",
+        "W04 · 已处理 · 重复提醒"
+      ],
+      [
+        "W05 · pending · first notice",
+        "W05 · 待处理 · 首次通知"
+      ],
+      [
+        "E04 · processed · electricity",
+        "E04 · 已处理 · 电费"
+      ]
+    ],
+    "worked": [
+      "Compare the identifier and processed status before acting on another notice.",
+      "处理下一条通知前，先比对编号和处理状态。"
+    ],
+    "recover": [
+      "If the period or reference differs, set it aside for a separate check. Use the service’s own history before paying anything in real life.",
+      "若周期或编号不同，单独留待核查。现实中付款前应先查服务自身的历史记录。"
+    ],
+    "question": [
+      "Do two equal amounts prove that notices are duplicates?",
+      "金额相同能证明通知重复吗？"
+    ],
+    "answers": [
+      [
+        "Compare reference and period.",
+        "还要对照编号与周期。"
+      ],
+      [
+        "Yes, amount identifies an obligation.",
+        "是，金额就能标识账目。"
+      ]
+    ]
+  },
+  {
+    "id": "L1",
+    "area": "study",
+    "title": [
+      "Choose a lesson for a specific goal",
+      "按目标选课"
+    ],
+    "situation": [
+      "You want to read more comfortably. Several lessons are available in the same library.",
+      "你想更舒适地阅读，同一课程库中有多个主题。"
+    ],
+    "concept": [
+      "A course title names a topic. The learning objective describes what you can practise in it.",
+      "标题说明主题，学习目标说明可以练习的具体操作。"
+    ],
+    "goals": [
+      [
+        "Find the lesson that changes reading size.",
+        "找到能练习调整字号的课程。"
+      ],
+      [
+        "Find the lesson that changes listening speed.",
+        "找到能练习调整朗读速度的课程。"
+      ]
+    ],
+    "records": [
+      [
+        "Reading controls · adjust type",
+        "阅读设置 · 调整字号"
+      ],
+      [
+        "Listening controls · change speed",
+        "听读设置 · 调整速度"
+      ],
+      [
+        "Travel map · compare routes",
+        "出行地图 · 比较路线"
+      ]
+    ],
+    "worked": [
+      "Open the objective before choosing. A broad digital skills title can contain many different activities.",
+      "选择前查看目标。“数字技能”这一大类可能包含多种练习。"
+    ],
+    "recover": [
+      "Return to the library when the preview teaches another skill. Save the suitable lesson if you want to come back later.",
+      "预览内容不合适时返回课程库，可收藏合适课程以便稍后学习。"
+    ],
+    "question": [
+      "Where can you check what you will actually practise?",
+      "在哪里能查到实际练习什么？"
+    ],
+    "answers": [
+      [
+        "Read the learning objective.",
+        "阅读学习目标。"
+      ],
+      [
+        "Look only at the course cover.",
+        "只看课程封面。"
+      ]
+    ]
+  },
+  {
+    "id": "L2",
+    "area": "study",
+    "title": [
+      "Control a demonstration at your pace",
+      "按自己的节奏控制演示"
+    ],
+    "situation": [
+      "A demonstration moves on while you are still checking the previous screen.",
+      "你还在核对上一屏，演示已经继续播放。"
+    ],
+    "concept": [
+      "Pause holds the current position. Replay returns to an earlier explanation. Captions show the words even when sound is off.",
+      "暂停会保留当前位置；重播可以再看先前讲解；关闭声音时仍可阅读字幕。"
+    ],
+    "goals": [
+      [
+        "Hold the current explanation while checking the screen.",
+        "核对画面时停在当前讲解。"
+      ],
+      [
+        "Return to the beginning of the explanation.",
+        "回到讲解开头重新观看。"
+      ]
+    ],
+    "records": [
+      [
+        "Pause here",
+        "在此暂停"
+      ],
+      [
+        "Replay from the start",
+        "从头重播"
+      ],
+      [
+        "Go to the next chapter",
+        "进入下一章"
+      ]
+    ],
+    "worked": [
+      "Pause the worked example, read the instruction, then resume. Slower playback and captions can be used together.",
+      "暂停示范，读完提示再继续。慢速播放和字幕可以同时使用。"
+    ],
+    "recover": [
+      "If you missed the action, replay the current chapter. Control of playback stays with you during every lesson.",
+      "若错过了操作，可重播当前章节。每门课都由学习者控制播放节奏。"
+    ],
+    "question": [
+      "You want more time with the current screen. What does pause preserve?",
+      "想在当前画面多停留，暂停会保留什么？"
+    ],
+    "answers": [
+      [
+        "The current playback position.",
+        "当前播放位置。"
+      ],
+      [
+        "A completed-course record.",
+        "课程完成记录。"
+      ]
+    ]
+  },
+  {
+    "id": "L3",
+    "area": "study",
+    "title": [
+      "Resume at a saved place",
+      "从保存的位置继续"
+    ],
+    "situation": [
+      "Yesterday you bookmarked a lesson. Today the library also offers a fresh start.",
+      "昨天收藏了课程，今天课程库还提供从头开始的入口。"
+    ],
+    "concept": [
+      "A bookmark saves a destination. A progress marker identifies a place within it. Completion records an activity you finished.",
+      "书签保存入口，进度标记保存课内位置，完成记录表示做完了某项活动。"
+    ],
+    "goals": [
+      [
+        "Resume the reading lesson at chapter two.",
+        "从阅读课第二章继续。"
+      ],
+      [
+        "Resume the listening lesson at chapter three.",
+        "从听读课第三章继续。"
+      ]
+    ],
+    "records": [
+      [
+        "Reading · chapter 2 · saved",
+        "阅读 · 第 2 章 · 已保存"
+      ],
+      [
+        "Listening · chapter 3 · saved",
+        "听读 · 第 3 章 · 已保存"
+      ],
+      [
+        "Reading · chapter 1 · beginning",
+        "阅读 · 第 1 章 · 开头"
+      ]
+    ],
+    "worked": [
+      "Check the lesson and the chapter together. Starting again can be useful, but it will not take you to the saved point.",
+      "同时核对课程与章节。从头学习也有价值，但不会回到原先位置。"
+    ],
+    "recover": [
+      "If a bookmark opens the wrong place, reopen the saved list and change the chapter. Explain how you would find it next time.",
+      "书签位置不对时重新打开收藏，修改章节。试着说明下次怎样找回。"
+    ],
+    "question": [
+      "What distinguishes saved progress from a favourite?",
+      "进度标记与收藏有何区别？"
+    ],
+    "answers": [
+      [
+        "A place within the activity.",
+        "标记活动内的位置。"
+      ],
+      [
+        "A guarantee of mastery.",
+        "证明已经掌握。"
+      ]
+    ]
+  }
+]

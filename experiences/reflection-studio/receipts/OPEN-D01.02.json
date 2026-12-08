@@ -1,0 +1,21 @@
+{
+  "requestUTF8": "{\"model\": \"local\", \"messages\": [{\"role\": \"user\", \"content\": \"Read the fictional teaching note. Propose one short open code, an exact phrase copied from the text as evidence, and a missing piece of context. Do not score the teacher. Text: I took the silence to mean the question was too hard. I had not yet read the cards.\"}], \"temperature\": 0, \"seed\": 42, \"max_tokens\": 160, \"response_format\": {\"type\": \"json_schema\", \"json_schema\": {\"name\": \"concept\", \"schema\": {\"type\": \"object\", \"properties\": {\"concept\": {\"type\": \"string\", \"maxLength\": 100}, \"quote\": {\"type\": \"string\", \"maxLength\": 100}, \"missingContext\": {\"type\": \"string\", \"maxLength\": 100}}, \"required\": [\"concept\", \"quote\", \"missingContext\"], \"additionalProperties\": false}}}}",
+  "responseUTF8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"concept\\\": \\\"I took the silence to mean the question was too hard.\\\",\\n  \\\"quote\\\": \\\"I took the silence to mean the question was too hard.\\\",\\n  \\\"missingContext\\\": \\\"I took the silence to mean the question was too hard.\\\"\\n}\"}}],\"created\":1796580569,\"model\":\"bench/small.gguf\",\"system_fingerprint\":\"b11146-7fe450e19\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":64,\"prompt_tokens\":88,\"total_tokens\":152,\"prompt_tokens_details\":{\"cached_tokens\":62}},\"id\":\"chatcmpl-weYH2T6TBf4Uqr3Fk7sqfUlBSTdjtUca\",\"timings\":{\"cache_n\":62,\"prompt_n\":26,\"prompt_ms\":61.801,\"prompt_per_token_ms\":2.3769615384615386,\"prompt_per_second\":420.70516658306497,\"predicted_n\":64,\"predicted_ms\":348.793,\"predicted_per_token_ms\":5.536396825396825,\"predicted_per_second\":180.62289094104526}}",
+  "run": {
+    "id": "OPEN-D01.02",
+    "segment": "D01.02",
+    "promptVersion": "open-en-1",
+    "model": "SmolLM2-135M-Instruct Q4_K_M",
+    "language": "en",
+    "source": "recorded_local_model",
+    "requestSha256": "9bab9c2ba6b5edc2477c0656706b085e65b8c83ad2e4ca4df5c026e5e9bc595e",
+    "responseSha256": "42f5fdbf04d69a43bce94e2b3af060124e32b961716806dac6622d3cf59872d3",
+    "timestamp": "2026-12-06T18:09:29.355350+00:00",
+    "output": {
+      "concept": "I took the silence to mean the question was too hard.",
+      "quote": "I took the silence to mean the question was too hard.",
+      "missingContext": "I took the silence to mean the question was too hard."
+    },
+    "valid": true
+  }
+}

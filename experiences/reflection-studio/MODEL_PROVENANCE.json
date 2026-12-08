@@ -1,0 +1,36 @@
+{
+  "type": "recorded_local_inference",
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "quantisation": "bartowski/SmolLM2-135M-Instruct-GGUF · Q4_K_M",
+  "weightsSha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+  "runtime": "llama.cpp llama-server build 11146 / 7fe450e19",
+  "computation": "local CPU, 4 threads, n_gpu_layers 0, context 2048, offline, loopback port 19286",
+  "sampling": {
+    "temperature": 0,
+    "seed": 42
+  },
+  "promptVersions": {
+    "constrained-en-1": {
+      "records": 30,
+      "max_tokens": 240,
+      "rationale": "selected from authored options",
+      "alternative": "selected from authored options",
+      "uncertainty": "Not a separately estimated model probability. Abstention is allowed; every output requires review."
+    },
+    "open-en-1": {
+      "records": 3,
+      "max_tokens": 160,
+      "missingContext": "free model text",
+      "invalidExactQuotes": 2
+    }
+  },
+  "corpusVersion": "1.0",
+  "codebookVersion": "1.0",
+  "language": "en",
+  "executedUTC": "2026-12-06T17:57:46.583939+00:00",
+  "training": "No new training or fine tuning",
+  "weightsRedistributed": false,
+  "remoteSubmissions": 0,
+  "files": "receipts/*.json store requestUTF8 and responseUTF8; indexes retain SHA-256 digests of both strings encoded as UTF-8. Invalid open quotes retain the original output.",
+  "runParametersNote": "See each raw request and corresponding response for the settings actually supplied and fingerprint reported."
+}

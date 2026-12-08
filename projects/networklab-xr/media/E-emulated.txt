@@ -1,0 +1,2 @@
+00:00:00.000  Emulated WebXR interaction and desktop follow-up. The controller patches two cables, probes and tests the receiver.
+模拟 WebXR 与返回桌面后的操作。控制器连接两根线缆、探测并测试接收端。

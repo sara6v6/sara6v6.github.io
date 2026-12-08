@@ -1,0 +1,21 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.996 position:50%,center size:90% align:center
+黑屏可能有不同原因。
+先预测信号在哪里中断。
+
+00:00:03.996 --> 00:00:08.167 position:50%,center size:90% align:center
+检查发布端。
+还有信号可供解码吗？
+
+00:00:08.167 --> 00:00:12.296 position:50%,center size:90% align:center
+重新接通局域网上行。
+保持接收端设置不变。
+
+00:00:12.296 --> 00:00:16.345 position:50%,center size:90% align:center
+重新测试。
+现在接收端能播放画面。
+
+00:00:16.345 --> 00:00:22.880 position:50%,center size:90% align:center
+为本次测试保存解释。
+情境B仍需单独调查。

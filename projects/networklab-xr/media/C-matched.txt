@@ -1,0 +1,23 @@
+00:00:00.000  The receiver is dark. Follow the uplink from router output to platform input.
+接收端黑屏。从路由器输出沿上行线查到平台输入。
+
+00:00:04.434  Carry the plug across the patch strip. Its position follows the held offset.
+握住插头越过接线区。插头保留抓取瞬间的偏移。
+
+00:00:09.212  The socket ring marks a compatible target. Release issues the patch command.
+插座环标示可用目标。释放插头后模型执行连接。
+
+00:00:12.672  One accepted link updates the topology and signal display. The receiver now plays the field feed.
+同一次连接更新了拓扑与信号流，接收端现在播放现场画面。
+
+00:00:18.133  The receiver is dark. Follow the uplink from router output to platform input.
+接收端黑屏。从路由器输出沿上行线查到平台输入。
+
+00:00:20.738  Select the same uplink and the same platform input. The cable stays at rest.
+选择同一根上行线及同一个平台输入，此时线缆仍在原位。
+
+00:00:24.888  Confirm the endpoint pair to submit the command.
+确认两个端点，提交连接命令。
+
+00:00:28.500  One accepted link updates the topology and signal display. The receiver now plays the field feed.
+同一次连接更新了拓扑与信号流，接收端现在播放现场画面。

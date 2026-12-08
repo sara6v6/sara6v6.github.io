@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "app_version": "1.0.0",
+  "simulation_version": "broadcast-1",
+  "id": "8e333a34-1cbf-42f2-83a2-20fad928dd4f",
+  "source": "xr_emulation",
+  "condition": "direct",
+  "set": "A",
+  "mode": "guided",
+  "input": "xr-controller",
+  "device": "emulated-xr",
+  "assignment": "operator-selected",
+  "started_at": "2026-12-07T13:39:12.854Z",
+  "status": "ended",
+  "attempts": [
+    {
+      "id": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "task": "build",
+      "set": "A",
+      "stage": 0,
+      "status": "abandoned",
+      "prediction": "",
+      "explanation": "",
+      "readings": [],
+      "tests": [],
+      "cases": [],
+      "hints": 0,
+      "state": {
+        "links": {
+          "audio": "enc-audio",
+          "lan": "sw-lan",
+          "trunk": "rt-trunk",
+          "stream": "rx-stream",
+          "video": "enc-video"
+        },
+        "codec": "AVC",
+        "decoder": "AVC",
+        "video": 5,
+        "audio": 0.128,
+        "nominal": 8,
+        "factor": 0.9,
+        "revision": 1
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "e5e627a6-78c5-4857-86ef-03c661015a20",
+      "seq": 1,
+      "time_ms": 0,
+      "visible_ms": 0,
+      "timestamp": "2026-12-07T13:39:12.854Z",
+      "session": "8e333a34-1cbf-42f2-83a2-20fad928dd4f",
+      "condition": "direct",
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "task": "build",
+      "stage": 0,
+      "type": "session_started",
+      "detail": {}
+    },
+    {
+      "id": "f63a2fdc-d0ee-46a4-9884-434232660477",
+      "seq": 2,
+      "time_ms": 0,
+      "visible_ms": 0,
+      "timestamp": "2026-12-07T13:39:12.854Z",
+      "session": "8e333a34-1cbf-42f2-83a2-20fad928dd4f",
+      "condition": "direct",
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "task": "build",
+      "stage": 0,
+      "type": "task_started",
+      "detail": {
+        "state": {
+          "links": {
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        }
+      }
+    },
+    {
+      "id": "82ef1cd0-b547-42fc-9d25-cdf1c9fe833e",
+      "seq": 3,
+      "time_ms": 49,
+      "visible_ms": 49,
+      "timestamp": "2026-12-07T13:39:12.903Z",
+      "session": "8e333a34-1cbf-42f2-83a2-20fad928dd4f",
+      "condition": "direct",
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "task": "build",
+      "stage": 0,
+      "type": "xr_entered",
+      "detail": {
+        "provenance": "emulated"
+      }
+    },
+    {
+      "id": "fde64761-4aa3-42ad-a3b5-256ab90c6305",
+      "seq": 4,
+      "time_ms": 976,
+      "visible_ms": 976,
+      "timestamp": "2026-12-07T13:39:13.829Z",
+      "session": "8e333a34-1cbf-42f2-83a2-20fad928dd4f",
+      "condition": "direct",
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "task": "build",
+      "stage": 0,
+      "type": "grab_started",
+      "detail": {
+        "cable": "video"
+      }
+    },
+    {
+      "id": "3e42501a-9d8c-432a-b0de-c0e5aedb3503",
+      "seq": 5,
+      "time_ms": 1251,
+      "visible_ms": 1251,
+      "timestamp": "2026-12-07T13:39:14.105Z",
+      "session": "8e333a34-1cbf-42f2-83a2-20fad928dd4f",
+      "condition": "direct",
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "task": "build",
+      "stage": 0,
+      "type": "snap_candidate_entered",
+      "detail": {
+        "target": "enc-video"
+      }
+    },
+    {
+      "id": "0783d574-092b-4c6e-8085-809e8678ddb5",
+      "seq": 6,
+      "time_ms": 1823,
+      "visible_ms": 1823,
+      "timestamp": "2026-12-07T13:39:14.677Z",
+      "session": "8e333a34-1cbf-42f2-83a2-20fad928dd4f",
+      "condition": "direct",
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "task": "build",
+      "stage": 0,
+      "type": "grab_released",
+      "detail": {
+        "cable": "video",
+        "cancel": false,
+        "distance_m": 9.31382031403505e-8,
+        "angle_rad": 0
+      }
+    },
+    {
+      "id": "428f9681-9819-4445-8875-b252feba63a7",
+      "seq": 7,
+      "time_ms": 1823,
+      "visible_ms": 1823,
+      "timestamp": "2026-12-07T13:39:14.677Z",
+      "session": "8e333a34-1cbf-42f2-83a2-20fad928dd4f",
+      "condition": "direct",
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "task": "build",
+      "stage": 0,
+      "type": "connection_attempted",
+      "detail": {
+        "kind": "connect",
+        "id": "video",
+        "target": "enc-video"
+      }
+    },
+    {
+      "id": "e349d340-3cdf-4a57-a5f2-b7e7ccf7831c",
+      "seq": 8,
+      "time_ms": 1823,
+      "visible_ms": 1823,
+      "timestamp": "2026-12-07T13:39:14.677Z",
+      "session": "8e333a34-1cbf-42f2-83a2-20fad928dd4f",
+      "condition": "direct",
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "task": "build",
+      "stage": 0,
+      "type": "connection_created",
+      "detail": {
+        "kind": "connect",
+        "id": "video",
+        "target": "enc-video",
+        "before": {
+          "links": {
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        },
+        "after": {
+          "links": {
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream",
+            "video": "enc-video"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "fee164f5-1a80-4627-aa6f-948ec4ac6ac7",
+      "seq": 9,
+      "time_ms": 2424,
+      "visible_ms": 2424,
+      "timestamp": "2026-12-07T13:39:15.278Z",
+      "session": "8e333a34-1cbf-42f2-83a2-20fad928dd4f",
+      "condition": "direct",
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "task": "build",
+      "stage": 0,
+      "type": "xr_ended",
+      "detail": {
+        "provenance": "emulated"
+      }
+    },
+    {
+      "id": "8e52daf6-b98b-4ef5-915f-18d36c761292",
+      "seq": 10,
+      "time_ms": 2424,
+      "visible_ms": 2424,
+      "timestamp": "2026-12-07T13:39:15.278Z",
+      "session": "8e333a34-1cbf-42f2-83a2-20fad928dd4f",
+      "condition": "direct",
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "task": "build",
+      "stage": 0,
+      "type": "task_abandoned",
+      "detail": {}
+    },
+    {
+      "id": "ef4d7b9d-ca11-497b-a6e7-1ec13c149310",
+      "seq": 11,
+      "time_ms": 2424,
+      "visible_ms": 2424,
+      "timestamp": "2026-12-07T13:39:15.278Z",
+      "session": "8e333a34-1cbf-42f2-83a2-20fad928dd4f",
+      "condition": "direct",
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "task": "build",
+      "stage": 0,
+      "type": "session_ended",
+      "detail": {}
+    }
+  ],
+  "poses": [
+    {
+      "time_ms": 976,
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "stage": 0,
+      "source": "xr-grip-object",
+      "id": "video",
+      "xyz": [
+        -2.67,
+        0.835,
+        0.77
+      ],
+      "segment": 4
+    },
+    {
+      "time_ms": 1088,
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "stage": 0,
+      "source": "xr-grip-object",
+      "id": "video",
+      "xyz": [
+        -2.67,
+        0.835,
+        0.77
+      ],
+      "segment": 4
+    },
+    {
+      "time_ms": 1196,
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "stage": 0,
+      "source": "xr-grip-object",
+      "id": "video",
+      "xyz": [
+        -2.67,
+        0.835,
+        0.77
+      ],
+      "segment": 4
+    },
+    {
+      "time_ms": 1347,
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "stage": 0,
+      "source": "xr-grip-object",
+      "id": "video",
+      "xyz": [
+        -1.37,
+        1.055,
+        0.625
+      ],
+      "segment": 4
+    },
+    {
+      "time_ms": 1458,
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "stage": 0,
+      "source": "xr-grip-object",
+      "id": "video",
+      "xyz": [
+        -1.37,
+        1.055,
+        0.625
+      ],
+      "segment": 4
+    },
+    {
+      "time_ms": 1569,
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "stage": 0,
+      "source": "xr-grip-object",
+      "id": "video",
+      "xyz": [
+        -1.37,
+        1.055,
+        0.625
+      ],
+      "segment": 4
+    },
+    {
+      "time_ms": 1680,
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "stage": 0,
+      "source": "xr-grip-object",
+      "id": "video",
+      "xyz": [
+        -1.37,
+        1.055,
+        0.625
+      ],
+      "segment": 4
+    },
+    {
+      "time_ms": 1791,
+      "attempt": "df667123-a6bc-47bb-b4c5-8b15d2bf5bc6",
+      "stage": 0,
+      "source": "xr-grip-object",
+      "id": "video",
+      "xyz": [
+        -1.37,
+        1.055,
+        0.625
+      ],
+      "segment": 4
+    }
+  ],
+  "pre": null,
+  "post": null,
+  "clock": 2512.7999999523163,
+  "visible": 2512.7999999523163
+}

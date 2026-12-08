@@ -1,0 +1,27 @@
+{
+  "requestUTF8": "{\"model\": \"local\", \"messages\": [{\"role\": \"user\", \"content\": \"Select one candidate code and one verbatim evidence sentence. Choose a rationale and alternative from the schema. Abstain with NONE if evidence is insufficient. No teacher evaluation. Definitions: {\\\"OBS\\\": \\\"An observable action or artefact is described.\\\", \\\"INT\\\": \\\"The writer gives a possible meaning to an event.\\\", \\\"ALT\\\": \\\"A second plausible account qualifies the first.\\\", \\\"UNC\\\": \\\"The writer names a limit on what the record can establish.\\\", \\\"ACT\\\": \\\"A future teaching move specifies what to observe or compare.\\\", \\\"GAP\\\": \\\"A causal or mental-state claim exceeds the evidence available in this passage and its context.\\\"}\\nSynthetic excerpt: The attendance sheet was under the box of pens. That detail tells me little about the discussion.\"}], \"temperature\": 0, \"seed\": 42, \"max_tokens\": 240, \"response_format\": {\"type\": \"json_schema\", \"json_schema\": {\"name\": \"coding\", \"schema\": {\"type\": \"object\", \"properties\": {\"code\": {\"type\": \"string\", \"enum\": [\"OBS\", \"INT\", \"ALT\", \"UNC\", \"ACT\", \"GAP\", \"NONE\"]}, \"quote\": {\"type\": \"string\", \"enum\": [\"The attendance sheet was under the box of pens.\", \"That detail tells me little about the discussion.\"]}, \"rationale\": {\"type\": \"string\", \"enum\": [\"The wording reports a visible action.\", \"The writer offers a possible explanation.\", \"The writer names a limit to what is known.\", \"The writer proposes another action.\", \"Context is insufficient to choose a code.\"]}, \"alternative\": {\"type\": \"string\", \"enum\": [\"Consider whether the surrounding passage changes this reading.\", \"An observation and an interpretation may coexist.\", \"A missing explanation is not evidence of a cause.\"]}}, \"required\": [\"code\", \"quote\", \"rationale\", \"alternative\"], \"additionalProperties\": false}}}}",
+  "run": {
+    "id": "SM2-D06.05",
+    "segment": "D06.05",
+    "book": "1.0",
+    "model": "SmolLM2-135M-Instruct Q4_K_M",
+    "weightsSha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "source": "recorded_local_model",
+    "language": "en",
+    "timestamp": "2026-12-06T17:58:03.848851+00:00",
+    "promptVersion": "constrained-en-1",
+    "requestSha256": "1a06af7ceb2d39fcdd66aea62b015fdb40c75047cb74ec7f5d3cca0d2fe27e1f",
+    "reviewRequired": true,
+    "responseSha256": "41ed34e62f5c19cb6fe7e5a270ce13369cb38e16d93009c4bf94c1f5b26f3ecb",
+    "code": "OBS",
+    "quote": "The attendance sheet was under the box of pens.",
+    "rationale": "The writer offers a possible explanation.",
+    "alternative": "A missing explanation is not evidence of a cause.",
+    "span": [
+      0,
+      47
+    ],
+    "status": "valid"
+  },
+  "responseUTF8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"code\\\": \\\"OBS\\\",\\n  \\\"quote\\\": \\\"The attendance sheet was under the box of pens.\\\",\\n  \\\"rationale\\\": \\\"The writer offers a possible explanation.\\\",\\n  \\\"alternative\\\": \\\"A missing explanation is not evidence of a cause.\\\"}\"}}],\"created\":1796579884,\"model\":\"bench/small.gguf\",\"system_fingerprint\":\"b11146-7fe450e19\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":57,\"prompt_tokens\":186,\"total_tokens\":243,\"prompt_tokens_details\":{\"cached_tokens\":161}},\"id\":\"chatcmpl-UiREM05dsFsE19ZQ7wWrh2tmc8x5byTl\",\"timings\":{\"cache_n\":161,\"prompt_n\":25,\"prompt_ms\":70.634,\"prompt_per_token_ms\":2.82536,\"prompt_per_second\":353.93719738369623,\"predicted_n\":57,\"predicted_ms\":384.558,\"predicted_per_token_ms\":6.867107142857143,\"predicted_per_second\":145.62172676163286}}"
+}

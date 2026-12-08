@@ -1,0 +1,3378 @@
+{
+  "schema_version": "learning-lab/2",
+  "simulation_version": "broadcast/1",
+  "source": "developer_demonstration",
+  "session_id": "ef14da87-bec7-4b38-8273-513b7e134d82",
+  "created": 1796638157679,
+  "elapsed": 7538,
+  "task": 6,
+  "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+  "s": {
+    "scene": "assembly",
+    "budget": 120,
+    "cap": 2.5,
+    "fps": 24,
+    "res": 720,
+    "video": 3,
+    "audio": 0.128,
+    "condition": 1,
+    "encoder": true,
+    "decoder": true,
+    "pro": false,
+    "nodes": [
+      "cam",
+      "mic",
+      "enc",
+      "sw",
+      "rt",
+      "pub",
+      "tv"
+    ],
+    "edges": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "mode": "open",
+  "guide": 0,
+  "assessments": [
+    {
+      "id": "b606f8b2-cd76-43b9-b339-622487cf66bd",
+      "snapshotID": "3509960d-b4f4-4afe-9dc5-da9eed4d5627",
+      "configuration": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "testIDs": [
+        "79c7862d-5bda-43d6-9111-c042abf00ef1"
+      ],
+      "rubricVersion": "thesis-table-2/2025",
+      "scores": {
+        "0-0": {
+          "score": 0,
+          "reason": "The work submitted for this design contains no account of each component."
+        }
+      },
+      "revisions": [
+        "da2d4b83-c4ad-43db-ab0b-9df55f14a757"
+      ]
+    },
+    {
+      "id": "f9d57741-a36e-418a-a142-58664cb94e74",
+      "snapshotID": "84bc81bc-f4a3-416b-9abe-e42ecac25c69",
+      "configuration": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "testIDs": [
+        "ac8c2154-877f-4322-a4c8-969458127869",
+        "8bfeba2f-e4b7-43e3-a2ed-41b6a63649f7"
+      ],
+      "rubricVersion": "thesis-table-2/2025",
+      "scores": {
+        "0-1": {
+          "score": 4,
+          "reason": "On re-reading, the explanation also addresses the fixed audio contribution."
+        }
+      },
+      "revisions": [
+        "1e609054-9694-4470-9996-34cd4fd0aaa7",
+        "864b67d2-2a3a-409c-93ef-b1180473649a"
+      ]
+    }
+  ],
+  "activeAssessment": "f9d57741-a36e-418a-a142-58664cb94e74",
+  "events": [
+    {
+      "id": "9dbe3724-790d-496a-8659-8c298273b5ae",
+      "sequence": 1,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "d8682940-2759-42f6-a194-3423daec4358",
+      "task": 1,
+      "scenario": "assembly",
+      "elapsed_ms": 2,
+      "action": "session_started",
+      "support": "none",
+      "detail": {},
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "504c1223-e1c2-4ac3-a3bf-63ba5d6b2961",
+      "sequence": 2,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 3,
+      "action": "task_started",
+      "support": "none",
+      "detail": {
+        "activity": 8,
+        "fault": 2
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "0c07980f-3a8e-41ab-9d49-0588d52ac2f4",
+      "sequence": 3,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 1444,
+      "action": "prediction_recorded",
+      "support": "none",
+      "detail": {
+        "text": "The receiver may lack a signal, or it may receive data it cannot decode. I would test the publisher first.",
+        "timing": "before_test",
+        "exposure": "system_state_already_visible"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "4e2ce601-5a85-4cfc-8301-e06bd05cdd36",
+      "sequence": 4,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 1709,
+      "action": "fault_inspected",
+      "support": "none",
+      "detail": {
+        "device": "pub",
+        "status": "Absent or interrupted|缺失或中断"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "5e1f894a-563c-4de7-a2fd-5b755b3dc501",
+      "sequence": 5,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 1917,
+      "action": "hypothesis_recorded",
+      "support": "none",
+      "detail": {
+        "text": "No publisher signal. I suspect the uplink between switch and router."
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "02ace71e-5db5-4b8f-bf52-27bda6693458",
+      "sequence": 6,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 4404,
+      "action": "system_tested",
+      "support": "none",
+      "detail": {
+        "state": "offline",
+        "meets": false,
+        "headroom": 2.559,
+        "price": 94,
+        "predictionID": "0c07980f-3a8e-41ab-9d49-0588d52ac2f4"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "65f9dcbe-84be-474e-aaff-55f6a50ce2ea",
+      "sequence": 7,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 4457,
+      "action": "trial_saved",
+      "support": "none",
+      "detail": {
+        "slot": 0,
+        "testID": "02ace71e-5db5-4b8f-bf52-27bda6693458",
+        "state": "offline",
+        "meets": false,
+        "headroom": 2.559,
+        "price": 94
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "7914a124-234f-4338-bb5f-2b387d7900f7",
+      "sequence": 8,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 4743,
+      "action": "connection_created",
+      "support": "none",
+      "detail": {
+        "from": "sw.out",
+        "to": "rt.lan"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "b24036dd-2e2f-41a8-91ae-19646d881154",
+      "sequence": 9,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 4777,
+      "action": "system_tested",
+      "support": "none",
+      "detail": {
+        "state": "live",
+        "meets": true,
+        "headroom": 2.559,
+        "price": 94,
+        "predictionID": "0c07980f-3a8e-41ab-9d49-0588d52ac2f4"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "0d531c35-7d84-4f6d-8cba-343edcb80d0f",
+      "sequence": 10,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 4860,
+      "action": "trial_saved",
+      "support": "none",
+      "detail": {
+        "slot": 1,
+        "testID": "b24036dd-2e2f-41a8-91ae-19646d881154",
+        "state": "live",
+        "meets": true,
+        "headroom": 2.559,
+        "price": 94
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "553b98dc-d798-41c0-966c-fe789cac4a87",
+      "sequence": 11,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 5531,
+      "action": "explanation_submitted",
+      "support": "none",
+      "detail": {
+        "text": "Restoring the uplink brought data to the publisher. I still need a second case.",
+        "testID": "b24036dd-2e2f-41a8-91ae-19646d881154",
+        "timing": "retrospective"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "4e770fa5-d5ff-4fcf-8ef2-f30665e5d826",
+      "sequence": 12,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 5647,
+      "action": "fault_loaded",
+      "support": "none",
+      "detail": {
+        "case": 5
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": false,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "216d96e6-6e69-4ea8-9214-a2440cfeca34",
+      "sequence": 13,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 5775,
+      "action": "fault_inspected",
+      "support": "none",
+      "detail": {
+        "device": "pub",
+        "status": "Signal present|有信号"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": false,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": false,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "7d802107-6cef-4c91-a405-e512fb18835b",
+      "sequence": 14,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 5844,
+      "action": "hypothesis_recorded",
+      "support": "none",
+      "detail": {
+        "text": "The publisher still has data; inspect the receiver format."
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": false,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": false,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "338612ee-3928-4fbd-b1fa-4777fa5f19fb",
+      "sequence": 15,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 5902,
+      "action": "parameter_changed",
+      "support": "none",
+      "detail": {
+        "field": "decoder",
+        "value": true
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": false,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "94507990-26e5-409b-a951-d9b0e0aa2caa",
+      "sequence": 16,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 5942,
+      "action": "system_tested",
+      "support": "none",
+      "detail": {
+        "state": "live",
+        "meets": true,
+        "headroom": 2.559,
+        "price": 94,
+        "predictionID": "0c07980f-3a8e-41ab-9d49-0588d52ac2f4"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "bc88179f-2075-4db6-9506-bb9e3e7bbd1e",
+      "sequence": 17,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 6143,
+      "action": "explanation_submitted",
+      "support": "none",
+      "detail": {
+        "text": "In A, the publisher lost its upstream signal. In B, the publisher still delivered a stream but the receiver could not decode it. I would check those two points before replacing the camera.",
+        "testID": "94507990-26e5-409b-a951-d9b0e0aa2caa",
+        "timing": "retrospective"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "1fb20c69-d90d-4a97-8dde-b798a3c1d372",
+      "sequence": 18,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "4a7aedaa-ad0c-414c-89b4-4697a9f29e89",
+      "task": 8,
+      "scenario": "assembly",
+      "elapsed_ms": 6191,
+      "action": "task_completed",
+      "support": "none",
+      "detail": {
+        "explanationID": "bc88179f-2075-4db6-9506-bb9e3e7bbd1e",
+        "testID": "94507990-26e5-409b-a951-d9b0e0aa2caa",
+        "taskHintRequests": 0,
+        "review": "awaiting_human_review",
+        "comparisonCases": [
+          "504c1223-e1c2-4ac3-a3bf-63ba5d6b2961",
+          "4e770fa5-d5ff-4fcf-8ef2-f30665e5d826"
+        ],
+        "transferEvent": null
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "f8ade73e-432a-4b80-9164-9a432d6b46ee",
+      "sequence": 19,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6388,
+      "action": "task_started",
+      "support": "none",
+      "detail": {
+        "activity": 7,
+        "fault": null
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 6,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "42356710-6ccd-408d-9fa0-74482e1c877a",
+      "sequence": 20,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6439,
+      "action": "learning_mode_selected",
+      "support": "none",
+      "detail": {
+        "mode": "open"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "0d89e1e9-66ff-45ea-a3ea-2ae801e487e7",
+      "sequence": 21,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6588,
+      "action": "prediction_recorded",
+      "support": "none",
+      "detail": {
+        "text": "Lowering the encoded target at the same capacity should allow playback.",
+        "timing": "before_test",
+        "exposure": "system_state_already_visible"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "ac8c2154-877f-4322-a4c8-969458127869",
+      "sequence": 22,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6622,
+      "action": "system_tested",
+      "support": "none",
+      "detail": {
+        "state": "limited",
+        "meets": false,
+        "headroom": -0.941,
+        "price": 94,
+        "predictionID": "0d89e1e9-66ff-45ea-a3ea-2ae801e487e7"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "97e58b69-5ecc-486c-ab47-26a9f2361adb",
+      "sequence": 23,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6656,
+      "action": "trial_saved",
+      "support": "none",
+      "detail": {
+        "slot": 0,
+        "testID": "ac8c2154-877f-4322-a4c8-969458127869",
+        "state": "limited",
+        "meets": false,
+        "headroom": -0.941,
+        "price": 94
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "15080139-9729-4ac8-9112-b8bb9239103e",
+      "sequence": 24,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6695,
+      "action": "parameter_changed",
+      "support": "none",
+      "detail": {
+        "field": "video",
+        "value": 1.5
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 1.5,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "4a99f06b-0bf7-4be5-8319-c19989bf7c8c",
+      "sequence": 25,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6702,
+      "action": "parameter_changed",
+      "support": "none",
+      "detail": {
+        "field": "condition",
+        "value": 0.75
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 1.5,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 1.5,
+        "audio": 0.128,
+        "condition": 0.75,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "2b7db647-a3a4-46ee-a48f-8f2e12cfc723",
+      "sequence": 26,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6739,
+      "action": "system_tested",
+      "support": "none",
+      "detail": {
+        "state": "live",
+        "meets": true,
+        "headroom": 0.084,
+        "price": 94,
+        "predictionID": "0d89e1e9-66ff-45ea-a3ea-2ae801e487e7"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 1.5,
+        "audio": 0.128,
+        "condition": 0.75,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 1.5,
+        "audio": 0.128,
+        "condition": 0.75,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "69e46597-3541-4afc-aa8b-c0a13b983a62",
+      "sequence": 27,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6805,
+      "action": "trial_saved",
+      "support": "none",
+      "detail": {
+        "slot": 1,
+        "testID": "2b7db647-a3a4-46ee-a48f-8f2e12cfc723",
+        "state": "live",
+        "meets": true,
+        "headroom": 0.084,
+        "price": 94
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 1.5,
+        "audio": 0.128,
+        "condition": 0.75,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 1.5,
+        "audio": 0.128,
+        "condition": 0.75,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "65b57149-5d4d-4b03-81de-32ae6f89847f",
+      "sequence": 28,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6839,
+      "action": "explanation_submitted",
+      "support": "none",
+      "detail": {
+        "text": "Two settings changed.",
+        "testID": "2b7db647-a3a4-46ee-a48f-8f2e12cfc723",
+        "timing": "retrospective"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 1.5,
+        "audio": 0.128,
+        "condition": 0.75,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 1.5,
+        "audio": 0.128,
+        "condition": 0.75,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "07b7460c-3357-458d-bf5f-a07da17211ca",
+      "sequence": 29,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6912,
+      "action": "parameter_changed",
+      "support": "none",
+      "detail": {
+        "field": "condition",
+        "value": 1
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 1.5,
+        "audio": 0.128,
+        "condition": 0.75,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 1.5,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "669e0cc4-e11f-48d9-a32b-d60983fea984",
+      "sequence": 30,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6919,
+      "action": "parameter_changed",
+      "support": "none",
+      "detail": {
+        "field": "video",
+        "value": 2
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 1.5,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "79c7862d-5bda-43d6-9111-c042abf00ef1",
+      "sequence": 31,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 6955,
+      "action": "system_tested",
+      "support": "none",
+      "detail": {
+        "state": "live",
+        "meets": true,
+        "headroom": 0.159,
+        "price": 94,
+        "predictionID": "0d89e1e9-66ff-45ea-a3ea-2ae801e487e7"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "250cead3-fa4b-49b6-9294-a1a15627084c",
+      "sequence": 32,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 7023,
+      "action": "trial_saved",
+      "support": "none",
+      "detail": {
+        "slot": 1,
+        "testID": "79c7862d-5bda-43d6-9111-c042abf00ef1",
+        "state": "live",
+        "meets": true,
+        "headroom": 0.159,
+        "price": 94
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "80e2cedd-0b48-4e7d-945a-baf2bbaa30d0",
+      "sequence": 33,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 7105,
+      "action": "explanation_submitted",
+      "support": "none",
+      "detail": {
+        "text": "The link stays at 2.5 Mb/s. Reducing target video rate to 2 Mb/s brings demand below that limit, with fewer bits available per picture.",
+        "testID": "79c7862d-5bda-43d6-9111-c042abf00ef1",
+        "timing": "retrospective"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "a41331ec-d060-47a1-a4b7-54c232b057f0",
+      "sequence": 34,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 7139,
+      "action": "task_completed",
+      "support": "none",
+      "detail": {
+        "explanationID": "80e2cedd-0b48-4e7d-945a-baf2bbaa30d0",
+        "testID": "79c7862d-5bda-43d6-9111-c042abf00ef1",
+        "taskHintRequests": 0,
+        "review": "awaiting_human_review",
+        "comparisonCases": [],
+        "transferEvent": null
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "12ddb31a-2c51-46a5-9c43-4b10231db12b",
+      "sequence": 35,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 7172,
+      "action": "assessment_created",
+      "support": "none",
+      "detail": {
+        "assessmentID": "b606f8b2-cd76-43b9-b339-622487cf66bd",
+        "snapshotID": "3509960d-b4f4-4afe-9dc5-da9eed4d5627",
+        "testIDs": [
+          "79c7862d-5bda-43d6-9111-c042abf00ef1"
+        ]
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "da2d4b83-c4ad-43db-ab0b-9df55f14a757",
+      "sequence": 36,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 7223,
+      "action": "rubric_reviewed",
+      "support": "none",
+      "detail": {
+        "assessmentID": "b606f8b2-cd76-43b9-b339-622487cf66bd",
+        "snapshotID": "3509960d-b4f4-4afe-9dc5-da9eed4d5627",
+        "criterion": "0-0",
+        "score": 0,
+        "reason": "The work submitted for this design contains no account of each component."
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "a7a6ee65-cbd6-4a87-ac50-6eb788ce9223",
+      "sequence": 37,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 7279,
+      "action": "parameter_changed",
+      "support": "none",
+      "detail": {
+        "field": "video",
+        "value": 3
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 2,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "8bfeba2f-e4b7-43e3-a2ed-41b6a63649f7",
+      "sequence": 38,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 7323,
+      "action": "system_tested",
+      "support": "none",
+      "detail": {
+        "state": "limited",
+        "meets": false,
+        "headroom": -0.941,
+        "price": 94,
+        "predictionID": "0d89e1e9-66ff-45ea-a3ea-2ae801e487e7"
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "0207a41c-6fe9-48c4-983d-4e11cb709422",
+      "sequence": 39,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 7375,
+      "action": "assessment_created",
+      "support": "none",
+      "detail": {
+        "assessmentID": "f9d57741-a36e-418a-a142-58664cb94e74",
+        "snapshotID": "84bc81bc-f4a3-416b-9abe-e42ecac25c69",
+        "testIDs": [
+          "ac8c2154-877f-4322-a4c8-969458127869",
+          "8bfeba2f-e4b7-43e3-a2ed-41b6a63649f7"
+        ]
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "1e609054-9694-4470-9996-34cd4fd0aaa7",
+      "sequence": 40,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 7438,
+      "action": "rubric_reviewed",
+      "support": "none",
+      "detail": {
+        "assessmentID": "f9d57741-a36e-418a-a142-58664cb94e74",
+        "snapshotID": "84bc81bc-f4a3-416b-9abe-e42ecac25c69",
+        "criterion": "0-1",
+        "score": 3,
+        "reason": "A comparison of transport demand with capacity supports the communication argument."
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "864b67d2-2a3a-409c-93ef-b1180473649a",
+      "sequence": 41,
+      "session": "ef14da87-bec7-4b38-8273-513b7e134d82",
+      "attempt": "31c3c894-a210-4df5-8829-664c7c678ef8",
+      "task": 7,
+      "scenario": "assembly",
+      "elapsed_ms": 7505,
+      "action": "rubric_reviewed",
+      "support": "none",
+      "detail": {
+        "assessmentID": "f9d57741-a36e-418a-a142-58664cb94e74",
+        "snapshotID": "84bc81bc-f4a3-416b-9abe-e42ecac25c69",
+        "criterion": "0-1",
+        "score": 4,
+        "reason": "On re-reading, the explanation also addresses the fixed audio contribution."
+      },
+      "before": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "scene": "assembly",
+        "budget": 120,
+        "cap": 2.5,
+        "fps": 24,
+        "res": 720,
+        "video": 3,
+        "audio": 0.128,
+        "condition": 1,
+        "encoder": true,
+        "decoder": true,
+        "pro": false,
+        "nodes": [
+          "cam",
+          "mic",
+          "enc",
+          "sw",
+          "rt",
+          "pub",
+          "tv"
+        ],
+        "edges": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  ],
+  "trials": [
+    {
+      "scene": "assembly",
+      "budget": 120,
+      "cap": 2.5,
+      "fps": 24,
+      "res": 720,
+      "video": 3,
+      "audio": 0.128,
+      "condition": 1,
+      "encoder": true,
+      "decoder": true,
+      "pro": false,
+      "nodes": [
+        "cam",
+        "mic",
+        "enc",
+        "sw",
+        "rt",
+        "pub",
+        "tv"
+      ],
+      "edges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "scene": "assembly",
+      "budget": 120,
+      "cap": 2.5,
+      "fps": 24,
+      "res": 720,
+      "video": 2,
+      "audio": 0.128,
+      "condition": 1,
+      "encoder": true,
+      "decoder": true,
+      "pro": false,
+      "nodes": [
+        "cam",
+        "mic",
+        "enc",
+        "sw",
+        "rt",
+        "pub",
+        "tv"
+      ],
+      "edges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "scores": {},
+  "answers": {},
+  "note": "The link stays at 2.5 Mb/s. Reducing target video rate to 2 Mb/s brings demand below that limit, with fewer bits available per picture.",
+  "hyp": "",
+  "prediction": "Lowering the encoded target at the same capacity should allow playback.",
+  "inspections": [],
+  "hints": 0,
+  "done": false,
+  "tested": {
+    "scene": "assembly",
+    "budget": 120,
+    "cap": 2.5,
+    "fps": 24,
+    "res": 720,
+    "video": 3,
+    "audio": 0.128,
+    "condition": 1,
+    "encoder": true,
+    "decoder": true,
+    "pro": false,
+    "nodes": [
+      "cam",
+      "mic",
+      "enc",
+      "sw",
+      "rt",
+      "pub",
+      "tv"
+    ],
+    "edges": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "fault": 0
+}

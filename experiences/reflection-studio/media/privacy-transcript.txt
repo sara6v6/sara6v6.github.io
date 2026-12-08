@@ -1,0 +1,20 @@
+00:00:00.000  Open a fictional classroom document.
+打开一份虚构课堂文档。
+
+00:00:07.236  Check the masks for names and direct identifiers.
+核查姓名和直接身份标识的遮盖建议。
+
+00:00:12.855  A unique role can still identify the writer.
+独特的身份角色仍可能指向作者。
+
+00:00:21.391  Check the revised text. Confirm the local review.
+检查修订后的文本，确认本地复核。
+
+00:00:27.845  The browser reads a saved run. No text goes to a cloud model.
+浏览器读取模型实录。文本不会发往云端模型。
+
+00:00:36.609  Choose what to save. Preview what will be exported.
+主动选择是否保存，预览将要导出的内容。
+
+00:00:42.338  Clear the workspace to remove its local copy.
+清除工作区，移除本机副本。

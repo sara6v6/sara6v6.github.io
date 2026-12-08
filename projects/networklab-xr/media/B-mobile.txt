@@ -1,0 +1,8 @@
+00:00:00.000  A 390 × 844 touch-emulated browser opens the independent diagnosis.
+390 × 844 的触控模拟浏览器打开自主诊断。
+
+00:00:03.000  Switch from topology to signal flow. Both read the current configuration.
+从拓扑切换至信号流。两者读取当前同一配置。
+
+00:00:07.000  Focus the router and request a local probe reading.
+聚焦路由器并读取本地探针数据。

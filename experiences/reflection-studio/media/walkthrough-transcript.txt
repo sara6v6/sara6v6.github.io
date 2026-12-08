@@ -1,0 +1,41 @@
+00:00:00.000  Six fictional classroom accounts. Open the research desk.
+六份虚构课堂札记。 打开研究判读台。
+
+00:00:04.105  Mark the words that report what happened.
+标出原文中 可观察到的课堂行为。
+
+00:00:08.644  File your own reading first.
+先保存你自己的判断。
+
+00:00:13.032  Reveal the recorded suggestion.
+查看模型建议实录。
+
+00:00:17.490  The quote gives an observation. The reason offers an explanation.
+引文记录的是观察。 模型理由提出了成因。
+
+00:00:23.105  Leave the question open. File a reason for your decision.
+将分歧暂时保留， 记录复核理由。
+
+00:00:27.662  AI-first shows the candidate before the first judgment.
+模型先行时， 初判前便可看到候选。
+
+00:00:32.220  A teacher can record an account before reading a prompt.
+教师可在阅读提示前 先写下自己的解释。
+
+00:00:36.799  Consider an authored alternative. Decide what to observe next.
+审视预写的另一种解释， 决定下次要观察什么。
+
+00:00:41.904  Compare a developer’s first, model and reviewed readings.
+比较开发实录中的初判、 模型建议与终判。
+
+00:00:47.003  Check the intersection and union for each pair of readings.
+查看每组判读的 标签交集和并集。
+
+00:00:52.019  Inspect preset masks in a fictional feedback conference.
+在虚构反馈谈话中 检查预设的遮盖标记。
+
+00:00:56.285  A distinctive role can identify someone without a name.
+即使隐去姓名， 独特的角色仍可能暴露身份。
+
+00:01:00.555  Preview the research export. Notebook text stays separate.
+预览研究导出。 个人笔记另行保存。

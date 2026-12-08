@@ -1,0 +1,14 @@
+00:00:00.000  A blank screen has several causes. Predict where the signal stopped.
+黑屏可能有不同原因。先预测信号在哪里中断。
+
+00:00:03.996  Inspect the publisher. Is there a signal to decode?
+检查发布端。还有信号可供解码吗？
+
+00:00:08.167  Reconnect the local uplink. Keep the receiver settings fixed.
+重新接通局域网上行。保持接收端设置不变。
+
+00:00:12.296  Retest. The picture now reaches the receiver.
+重新测试。现在接收端能播放画面。
+
+00:00:16.345  Save an explanation for this test. Case B still needs investigation.
+为本次测试保存解释。情境B仍需单独调查。

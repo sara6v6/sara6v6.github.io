@@ -1,0 +1,33 @@
+.reading-triptych,.edition-line{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1.25rem}.reading-triptych article,.edition-line article{border-top:2px solid #83998d;padding:.8rem 0;min-width:0}.reading-triptych blockquote,.edition-line blockquote{font:italic 1.12rem/1.5 Georgia,serif;margin:.4rem 0}.reading-exhibit table{width:100%;text-align:left;border-collapse:collapse;margin:1rem 0;font-variant-numeric:tabular-nums}.reading-exhibit th,.reading-exhibit td{border-bottom:1px solid #b7c2b6;padding:.5rem;overflow-wrap:anywhere}.reading-exhibit caption{text-align:left;font-weight:600}.reading-exhibit td{white-space:nowrap}.reading-exhibit p{overflow-wrap:anywhere}.source-line,.footnote{font-size:.91rem}.exhibit-sheet,.quick-paper{border-inline-start:3px solid #779282;background:#eef1e9;padding:clamp(1rem,3vw,2.4rem);max-width:70rem}.quick-paper>blockquote{max-width:28em;margin:.65em 0;font:500 clamp(1.5rem,3.6vw,3rem)/1.24 Georgia,serif}.quick-paper button,.teacher-pane summary,.boundary-map button{font:inherit;padding:.62rem .85rem;min-height:44px;cursor:pointer}.quick-paper button,.boundary-map button{color:#224e3f;border:1px solid #718c7d;background:transparent}.quick-paper button[aria-pressed=true],.boundary-map button[aria-pressed=true]{background:#214b3d;color:white}.quick-paper button:disabled{opacity:.6;cursor:default}.checks{display:grid;grid-template-columns:minmax(7rem,11rem) 1fr;gap:.6rem 1rem}.checks dt{font-weight:650}.checks dd{margin:0}.sequence,.boundary-map{display:flex;flex-wrap:wrap;gap:.65rem;margin:1.4rem 0}.sequence{padding:0;list-style:none;counter-reset:step}.sequence li{padding:.7rem .9rem;border-block:1px solid #9cae9f;counter-increment:step}.sequence li:before{content:counter(step) '  ';color:#537360;font-weight:bold}.boundary-map{max-width:64rem}.boundary-map button:nth-child(3),.boundary-map button:nth-child(4){border-style:dashed}.teacher-pane{border-block:1px solid #9caf9c;margin-top:1.4rem}.teacher-pane summary{font-weight:650}.teacher-pane iframe{margin-top:0}.exhibit-sheet code{overflow-wrap:anywhere}.notebook-grid{display:grid;grid-template-columns:minmax(14rem,.68fr) minmax(0,1.32fr);gap:clamp(1rem,3vw,3.5rem);align-items:start}.notebook-source{background:#e6ecdf;border-left:4px double #7e967e;padding:1.25rem}.notebook-source blockquote{margin:1rem 0;font:1.4rem/1.48 Georgia,serif}.note-step{display:grid;grid-template-columns:2rem 1fr;gap:.65rem;border-top:1px solid #adbdaf;padding:.75rem 0}.note-step h2{margin:0 0 .5rem;font:1.5rem/1.22 Georgia,serif}.note-step label{display:block}.note-step textarea{min-height:3.2rem;width:100%}.stepnum{font-size:.82rem;color:#4a6857;padding-top:.25rem}.pencil-note,.sealed,.note-comparison{padding:1rem;background:#ecf0e6}.judge-pair:has(.sealed){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.75rem}.sealed blockquote{margin:.5rem 0}.sealed,.model{overflow-wrap:anywhere}body:has(.decision) main h1{font-size:clamp(1.8rem,3.5vw,3rem);margin:.25em 0}.notebook-grid>*{min-width:0}[hidden]{display:none!important}@media(max-width:720px){.notebook-grid{grid-template-columns:1fr}.checks{display:block}.checks dd{margin:0 0 .85rem}.leaf blockquote{font-size:1.55rem}.reading-exhibit th,.reading-exhibit td{padding:.4rem .18rem}}
+
+.boundary-map{display:grid;grid-template-columns:1fr 1.2fr 1fr;max-width:none;gap:1rem}.boundary-map>div{border-top:2px solid #74917f;display:flex;flex-direction:column;gap:.42rem;padding-top:.6rem}.boundary-map button{text-align:left}.boundary-map>div:first-child{border-top-style:dashed}.reading-exhibit a,.teacher-pane summary:focus-visible{outline-offset:4px}.note-step>div{min-width:0}
+@media(max-width:650px){.boundary-map{grid-template-columns:1fr;gap:.65rem}.boundary-map>div{flex-direction:row;flex-wrap:wrap}.boundary-map small{width:100%}.boundary-map button{font-size:.94rem}}
+
+#mask-exhibit{margin:1.1rem 0}#mask-exhibit button{padding:.65rem;font:inherit}#mask-exhibit mark{background:#e3d9b3;color:#263a30}.judge-pair{align-items:start}.judge-pair .line{display:block}.judge-pair .line b{margin-right:.6em}.note-comparison blockquote{overflow-wrap:anywhere}
+
+/* Switch label spaces without changing the record or its denominator. */
+#case-metrics [data-space-view="full"] tr > :nth-child(3),
+#case-metrics [data-space-view="shared"] tr > :nth-child(2){display:none}
+#case-metrics .reading-triptych article{position:relative}
+#case-metrics .reading-triptych h3{font-variant-numeric:tabular-nums;color:#254a3c}
+@media(min-width:800px){#case-metrics .reading-triptych article:not(:last-child)::after{content:"→";position:absolute;right:-.58rem;top:2.15rem;color:#355843;background:#f6f7ee}}
+#boundary-map{display:block}
+.data-edges{list-style:none;padding:0;margin:0;max-width:49rem}
+.data-edges li{display:grid;grid-template-columns:minmax(0,1fr) minmax(9rem,1fr) minmax(0,1fr);gap:.55rem;align-items:center;border-top:1px solid #bdcabe;padding:.35rem 0}
+.data-edges .edge-label{font-size:.9rem;text-align:center;color:#3c5345}
+.data-edges .edge-label b{font-size:1.15rem}
+#boundary-map .data-edges button{border:0;text-align:start;line-height:1.24}
+#edition-exhibit mark{background:#e7dcae;color:#283a30;padding:.08em .1em;box-decoration-break:clone}
+.film-layout{display:grid;gap:.9rem}
+#films .film-menu{display:flex;align-items:baseline;gap:.8rem 1.5rem;flex-wrap:wrap}
+#films .switches{margin:0}
+.film-menu summary{cursor:pointer;padding:.5em 0}
+#films #film{display:block;width:100%;height:auto;max-width:100%;margin:0;object-fit:contain;background:#ebece5}
+#films #film[data-layout=portrait]{width:min(100%,414px);justify-self:center}
+#film-context{margin:.4rem 0 0;color:#43594d;font-size:.92rem}
+#films .film-menu #transcript{margin:0}
+#case-metrics .code-meaning{margin:.55rem 0 0;color:#335042}
+body:has(#film:fullscreen) .pf-to-top{visibility:hidden}
+@media(max-width:650px){.film-layout{grid-template-columns:1fr;gap:.45rem}#films .film-menu .switches{flex-direction:row;flex-wrap:wrap}.data-edges li{grid-template-columns:1fr .85fr 1fr;gap:.15rem}.data-edges .edge-label{font-size:.8rem}#boundary-map button{padding:.4rem .2rem}}
+
+@media(max-width:650px){.data-edges li{grid-template-columns:minmax(0,1fr) minmax(0,.85fr) minmax(0,1fr)}.data-edges li>*{min-width:0;overflow-wrap:anywhere;white-space:normal}}

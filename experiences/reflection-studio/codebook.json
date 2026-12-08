@@ -1,0 +1,447 @@
+{
+  "version": "1.0",
+  "codes": [
+    {
+      "id": "OBS",
+      "name": [
+        "Reported observation",
+        "课堂观察"
+      ],
+      "parent": "Evidence",
+      "definition": [
+        "An observable action or artefact is described.",
+        "描述可见的行动或作品。"
+      ],
+      "include": [
+        "A count, quotation or visible mark.",
+        "计数、原话或可见标记。"
+      ],
+      "exclude": [
+        "An inference about why it happened.",
+        "对其成因的推断。"
+      ],
+      "anchor": [
+        "Three cards were still blank.",
+        "三张卡片仍是空白。"
+      ],
+      "boundary": [
+        "They must have been lost.",
+        "他们一定没懂。"
+      ],
+      "overlap": [
+        "Co-code only when a separate textual cue meets the other definition.",
+        "只有另一条文本线索满足其他定义时才并列编码。"
+      ],
+      "source": "2026 developer-authored operational definition",
+      "active": true
+    },
+    {
+      "id": "INT",
+      "name": [
+        "Pedagogical interpretation",
+        "教学解释"
+      ],
+      "parent": "Reasoning",
+      "definition": [
+        "The writer gives a possible meaning to an event.",
+        "作者解释事件可能意味着什么。"
+      ],
+      "include": [
+        "A reason is attributed to a classroom event.",
+        "为课堂事件提出理由。"
+      ],
+      "exclude": [
+        "Only an action is reported.",
+        "仅记录行动。"
+      ],
+      "anchor": [
+        "I took the silence as hesitation.",
+        "我把沉默理解为犹豫。"
+      ],
+      "boundary": [
+        "Nobody raised a hand.",
+        "没人举手。"
+      ],
+      "overlap": [
+        "Co-code only when a separate textual cue meets the other definition.",
+        "只有另一条文本线索满足其他定义时才并列编码。"
+      ],
+      "source": "2026 developer-authored operational definition",
+      "active": true
+    },
+    {
+      "id": "ALT",
+      "name": [
+        "Alternative account",
+        "替代解释"
+      ],
+      "parent": "Reasoning",
+      "definition": [
+        "A second plausible account qualifies the first.",
+        "用另一种合理解释限定原判断。"
+      ],
+      "include": [
+        "Two accounts refer to the same event.",
+        "两种解释指向同一事件。"
+      ],
+      "exclude": [
+        "Two unrelated observations.",
+        "两项无关观察。"
+      ],
+      "anchor": [
+        "Perhaps the print was too small instead.",
+        "也许是字印得太小。"
+      ],
+      "boundary": [
+        "Then we changed tables.",
+        "后来我们换了桌子。"
+      ],
+      "overlap": [
+        "Co-code only when a separate textual cue meets the other definition.",
+        "只有另一条文本线索满足其他定义时才并列编码。"
+      ],
+      "source": "2026 developer-authored operational definition",
+      "active": true
+    },
+    {
+      "id": "UNC",
+      "name": [
+        "Explicit uncertainty",
+        "明确不确定性"
+      ],
+      "parent": "Evidence",
+      "definition": [
+        "The writer names a limit on what the record can establish.",
+        "作者指出记录无法确定的内容。"
+      ],
+      "include": [
+        "A missing detail, unobserved step or expressed doubt.",
+        "缺失的细节、未观察环节或明确疑问。"
+      ],
+      "exclude": [
+        "Annotator uncertainty alone.",
+        "只有编码者感到不确定。"
+      ],
+      "anchor": [
+        "I did not see which card they used.",
+        "我没看见他们用哪张卡片。"
+      ],
+      "boundary": [
+        "It was the blue card.",
+        "那是蓝色卡片。"
+      ],
+      "overlap": [
+        "Co-code only when a separate textual cue meets the other definition.",
+        "只有另一条文本线索满足其他定义时才并列编码。"
+      ],
+      "source": "2026 developer-authored operational definition",
+      "active": true
+    },
+    {
+      "id": "ACT",
+      "name": [
+        "Next observation",
+        "下一次观察"
+      ],
+      "parent": "Practice",
+      "definition": [
+        "A future teaching move specifies what to observe or compare.",
+        "下一步教学行动说明要观察或比较什么。"
+      ],
+      "include": [
+        "An intended change and an inspectable outcome.",
+        "计划调整与可观察结果。"
+      ],
+      "exclude": [
+        "A general wish to improve.",
+        "笼统表达希望改进。"
+      ],
+      "anchor": [
+        "I will compare the drafts before and after the prompt.",
+        "我会对照提示前后的草稿。"
+      ],
+      "boundary": [
+        "I will do better.",
+        "我会做得更好。"
+      ],
+      "overlap": [
+        "Co-code only when a separate textual cue meets the other definition.",
+        "只有另一条文本线索满足其他定义时才并列编码。"
+      ],
+      "source": "2026 developer-authored operational definition",
+      "active": true
+    },
+    {
+      "id": "MOVE",
+      "name": [
+        "Instructional response",
+        "教学应对"
+      ],
+      "parent": "Practice",
+      "definition": [
+        "The writer describes an enacted change to instruction.",
+        "作者描述已经实施的教学调整。"
+      ],
+      "include": [
+        "An actual prompt, material change or new routine.",
+        "已发生的提问、材料调整或新常规。"
+      ],
+      "exclude": [
+        "A future intention alone.",
+        "仅有未来意图。"
+      ],
+      "anchor": [
+        "I handed out a strip.",
+        "我发了纸条。"
+      ],
+      "boundary": [
+        "I might bring strips.",
+        "我也许会带纸条。"
+      ],
+      "overlap": [
+        "Co-code only when a separate textual cue meets the other definition.",
+        "只有另一条文本线索满足其他定义时才并列编码。"
+      ],
+      "source": "2026 developer-authored operational definition",
+      "active": true
+    },
+    {
+      "id": "CHAL",
+      "name": [
+        "Teaching challenge",
+        "教学难题"
+      ],
+      "parent": "Practice",
+      "definition": [
+        "A specific obstacle to the intended teaching activity is identified.",
+        "指出妨碍教学活动的具体障碍。"
+      ],
+      "include": [
+        "The obstacle and the affected task are identifiable.",
+        "能辨认障碍及受影响的任务。"
+      ],
+      "exclude": [
+        "A general negative judgement about pupils.",
+        "笼统负面评价学生。"
+      ],
+      "anchor": [
+        "The overloaded network blocked submissions.",
+        "网络拥堵导致无法提交。"
+      ],
+      "boundary": [
+        "The class was weak.",
+        "这个班很差。"
+      ],
+      "overlap": [
+        "Co-code only when a separate textual cue meets the other definition.",
+        "只有另一条文本线索满足其他定义时才并列编码。"
+      ],
+      "source": "2026 developer-authored operational definition",
+      "active": true
+    },
+    {
+      "id": "FEEL",
+      "name": [
+        "Expressed feeling",
+        "明确表达的感受"
+      ],
+      "parent": "Evidence",
+      "definition": [
+        "The writer explicitly names their own feeling.",
+        "作者明确说明自己的感受。"
+      ],
+      "include": [
+        "First-person affective statement.",
+        "第一人称表达的情绪。"
+      ],
+      "exclude": [
+        "An inferred mood or clinical diagnosis.",
+        "推测的情绪或临床诊断。"
+      ],
+      "anchor": [
+        "I felt uneasy waiting.",
+        "等待时我感到不安。"
+      ],
+      "boundary": [
+        "She looked tired.",
+        "她看起来很累。"
+      ],
+      "overlap": [
+        "Co-code only when a separate textual cue meets the other definition.",
+        "只有另一条文本线索满足其他定义时才并列编码。"
+      ],
+      "source": "2026 developer-authored operational definition",
+      "active": true
+    },
+    {
+      "id": "GAP",
+      "name": [
+        "Inference lacking support",
+        "证据不足的推断"
+      ],
+      "parent": "Evidence",
+      "definition": [
+        "A causal or mental-state claim exceeds the evidence available in this passage and its context.",
+        "有关因果或心理状态的陈述超出了片段与上下文提供的证据。"
+      ],
+      "include": [
+        "Name the missing observation needed for the claim.",
+        "指出判断所需的缺失证据。"
+      ],
+      "exclude": [
+        "A supported explanation or simple description.",
+        "有依据的解释或简单描述。"
+      ],
+      "anchor": [
+        "I assumed distraction without seeing the screen.",
+        "我没看见屏幕就断定学生分心。"
+      ],
+      "boundary": [
+        "The screen displayed an error.",
+        "屏幕显示错误。"
+      ],
+      "overlap": [
+        "Co-code only when a separate textual cue meets the other definition.",
+        "只有另一条文本线索满足其他定义时才并列编码。"
+      ],
+      "source": "2026 developer-authored operational definition",
+      "active": true
+    },
+    {
+      "id": "DW",
+      "name": [
+        "Descriptive writing",
+        "描述性写作"
+      ],
+      "parent": "Reflection",
+      "definition": [
+        "Events are recounted without an offered reason.",
+        "记录事件，未给出解释。"
+      ],
+      "include": [
+        "A narrative unit recounts an event.",
+        "叙述事件的意义单元。"
+      ],
+      "exclude": [
+        "The passage examines reasons.",
+        "片段分析了原因。"
+      ],
+      "anchor": [
+        "We moved the chairs.",
+        "我们挪了椅子。"
+      ],
+      "boundary": [
+        "I moved them because sightlines mattered.",
+        "考虑到视线问题，我挪了椅子。"
+      ],
+      "overlap": [
+        "Compare the reasoning across the meaning unit; document a competing reading separately.",
+        "按意义单元比较推理方式，另记竞争性解释。"
+      ],
+      "source": "2026 operational adaptation of Hatton & Smith (1995)",
+      "active": true
+    },
+    {
+      "id": "DR",
+      "name": [
+        "Descriptive reflection",
+        "描述性反思"
+      ],
+      "parent": "Reflection",
+      "definition": [
+        "A reason is offered for an event or decision, reported from a particular perspective.",
+        "从某一视角给出事件或决定的理由。"
+      ],
+      "include": [
+        "An explanation with limited examination of alternatives.",
+        "提出解释，对替代解释探讨有限。"
+      ],
+      "exclude": [
+        "A bare sequence of actions.",
+        "仅列行动顺序。"
+      ],
+      "anchor": [
+        "I waited because several pencils were still moving.",
+        "几支笔还在动，所以我等了一会儿。"
+      ],
+      "boundary": [
+        "I waited.",
+        "我等着。"
+      ],
+      "overlap": [
+        "Compare the reasoning across the meaning unit; document a competing reading separately.",
+        "按意义单元比较推理方式，另记竞争性解释。"
+      ],
+      "source": "2026 operational adaptation of Hatton & Smith (1995)",
+      "active": true
+    },
+    {
+      "id": "DI",
+      "name": [
+        "Dialogic reflection",
+        "对话性反思"
+      ],
+      "parent": "Reflection",
+      "definition": [
+        "The writer steps back and weighs competing accounts of practice.",
+        "作者退一步审视实践，权衡不同解释。"
+      ],
+      "include": [
+        "The alternatives are examined in relation to evidence.",
+        "结合证据审视不同解释。"
+      ],
+      "exclude": [
+        "A list of options without reasoning.",
+        "无分析地罗列选项。"
+      ],
+      "anchor": [
+        "I blamed the prompt, then reconsidered the delayed display.",
+        "起初我归咎于题目，随后重新考虑屏幕延时。"
+      ],
+      "boundary": [
+        "We can use paper or screens.",
+        "我们可用纸或屏幕。"
+      ],
+      "overlap": [
+        "Compare the reasoning across the meaning unit; document a competing reading separately.",
+        "按意义单元比较推理方式，另记竞争性解释。"
+      ],
+      "source": "2026 operational adaptation of Hatton & Smith (1995)",
+      "active": true
+    },
+    {
+      "id": "CR",
+      "name": [
+        "Critical reflection",
+        "批判性反思"
+      ],
+      "parent": "Reflection",
+      "definition": [
+        "A decision is situated in broader social or institutional conditions affecting whose knowledge counts.",
+        "将决定置于更广泛的社会或制度条件中，审视谁的知识被承认。"
+      ],
+      "include": [
+        "Connect classroom practice to a wider condition and consequence.",
+        "将课堂实践与更广泛条件及后果联系起来。"
+      ],
+      "exclude": [
+        "Ordinary self-criticism or a passing rule mention.",
+        "一般自责或仅提及规则。"
+      ],
+      "anchor": [
+        "The school reporting policy credited spokespeople and erased co-authors.",
+        "学校的汇报政策只承认发言人，忽略了共同作者。"
+      ],
+      "boundary": [
+        "I should have spoken more clearly.",
+        "我应该说清楚些。"
+      ],
+      "overlap": [
+        "Compare the reasoning across the meaning unit; document a competing reading separately.",
+        "按意义单元比较推理方式，另记竞争性解释。"
+      ],
+      "source": "2026 operational adaptation of Hatton & Smith (1995)",
+      "active": true
+    }
+  ]
+}

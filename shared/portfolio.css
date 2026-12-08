@@ -1,0 +1,12 @@
+/* Shared reader shell; product applications own their work surfaces. */
+:root{--pf-paper:#f7f5ef;--pf-ink:#182f32;--pf-line:#acb7ad;--pf-green:#22574d;--pf-width:1380px;--pf-gutter:clamp(18px,5vw,82px);--pf-body:"Avenir Next","PingFang SC",system-ui,sans-serif;--pf-display:Georgia,"Songti SC",serif;--pf-read:66ch}
+html:not([lang="zh-Hans"]) [data-zh],html[lang="zh-Hans"] [data-en]{display:none!important}
+.pf-head,.pf-foot{font:500 15px/1.4 var(--pf-body);color:var(--pf-ink);background:var(--pf-paper);max-width:none;padding:14px var(--pf-gutter);display:flex;align-items:center;gap:clamp(12px,2.5vw,42px);border-bottom:1px solid var(--pf-line);position:relative;z-index:10}
+.pf-head a,.pf-foot a{color:inherit;text-decoration:none}.pf-name{font:600 22px var(--pf-display);letter-spacing:-.045em;white-space:nowrap}.pf-name span{color:#b25539}.pf-menu{display:flex;margin-left:auto;gap:clamp(12px,2vw,30px);align-items:center}.pf-menu a:hover,.pf-foot a:hover{text-decoration:underline;text-underline-offset:4px}.pf-language{font:600 13px var(--pf-body);padding:9px 12px;border:1px solid #879c90;background:transparent;border-radius:2px;color:inherit;cursor:pointer}.pf-foot{justify-content:space-between;border-block:1px solid var(--pf-line);padding-block:28px}.pf-foot small{display:block;color:#55645f}.pf-skip{position:absolute;left:4px;top:-100px}.pf-skip:focus{top:0;background:white;padding:10px}.pf-head :focus-visible,.pf-foot :focus-visible{outline:3px solid #a84931;outline-offset:4px}
+body:has(.pf-head){font-family:var(--pf-body)}body:has(.pf-head) .case-title,body:has(.pf-head) .case-content h2{font-family:var(--pf-display)}
+@media(max-width:700px){.pf-head{flex-wrap:wrap;gap:8px;justify-content:space-between;padding-block:9px}.pf-menu{order:3;margin:0;width:100%;justify-content:space-between;font-size:14px}.pf-menu a{padding-block:7px}.pf-foot{font-size:13px;align-items:start;flex-wrap:wrap}}
+
+
+.pf-to-top{position:fixed;right:max(8px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));z-index:12;display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--pf-green);border-radius:50%;color:var(--pf-paper);background:var(--pf-green);box-shadow:0 1px 5px #162f3226;cursor:pointer}
+.pf-to-top[hidden]{display:none}.pf-to-top:focus-visible{outline:3px solid #a84931;outline-offset:3px}.pf-to-top:hover{background:#173f38}
+@media print{.pf-to-top{display:none!important}}

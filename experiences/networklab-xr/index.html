@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#182c32" />
+    <title>NetworkLab XR · Broadcast laboratory</title>
+    <link rel="stylesheet" href="lab.css" />
+    <script type="importmap">
+      { "imports": { "three": "./vendor/three.module.min.js" } }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#lab">Skip to laboratory</a>
+    <header>
+      <a class="brand" href="./" aria-label="NetworkLab XR home"
+        ><i class="mark" aria-hidden="true">≋</i>NetworkLab <b>XR</b></a
+      >
+      <nav aria-label="Workspace">
+        <button id="work" aria-pressed="true">Laboratory</button
+        ><button id="records" aria-pressed="false">Session record</button>
+      </nav>
+      <button id="lang" aria-label="Change language">中文</button
+      ><button id="setup">Session setup</button>
+    </header>
+    <main>
+      <section id="lab">
+        <div class="heading">
+          <div>
+            <div class="eyebrow" id="mode">GUIDED LAB</div>
+            <h1>Broadcast control centre</h1>
+          </div>
+          <div class="actions">
+            <button id="xr" disabled>Checking XR…</button
+            ><button id="guide">Controls</button>
+          </div>
+        </div>
+        <div class="console">
+          <div class="instrument">
+            <div class="strip">
+              <div class="tabs" aria-label="Representation">
+                <button data-view="equipment" aria-pressed="true">
+                  Equipment</button
+                ><button data-view="network">Topology</button
+                ><button data-view="signal">Signal flow</button>
+              </div>
+              <span class="mono" id="device">DESKTOP 3D</span>
+            </div>
+            <div class="viewport">
+              <canvas
+                id="scene"
+                tabindex="0"
+                aria-label="Interactive broadcast bench. Drag amber plugs to sockets. Arrow keys pan and Home resets view."
+              ></canvas>
+              <div id="network" hidden></div>
+              <div class="viewlabel">
+                <span class="dot"></span
+                ><span id="viewname">Equipment view</span>
+              </div>
+              <div class="viewtools">
+                <button id="recenter" title="Reset camera">Fit bench</button
+                ><select aria-label="Focus equipment" id="focus"></select>
+              </div>
+            </div>
+            <div class="feedback">
+              <span class="scope" aria-hidden="true">⌁</span
+              ><output id="feedback" aria-live="polite"
+                >Drag a loose amber plug to a socket. Select equipment for a
+                reading.</output
+              >
+            </div>
+            <div class="under">
+              <div>
+                <small>Signal probe</small>
+                <h2 id="reading">Choose a checkpoint</h2>
+              </div>
+              <button id="probe" aria-pressed="false">Arm probe</button>
+            </div>
+            <div id="probes" class="chips"></div>
+            <div id="evidence"></div>
+          </div>
+          <aside>
+            <small id="attemptLabel">WORK ORDER</small>
+            <h2 id="name"></h2>
+            <p id="brief"></p>
+            <div class="rule"></div>
+            <div class="kvs">
+              <span>Technique</span><b id="tech"></b><span>Receiver</span
+              ><b id="play"></b>
+            </div>
+            <div class="rule"></div>
+            <label for="prediction">Working hypothesis</label
+            ><textarea
+              id="prediction"
+              rows="2"
+              placeholder="What do you expect to find?"
+            ></textarea
+            ><button id="predict">Record prediction</button
+            ><button id="resumeBrief" hidden>Complete research briefing</button>
+            <div class="spaced">
+              <button class="primary" id="test">Test broadcast →</button
+              ><button id="hint">Request hint</button>
+            </div>
+            <p id="advice"></p>
+            <div id="testlist"></div>
+          </aside>
+        </div>
+        <div class="lower">
+          <section>
+            <small>Patch bay</small>
+            <h2>Connection controls</h2>
+            <p id="instructions"></p>
+            <div class="line">
+              <label>Cable<select id="cable"></select></label
+              ><label>Socket<select id="socket"></select></label>
+            </div>
+            <div class="actions">
+              <button id="connect">Confirm connection</button
+              ><button id="unplug">Unplug</button
+              ><button id="cancel">Cancel</button>
+            </div>
+            <details id="keys">
+              <summary>Keyboard plug positioning</summary>
+              <p>
+                Pick a cable, lift it, move with arrow keys, adjust depth with [
+                and ], then press Enter to release. Escape cancels. Coordinates
+                are bench-local metres.
+              </p>
+              <button id="lift">Lift selected plug</button
+              ><output id="position"></output>
+            </details>
+          </section>
+          <section>
+            <small>Encoder & receiver</small>
+            <h2>Configuration</h2>
+            <details id="settings">
+              <summary>Inspect configuration</summary>
+              <div class="line">
+                <label
+                  >Video rate (Mb/s)<input
+                    id="rate"
+                    type="number"
+                    min="1"
+                    max="15"
+                    step=".1" /></label
+                ><label
+                  >Decoder format<select id="decoder">
+                    <option>AVC</option>
+                    <option>HEVC</option>
+                  </select></label
+                >
+              </div>
+              <button id="apply">Apply configuration</button>
+              <p id="budget"></p>
+            </details>
+            <div id="faults" hidden>
+              <label
+                >Inject a fault<select id="faultSelect">
+                  <option value="uplink">Interrupt uplink</option>
+                  <option value="mismatch">Decoder mismatch</option>
+                  <option value="load">Raise transmission demand</option>
+                </select></label
+              ><button id="inject">Apply fault</button>
+            </div>
+          </section>
+          <section>
+            <small>Diagnosis</small>
+            <h2>Explain the outcome</h2>
+            <label for="explain"
+              >What changed, why, and which observation rules out the
+              alternative?</label
+            ><textarea id="explain" rows="3"></textarea>
+            <div class="actions">
+              <button id="saveExplanation">Save explanation revision</button
+              ><button id="finish" class="primary">Submit & check</button
+              ><button id="restart">Restart attempt</button>
+            </div>
+          </section>
+        </div>
+        <div class="foot">
+          <button id="next">Choose work order</button
+          ><button id="abandon">Abandon attempt</button
+          ><button id="pause">Pause session</button
+          ><button id="end">End session</button><span id="privacy"></span>
+        </div>
+      </section>
+      <section id="dashboard" hidden>
+        <div class="heading">
+          <div>
+            <small>Recorded-state inspection</small>
+            <h1>Session record</h1>
+          </div>
+          <button id="back">Return to bench</button>
+        </div>
+        <label
+          >Record source<select id="recordSource">
+            <option value="">Current session</option>
+            <option value="direct">Frozen direct build</option>
+            <option value="indirect">Frozen indirect build</option>
+            <option value="historical-diagnosis">
+              Frozen guided diagnosis and capacity
+            </option>
+            <option value="historical-xr">Frozen XR segment</option>
+            <option value="diagnosis-v2">Independent diagnosis · direct</option>
+            <option value="selection-v2">
+              Independent diagnosis · indirect
+            </option>
+            <option value="capacity-v2">Capacity comparison</option>
+            <option value="mixed-v2">Desktop + emulated XR</option>
+          </select></label
+        >
+        <div id="summary"></div>
+        <div id="emptyRecord" hidden>
+          <p>
+            Recording is off. To keep an event timeline, start a recorded
+            session in setup or choose a developer run above.
+          </p>
+          <button id="recordSetup">Start a recorded session</button>
+          <button id="exploreRun">Explore a recorded developer run</button>
+        </div>
+        <div class="actions">
+          <button id="save">Save on this device</button
+          ><button id="json">Export JSON</button
+          ><button id="csv">Export CSV</button
+          ><button id="clear">Clear saved copy</button
+          ><button id="examples">Compare development runs</button>
+        </div>
+        <div id="comparison"></div>
+        <div class="lower record">
+          <section>
+            <h2>Event timeline</h2>
+            <ol id="events"></ol>
+          </section>
+          <section>
+            <h2>Selected event</h2>
+            <pre id="detail">Select a recorded event.</pre>
+            <details id="rawEvent" hidden>
+              <summary>Inspect event JSON</summary>
+              <pre id="payload"></pre>
+            </details>
+            <h2>Object path</h2>
+            <div id="path"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer class="case-return"><a href="../../projects/networklab-xr/">Return to case study</a><a href="../../index.html#work">Portfolio work</a></footer>
+    <dialog id="dialog">
+      <form method="dialog">
+        <button class="close" aria-label="Close dialog">×</button>
+      </form>
+      <div id="dialogBody"></div>
+    </dialog>
+    <footer>
+      <span>NetworkLab XR</span
+      ><span
+        >Spatial interaction, network reasoning and instrumented learning</span
+      >
+    </footer>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>

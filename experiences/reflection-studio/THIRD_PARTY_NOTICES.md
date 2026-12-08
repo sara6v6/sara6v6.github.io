@@ -1,0 +1,9 @@
+# Third-party notices and redistribution scope
+
+The browser application uses native HTML, CSS, JavaScript modules and SVG. The shared portfolio shell belongs to the existing portfolio. No benchmark source code, official screenshot, teacher dataset, model weights or proprietary user interface is included. Typeface names request installed platform fonts; no system font files are redistributed. The new code, illustrations, photographs of the running interface, corpus and documentation are supplied for the owner's review. No new public licence is granted on the owner’s behalf.
+
+**Executed tools.** llama.cpp runs locally under its upstream MIT licence. The [Hugging Face SmolLM2-135M-Instruct model card](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct) and [bartowski GGUF conversion](https://huggingface.co/bartowski/SmolLM2-135M-Instruct-GGUF) identify the model and quantisation. The weight file is excluded. Public outputs concern synthetic English excerpts. The transparent local run records are model selections or generated concepts, not independently authored teacher findings.
+
+**Research references.** EduCoder and LessonLens are MIT; Taguette is BSD-3-Clause. TalkTrace AI is CC BY-NC 4.0. Its descriptive analysis routine was executed privately for interface/method comparison. No routine or training material from those repositories is shipped. Other source projects were reviewed only. See the benchmark register for commits and scope.
+
+**Production tools.** Browser QA used Playwright with installed Chrome, axe-core, and a macOS WKWebView harness. Recording used the Chrome DevTools Protocol and FFmpeg; none of these runtimes is bundled. The report was authored in DOCX with python-docx and exported through local LibreOffice. Only the rendered report includes font subsets.

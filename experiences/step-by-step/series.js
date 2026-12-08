@@ -1,0 +1,46 @@
+const historicalItems = [{
+  "item": "Q1",
+  "pre": "2.67",
+  "post": "4.57",
+  "difference": "1.90"
+}, {
+  "item": "Q2",
+  "pre": "3.10",
+  "post": "4.67",
+  "difference": "1.57"
+}, {
+  "item": "Q3",
+  "pre": "2.60",
+  "post": "4.00",
+  "difference": "1.40"
+}, {
+  "item": "Q4",
+  "pre": "2.97",
+  "post": "4.43",
+  "difference": "1.46"
+}, {
+  "item": "Q5",
+  "pre": "2.87",
+  "post": "4.40",
+  "difference": "1.53"
+}, {
+  "item": "Q6",
+  "pre": "2.20",
+  "post": "4.37",
+  "difference": "2.17"
+}, {
+  "item": "Q7",
+  "pre": "3.40",
+  "post": "5.00",
+  "difference": "1.60"
+}, {
+  "item": "Q8",
+  "pre": "3.13",
+  "post": "4.40",
+  "difference": "1.27"
+}, {
+  "item": "Q9",
+  "pre": "2.53",
+  "post": "4.70",
+  "difference": "2.17"
+}];

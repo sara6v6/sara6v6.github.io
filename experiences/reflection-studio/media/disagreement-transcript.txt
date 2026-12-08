@@ -1,0 +1,17 @@
+00:00:00.000  Read the passage in its classroom context.
+在完整课堂语境中阅读这段原文。
+
+00:00:07.559  Mark the evidence. Choose your own code.
+标出证据，作出自己的编码判断。
+
+00:00:16.990  File your first reading. Then reveal the model’s choice.
+保存初判，再揭示模型选择。
+
+00:00:22.969  The label describes an action. The reason explains a cause.
+标签描述行动，理由却在解释原因。
+
+00:00:31.726  Keep the quote. Explain which reading it supports.
+保留引文，说明它支持哪种解释。
+
+00:00:41.473  Compare your first reading, the suggestion and your review.
+对照初判、模型建议和复核后的决定。

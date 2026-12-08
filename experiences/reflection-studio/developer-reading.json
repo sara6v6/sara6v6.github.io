@@ -1,0 +1,96 @@
+{
+  "source": "Recorded developer browser exercise",
+  "project": "3b10a793-6bdf-457f-b0ef-213a4d569deb",
+  "records": [
+    {
+      "id": "c90be109-7f0a-4a68-958e-72a72eb48670",
+      "previouslyExposed": false,
+      "segment": "D01.02",
+      "book": "1.0",
+      "corpus": "1.0",
+      "mode": "human-first",
+      "initial": {
+        "codes": [
+          "GAP"
+        ],
+        "span": {
+          "quote": "I took the silence to mean the question was too hard.",
+          "start": 0,
+          "end": 53,
+          "language": "en"
+        },
+        "memo": "Developer test: silence does not by itself establish difficulty.",
+        "at": "2026-12-06T18:25:06.002Z"
+      },
+      "revealed": true,
+      "run": "SM2-D01.02",
+      "revisions": [
+        {
+          "codes": [
+            "GAP",
+            "INT"
+          ],
+          "span": {
+            "quote": "I took the silence to mean the question was too hard.",
+            "start": 0,
+            "end": 53,
+            "language": "en"
+          },
+          "memo": "Developer test: retain the inference caveat and also code the stated interpretation.",
+          "at": "2026-12-06T18:25:06.101Z",
+          "decision": "modify"
+        }
+      ],
+      "final": {
+        "codes": [
+          "GAP",
+          "INT"
+        ],
+        "span": {
+          "quote": "I took the silence to mean the question was too hard.",
+          "start": 0,
+          "end": 53,
+          "language": "en"
+        },
+        "memo": "Developer test: retain the inference caveat and also code the stated interpretation.",
+        "at": "2026-12-06T18:25:06.101Z",
+        "decision": "modify"
+      }
+    }
+  ],
+  "events": [
+    {
+      "sequence": 1,
+      "time": "2026-12-06T18:25:05.956Z",
+      "type": "evidence_highlighted",
+      "segment": "D01.02",
+      "language": "en",
+      "start": 0,
+      "end": 53
+    },
+    {
+      "sequence": 2,
+      "time": "2026-12-06T18:25:06.002Z",
+      "type": "initial_filed",
+      "record": "c90be109-7f0a-4a68-958e-72a72eb48670",
+      "mode": "human-first",
+      "segment": "D01.02",
+      "exposed": false
+    },
+    {
+      "sequence": 3,
+      "time": "2026-12-06T18:25:06.034Z",
+      "type": "suggestion_revealed",
+      "record": "c90be109-7f0a-4a68-958e-72a72eb48670",
+      "run": "SM2-D01.02"
+    },
+    {
+      "sequence": 4,
+      "time": "2026-12-06T18:25:06.102Z",
+      "type": "review_filed",
+      "record": "c90be109-7f0a-4a68-958e-72a72eb48670",
+      "decision": "modify",
+      "revision": 1
+    }
+  ]
+}

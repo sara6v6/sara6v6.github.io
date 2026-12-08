@@ -1,0 +1,23 @@
+00:00:00.000  Mark the words that report what happened.
+标出原文中 可观察到的课堂行为。
+
+00:00:04.595  File your own reading first.
+先保存你自己的判断。
+
+00:00:08.973  Reveal the recorded suggestion.
+查看模型建议实录。
+
+00:00:13.529  The quote gives an observation. The reason offers an explanation.
+引文记录的是观察。 模型理由提出了成因。
+
+00:00:19.144  Leave the question open. File a reason for your decision.
+将分歧暂时保留， 记录复核理由。
+
+00:00:23.707  Compare a developer’s first, model and reviewed readings.
+比较开发实录中的初判、 模型建议与终判。
+
+00:00:28.828  Check the intersection and union for each pair of readings.
+查看每组判读的 标签交集和并集。
+
+00:00:33.845  Preview the research export. Notebook text stays separate.
+预览研究导出。 个人笔记另行保存。

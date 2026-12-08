@@ -1,0 +1,29 @@
+00:00:00.000  One school broadcast connects three teaching topics.
+一次校园直播连接三个教学主题。
+
+00:00:06.002  Six design decisions organise the original Grade 7 unit.
+六个设计决策组织原七年级教学单元。
+
+00:00:13.081  Predict how the link will respond before running a formal test.
+先预测链路会如何响应，再执行正式测试。
+
+00:00:20.933  Test the constrained configuration and save it as trial A.
+测试受限配置，将其存为测试A。
+
+00:00:27.052  Change the video target only. Save the second tested result.
+仅改变视频目标码率。保存第二次测试结果。
+
+00:00:34.215  A different problem requires a probe. Does a stream reach the publisher?
+另一类问题需要检查信号。数据流到达发布端了吗？
+
+00:00:41.332  A task asks for a cognitive action. SOLO describes an answer’s structure.
+任务提出认知要求。SOLO描述回答的组织结构。
+
+00:00:48.430  Freeze a design before reviewing its project criteria.
+评阅项目细项之前，先冻结被评方案。
+
+00:00:55.529  Four intact classes supplied the historical classroom setting.
+四个自然班构成了历史课堂研究的场域。
+
+00:01:02.563  Download the session to recompute its recorded tests independently.
+下载会话记录，独立复算其中的测试。

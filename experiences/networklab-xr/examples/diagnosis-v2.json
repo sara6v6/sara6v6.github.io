@@ -1,0 +1,1219 @@
+{
+  "schema_version": 2,
+  "app_version": "2.0.0",
+  "simulation_version": "broadcast-1",
+  "id": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+  "source": "developer_test",
+  "condition": "direct",
+  "set": "A",
+  "mode": "research",
+  "input": "mouse",
+  "device": "desktop",
+  "assignment": "operator-selected",
+  "started_at": "2026-12-07T16:52:54.073Z",
+  "status": "ended",
+  "attempts": [
+    {
+      "id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "set": "A",
+      "policy": "independent",
+      "predictions": [
+        {
+          "id": "443d9104-26cb-46c7-94d0-6f1cdd08e394",
+          "replaces": null,
+          "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+          "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+          "text": "I expect the missing transport link to interrupt the receiver.",
+          "prior_tests": [],
+          "exposures": [],
+          "timing": "pre_test"
+        },
+        {
+          "id": "2f0aa34d-dae9-4a8d-b1af-dbc817c06256",
+          "replaces": null,
+          "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+          "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+          "text": "The current format plays back, as the test already showed.",
+          "prior_tests": [
+            "8c24bc26-564e-44bb-95ad-4eca7bca3d68"
+          ],
+          "exposures": [
+            "1e02a652-abfb-479c-92fb-deef7be5063d",
+            "9d9c103e-e267-48b0-8ffe-f9d2e90ef4c3"
+          ],
+          "timing": "retrospective"
+        }
+      ],
+      "explanations": [
+        {
+          "id": "4ef893f7-dc02-400f-adbc-db8fed503d51",
+          "replaces": null,
+          "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+          "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/1",
+          "text": "Router ingress was present. Reconnecting the uplink restored playback.",
+          "prior_tests": [
+            "87d098d6-50bc-4182-bd83-e8eca82bd552"
+          ],
+          "exposures": [
+            "8a094e3f-ec88-4f16-b93b-52c26afd6b2b",
+            "1a67ed08-ebfb-43c4-87e6-afee30f4f23d",
+            "9fad29fd-cc9b-4886-9c6a-1b90ec3e11a5"
+          ],
+          "timing": "retrospective",
+          "test_id": "87d098d6-50bc-4182-bd83-e8eca82bd552"
+        },
+        {
+          "id": "6fe09243-a3dc-4e1f-8c89-d5e2296c79cb",
+          "replaces": null,
+          "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+          "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+          "text": "The receiver reported AVC at input and HEVC at its decoder. Matching them restored playback.",
+          "prior_tests": [
+            "8c24bc26-564e-44bb-95ad-4eca7bca3d68"
+          ],
+          "exposures": [
+            "1e02a652-abfb-479c-92fb-deef7be5063d",
+            "9d9c103e-e267-48b0-8ffe-f9d2e90ef4c3"
+          ],
+          "timing": "retrospective",
+          "test_id": "8c24bc26-564e-44bb-95ad-4eca7bca3d68"
+        }
+      ],
+      "exposures": [
+        {
+          "id": "8a094e3f-ec88-4f16-b93b-52c26afd6b2b",
+          "stage": 0,
+          "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+          "kind": "focus",
+          "value": "srv"
+        },
+        {
+          "id": "1a67ed08-ebfb-43c4-87e6-afee30f4f23d",
+          "stage": 0,
+          "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+          "kind": "checkpoint",
+          "value": "rt"
+        },
+        {
+          "id": "9fad29fd-cc9b-4886-9c6a-1b90ec3e11a5",
+          "stage": 0,
+          "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+          "kind": "focus",
+          "value": ""
+        },
+        {
+          "id": "1e02a652-abfb-479c-92fb-deef7be5063d",
+          "stage": 1,
+          "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/0",
+          "kind": "checkpoint",
+          "value": "rx"
+        },
+        {
+          "id": "9d9c103e-e267-48b0-8ffe-f9d2e90ef4c3",
+          "stage": 1,
+          "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/0",
+          "kind": "configuration",
+          "value": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/0"
+        }
+      ],
+      "stage": 1,
+      "status": "completed",
+      "prediction": "The current format plays back, as the test already showed.",
+      "explanation": "The receiver reported AVC at input and HEVC at its decoder. Matching them restored playback.",
+      "readings": [
+        {
+          "device": "rt",
+          "active": true,
+          "detail": "Router ingress present",
+          "headroom": 1.5591999999999997,
+          "revision": 0,
+          "stage": 0
+        },
+        {
+          "device": "rx",
+          "active": false,
+          "detail": "Incoming AVC / decoder HEVC",
+          "headroom": null,
+          "revision": 0,
+          "stage": 1
+        }
+      ],
+      "tests": [
+        {
+          "id": "87d098d6-50bc-4182-bd83-e8eca82bd552",
+          "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+          "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/1",
+          "settings_key": "[[[\"audio\",\"enc-audio\"],[\"lan\",\"sw-lan\"],[\"stream\",\"rx-stream\"],[\"trunk\",\"rt-trunk\"],[\"video\",\"enc-video\"],[\"wan\",\"srv-wan\"]],\"AVC\",\"AVC\",5,0.128,8,0.9]",
+          "prediction_id": null,
+          "state": {
+            "links": {
+              "video": "enc-video",
+              "audio": "enc-audio",
+              "lan": "sw-lan",
+              "trunk": "rt-trunk",
+              "stream": "rx-stream",
+              "wan": "srv-wan"
+            },
+            "codec": "AVC",
+            "decoder": "AVC",
+            "video": 5,
+            "audio": 0.128,
+            "nominal": 8,
+            "factor": 0.9,
+            "revision": 1
+          },
+          "stage": 0,
+          "revision": 1,
+          "playback": true,
+          "video": 5,
+          "headroom": 1.5591999999999997,
+          "platform": true
+        },
+        {
+          "id": "8c24bc26-564e-44bb-95ad-4eca7bca3d68",
+          "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+          "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+          "settings_key": "[[[\"audio\",\"enc-audio\"],[\"lan\",\"sw-lan\"],[\"stream\",\"rx-stream\"],[\"trunk\",\"rt-trunk\"],[\"video\",\"enc-video\"],[\"wan\",\"srv-wan\"]],\"AVC\",\"AVC\",5,0.128,8,0.9]",
+          "prediction_id": null,
+          "state": {
+            "links": {
+              "video": "enc-video",
+              "audio": "enc-audio",
+              "lan": "sw-lan",
+              "trunk": "rt-trunk",
+              "wan": "srv-wan",
+              "stream": "rx-stream"
+            },
+            "codec": "AVC",
+            "decoder": "AVC",
+            "video": 5,
+            "audio": 0.128,
+            "nominal": 8,
+            "factor": 0.9,
+            "revision": 1
+          },
+          "stage": 1,
+          "revision": 1,
+          "playback": true,
+          "video": 5,
+          "headroom": 1.5591999999999997,
+          "platform": true
+        }
+      ],
+      "cases": [
+        {
+          "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+          "test_id": "87d098d6-50bc-4182-bd83-e8eca82bd552",
+          "operational_success": true,
+          "inspected": [
+            "rt"
+          ],
+          "exposure_ids": [
+            "8a094e3f-ec88-4f16-b93b-52c26afd6b2b",
+            "1a67ed08-ebfb-43c4-87e6-afee30f4f23d",
+            "9fad29fd-cc9b-4886-9c6a-1b90ec3e11a5"
+          ],
+          "explanation_id": "4ef893f7-dc02-400f-adbc-db8fed503d51",
+          "review": "awaiting_human_review",
+          "comparison": null,
+          "stage": 0,
+          "prediction": "I expect the missing transport link to interrupt the receiver.",
+          "explanation": "Router ingress was present. Reconnecting the uplink restored playback."
+        },
+        {
+          "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+          "test_id": "8c24bc26-564e-44bb-95ad-4eca7bca3d68",
+          "operational_success": true,
+          "inspected": [
+            "rx"
+          ],
+          "exposure_ids": [
+            "1e02a652-abfb-479c-92fb-deef7be5063d",
+            "9d9c103e-e267-48b0-8ffe-f9d2e90ef4c3"
+          ],
+          "explanation_id": "6fe09243-a3dc-4e1f-8c89-d5e2296c79cb",
+          "review": "awaiting_human_review",
+          "comparison": null,
+          "stage": 1,
+          "prediction": "The current format plays back, as the test already showed.",
+          "explanation": "The receiver reported AVC at input and HEVC at its decoder. Matching them restored playback."
+        }
+      ],
+      "hints": 0,
+      "state": {
+        "links": {
+          "video": "enc-video",
+          "audio": "enc-audio",
+          "lan": "sw-lan",
+          "trunk": "rt-trunk",
+          "wan": "srv-wan",
+          "stream": "rx-stream"
+        },
+        "codec": "AVC",
+        "decoder": "AVC",
+        "video": 5,
+        "audio": 0.128,
+        "nominal": 8,
+        "factor": 0.9,
+        "revision": 1
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "c6667a0c-149c-4e9b-bb1e-f505a36b63e8",
+      "seq": 1,
+      "time_ms": 0,
+      "visible_ms": 0,
+      "timestamp": "2026-12-07T16:52:54.074Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+      "type": "session_started",
+      "detail": {}
+    },
+    {
+      "id": "87af0ddf-b9cf-4a04-9e98-c038ec482df6",
+      "seq": 2,
+      "time_ms": 0,
+      "visible_ms": 0,
+      "timestamp": "2026-12-07T16:52:54.074Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+      "type": "task_started",
+      "detail": {
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        }
+      }
+    },
+    {
+      "id": "3d4d8131-0950-4d4d-a23f-d11f6de504b9",
+      "seq": 3,
+      "time_ms": 60,
+      "visible_ms": 60,
+      "timestamp": "2026-12-07T16:52:54.134Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+      "type": "baseline_submitted",
+      "detail": {}
+    },
+    {
+      "id": "c2e71813-063d-4e4a-afa4-cdbda304b809",
+      "seq": 4,
+      "time_ms": 595,
+      "visible_ms": 595,
+      "timestamp": "2026-12-07T16:52:54.668Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+      "type": "hypothesis_recorded",
+      "detail": {
+        "id": "443d9104-26cb-46c7-94d0-6f1cdd08e394",
+        "replaces": null,
+        "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+        "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+        "text": "I expect the missing transport link to interrupt the receiver.",
+        "prior_tests": [],
+        "exposures": [],
+        "timing": "pre_test"
+      }
+    },
+    {
+      "id": "8c086982-f3a2-49a0-b976-10512505a98f",
+      "seq": 5,
+      "time_ms": 600,
+      "visible_ms": 600,
+      "timestamp": "2026-12-07T16:52:54.674Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+      "type": "information_opened",
+      "detail": {
+        "id": "8a094e3f-ec88-4f16-b93b-52c26afd6b2b",
+        "stage": 0,
+        "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+        "kind": "focus",
+        "value": "srv"
+      }
+    },
+    {
+      "id": "bcd2ccf5-c3b1-4a0e-8c3a-b9d5d937d411",
+      "seq": 6,
+      "time_ms": 1456,
+      "visible_ms": 1456,
+      "timestamp": "2026-12-07T16:52:55.529Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+      "type": "information_opened",
+      "detail": {
+        "id": "1a67ed08-ebfb-43c4-87e6-afee30f4f23d",
+        "stage": 0,
+        "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+        "kind": "checkpoint",
+        "value": "rt"
+      }
+    },
+    {
+      "id": "f3e23e50-5103-4b2e-ba3a-1a39cc7db0d7",
+      "seq": 7,
+      "time_ms": 1456,
+      "visible_ms": 1456,
+      "timestamp": "2026-12-07T16:52:55.529Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+      "type": "signal_checkpoint_inspected",
+      "detail": {
+        "device": "rt",
+        "active": true,
+        "detail": "Router ingress present",
+        "headroom": 1.5591999999999997,
+        "revision": 0,
+        "stage": 0
+      }
+    },
+    {
+      "id": "8514658c-fc12-46ae-a25d-5e0bdf86cdb9",
+      "seq": 8,
+      "time_ms": 1950,
+      "visible_ms": 1950,
+      "timestamp": "2026-12-07T16:52:56.023Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+      "type": "information_opened",
+      "detail": {
+        "id": "9fad29fd-cc9b-4886-9c6a-1b90ec3e11a5",
+        "stage": 0,
+        "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+        "kind": "focus",
+        "value": ""
+      }
+    },
+    {
+      "id": "eb2e9d22-44c6-4138-91b3-a64d0286f127",
+      "seq": 9,
+      "time_ms": 2577,
+      "visible_ms": 2577,
+      "timestamp": "2026-12-07T16:52:56.651Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+      "type": "grab_started",
+      "detail": {
+        "cable": "wan",
+        "source": "desktop-drag-object"
+      }
+    },
+    {
+      "id": "ff96d223-4a45-4156-937e-a1cf8d45f11b",
+      "seq": 10,
+      "time_ms": 3698,
+      "visible_ms": 3698,
+      "timestamp": "2026-12-07T16:52:57.771Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+      "type": "snap_candidate_entered",
+      "detail": {
+        "target": "srv-wan"
+      }
+    },
+    {
+      "id": "a32f4491-78e3-42dd-9441-a28f0d41ddc9",
+      "seq": 11,
+      "time_ms": 4277,
+      "visible_ms": 4277,
+      "timestamp": "2026-12-07T16:52:58.350Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+      "type": "grab_released",
+      "detail": {
+        "cable": "wan",
+        "cancel": false,
+        "distance_m": 1.7629094180608965e-7,
+        "angle_rad": 0
+      }
+    },
+    {
+      "id": "1a3a2601-1809-47d1-a694-d44dfa66e65e",
+      "seq": 12,
+      "time_ms": 4277,
+      "visible_ms": 4277,
+      "timestamp": "2026-12-07T16:52:58.350Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/0",
+      "type": "connection_attempted",
+      "detail": {
+        "kind": "connect",
+        "id": "wan",
+        "target": "srv-wan"
+      }
+    },
+    {
+      "id": "5b4af8d3-3207-4563-b215-588a9a39a012",
+      "seq": 13,
+      "time_ms": 4277,
+      "visible_ms": 4277,
+      "timestamp": "2026-12-07T16:52:58.350Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/1",
+      "type": "connection_created",
+      "detail": {
+        "kind": "connect",
+        "id": "wan",
+        "target": "srv-wan",
+        "before": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        },
+        "after": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream",
+            "wan": "srv-wan"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "b1553b54-1f7a-475f-b0e4-2936ac40c7ad",
+      "seq": 14,
+      "time_ms": 4378,
+      "visible_ms": 4378,
+      "timestamp": "2026-12-07T16:52:58.451Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/1",
+      "type": "system_tested",
+      "detail": {
+        "id": "87d098d6-50bc-4182-bd83-e8eca82bd552",
+        "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+        "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/1",
+        "settings_key": "[[[\"audio\",\"enc-audio\"],[\"lan\",\"sw-lan\"],[\"stream\",\"rx-stream\"],[\"trunk\",\"rt-trunk\"],[\"video\",\"enc-video\"],[\"wan\",\"srv-wan\"]],\"AVC\",\"AVC\",5,0.128,8,0.9]",
+        "prediction_id": null,
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream",
+            "wan": "srv-wan"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        },
+        "stage": 0,
+        "revision": 1,
+        "playback": true,
+        "video": 5,
+        "headroom": 1.5591999999999997,
+        "platform": true
+      }
+    },
+    {
+      "id": "6aaf3361-be58-4a70-b1ce-5211da3012f9",
+      "seq": 15,
+      "time_ms": 6785,
+      "visible_ms": 6785,
+      "timestamp": "2026-12-07T16:53:00.859Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 0,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/1",
+      "type": "explanation_submitted",
+      "detail": {
+        "id": "4ef893f7-dc02-400f-adbc-db8fed503d51",
+        "replaces": null,
+        "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0",
+        "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/0/1",
+        "text": "Router ingress was present. Reconnecting the uplink restored playback.",
+        "prior_tests": [
+          "87d098d6-50bc-4182-bd83-e8eca82bd552"
+        ],
+        "exposures": [
+          "8a094e3f-ec88-4f16-b93b-52c26afd6b2b",
+          "1a67ed08-ebfb-43c4-87e6-afee30f4f23d",
+          "9fad29fd-cc9b-4886-9c6a-1b90ec3e11a5"
+        ],
+        "timing": "retrospective",
+        "test_id": "87d098d6-50bc-4182-bd83-e8eca82bd552"
+      }
+    },
+    {
+      "id": "ef325d1d-0475-4638-9bdf-a3dd1cf592c9",
+      "seq": 16,
+      "time_ms": 6786,
+      "visible_ms": 6786,
+      "timestamp": "2026-12-07T16:53:00.859Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 1,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/0",
+      "type": "fault_presented",
+      "detail": {
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "HEVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        }
+      }
+    },
+    {
+      "id": "b2e4400c-8ec4-4942-b8b3-0dd229473389",
+      "seq": 17,
+      "time_ms": 6840,
+      "visible_ms": 6840,
+      "timestamp": "2026-12-07T16:53:00.913Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 1,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/0",
+      "type": "information_opened",
+      "detail": {
+        "id": "1e02a652-abfb-479c-92fb-deef7be5063d",
+        "stage": 1,
+        "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/0",
+        "kind": "checkpoint",
+        "value": "rx"
+      }
+    },
+    {
+      "id": "8eaa194b-302a-434e-b7fb-b8c3ba606f7f",
+      "seq": 18,
+      "time_ms": 6840,
+      "visible_ms": 6840,
+      "timestamp": "2026-12-07T16:53:00.913Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 1,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/0",
+      "type": "signal_checkpoint_inspected",
+      "detail": {
+        "device": "rx",
+        "active": false,
+        "detail": "Incoming AVC / decoder HEVC",
+        "headroom": null,
+        "revision": 0,
+        "stage": 1
+      }
+    },
+    {
+      "id": "dfb7ba58-a241-4bea-99bf-e1444b0d5749",
+      "seq": 19,
+      "time_ms": 6969,
+      "visible_ms": 6969,
+      "timestamp": "2026-12-07T16:53:01.042Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 1,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/0",
+      "type": "information_opened",
+      "detail": {
+        "id": "9d9c103e-e267-48b0-8ffe-f9d2e90ef4c3",
+        "stage": 1,
+        "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/0",
+        "kind": "configuration",
+        "value": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/0"
+      }
+    },
+    {
+      "id": "b7157237-9030-47ec-8e7d-782779e06689",
+      "seq": 20,
+      "time_ms": 7022,
+      "visible_ms": 7022,
+      "timestamp": "2026-12-07T16:53:01.095Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 1,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+      "type": "configuration_changed",
+      "detail": {
+        "kind": "decoder",
+        "value": "AVC",
+        "before": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "HEVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        },
+        "after": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "9d0be6d4-a71a-4340-aa06-9b54dbb44992",
+      "seq": 21,
+      "time_ms": 7144,
+      "visible_ms": 7144,
+      "timestamp": "2026-12-07T16:53:01.218Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 1,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+      "type": "system_tested",
+      "detail": {
+        "id": "8c24bc26-564e-44bb-95ad-4eca7bca3d68",
+        "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+        "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+        "settings_key": "[[[\"audio\",\"enc-audio\"],[\"lan\",\"sw-lan\"],[\"stream\",\"rx-stream\"],[\"trunk\",\"rt-trunk\"],[\"video\",\"enc-video\"],[\"wan\",\"srv-wan\"]],\"AVC\",\"AVC\",5,0.128,8,0.9]",
+        "prediction_id": null,
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        },
+        "stage": 1,
+        "revision": 1,
+        "playback": true,
+        "video": 5,
+        "headroom": 1.5591999999999997,
+        "platform": true
+      }
+    },
+    {
+      "id": "c3b982b8-a983-452c-b92b-77072fb421a4",
+      "seq": 22,
+      "time_ms": 7236,
+      "visible_ms": 7236,
+      "timestamp": "2026-12-07T16:53:01.309Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 1,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+      "type": "hypothesis_recorded",
+      "detail": {
+        "id": "2f0aa34d-dae9-4a8d-b1af-dbc817c06256",
+        "replaces": null,
+        "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+        "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+        "text": "The current format plays back, as the test already showed.",
+        "prior_tests": [
+          "8c24bc26-564e-44bb-95ad-4eca7bca3d68"
+        ],
+        "exposures": [
+          "1e02a652-abfb-479c-92fb-deef7be5063d",
+          "9d9c103e-e267-48b0-8ffe-f9d2e90ef4c3"
+        ],
+        "timing": "retrospective"
+      }
+    },
+    {
+      "id": "2aac2adc-e612-4cf9-abb7-01221109cdaa",
+      "seq": 23,
+      "time_ms": 7325,
+      "visible_ms": 7325,
+      "timestamp": "2026-12-07T16:53:01.398Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 1,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+      "type": "explanation_submitted",
+      "detail": {
+        "id": "6fe09243-a3dc-4e1f-8c89-d5e2296c79cb",
+        "replaces": null,
+        "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+        "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+        "text": "The receiver reported AVC at input and HEVC at its decoder. Matching them restored playback.",
+        "prior_tests": [
+          "8c24bc26-564e-44bb-95ad-4eca7bca3d68"
+        ],
+        "exposures": [
+          "1e02a652-abfb-479c-92fb-deef7be5063d",
+          "9d9c103e-e267-48b0-8ffe-f9d2e90ef4c3"
+        ],
+        "timing": "retrospective",
+        "test_id": "8c24bc26-564e-44bb-95ad-4eca7bca3d68"
+      }
+    },
+    {
+      "id": "df2b35e8-74bd-4425-bb2c-8103049bb030",
+      "seq": 24,
+      "time_ms": 7325,
+      "visible_ms": 7325,
+      "timestamp": "2026-12-07T16:53:01.398Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 1,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+      "type": "task_completed",
+      "detail": {
+        "state": {
+          "links": {
+            "video": "enc-video",
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "wan": "srv-wan",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "55b39f7e-61db-4ffe-957a-12dbee54487a",
+      "seq": 25,
+      "time_ms": 7538,
+      "visible_ms": 7538,
+      "timestamp": "2026-12-07T16:53:01.612Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 1,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+      "type": "post_submitted",
+      "detail": {}
+    },
+    {
+      "id": "346a0614-7e12-4fb1-91e3-4059b870edd6",
+      "seq": 26,
+      "time_ms": 7538,
+      "visible_ms": 7538,
+      "timestamp": "2026-12-07T16:53:01.612Z",
+      "session": "12bb90f0-c9e5-4938-afc1-7201831ad096",
+      "condition": "direct",
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "task": "diagnose",
+      "stage": 1,
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "source": "developer_test",
+      "scenario_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1",
+      "config_id": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5/1/1",
+      "type": "session_ended",
+      "detail": {}
+    }
+  ],
+  "poses": [
+    {
+      "time_ms": 2658,
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "stage": 0,
+      "source": "desktop-drag-object",
+      "id": "wan",
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "xyz": [
+        0.9258,
+        0.813,
+        0.625
+      ],
+      "segment": 9
+    },
+    {
+      "time_ms": 2760,
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "stage": 0,
+      "source": "desktop-drag-object",
+      "id": "wan",
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "xyz": [
+        0.9678,
+        0.8622,
+        0.625
+      ],
+      "segment": 9
+    },
+    {
+      "time_ms": 2874,
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "stage": 0,
+      "source": "desktop-drag-object",
+      "id": "wan",
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "xyz": [
+        1.0097,
+        0.9081,
+        0.625
+      ],
+      "segment": 9
+    },
+    {
+      "time_ms": 2979,
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "stage": 0,
+      "source": "desktop-drag-object",
+      "id": "wan",
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "xyz": [
+        1.0515,
+        0.9497,
+        0.625
+      ],
+      "segment": 9
+    },
+    {
+      "time_ms": 3182,
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "stage": 0,
+      "source": "desktop-drag-object",
+      "id": "wan",
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "xyz": [
+        1.1357,
+        1.0161,
+        0.625
+      ],
+      "segment": 9
+    },
+    {
+      "time_ms": 3287,
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "stage": 0,
+      "source": "desktop-drag-object",
+      "id": "wan",
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "xyz": [
+        1.1782,
+        1.04,
+        0.625
+      ],
+      "segment": 9
+    },
+    {
+      "time_ms": 3476,
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "stage": 0,
+      "source": "desktop-drag-object",
+      "id": "wan",
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "xyz": [
+        1.2641,
+        1.0682,
+        0.625
+      ],
+      "segment": 9
+    },
+    {
+      "time_ms": 3590,
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "stage": 0,
+      "source": "desktop-drag-object",
+      "id": "wan",
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "xyz": [
+        1.3077,
+        1.0734,
+        0.625
+      ],
+      "segment": 9
+    },
+    {
+      "time_ms": 3698,
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "stage": 0,
+      "source": "desktop-drag-object",
+      "id": "wan",
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "xyz": [
+        1.3516,
+        1.0735,
+        0.625
+      ],
+      "segment": 9
+    },
+    {
+      "time_ms": 3875,
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "stage": 0,
+      "source": "desktop-drag-object",
+      "id": "wan",
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "xyz": [
+        1.3959,
+        1.0697,
+        0.625
+      ],
+      "segment": 9
+    },
+    {
+      "time_ms": 4035,
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "stage": 0,
+      "source": "desktop-drag-object",
+      "id": "wan",
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "xyz": [
+        1.4404,
+        1.0631,
+        0.625
+      ],
+      "segment": 9
+    },
+    {
+      "time_ms": 4184,
+      "attempt": "44a9d1eb-679d-47d4-9381-7603a3bcd4b5",
+      "stage": 0,
+      "source": "desktop-drag-object",
+      "id": "wan",
+      "display_segment": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "xyz": [
+        1.485,
+        1.055,
+        0.625
+      ],
+      "segment": 9
+    }
+  ],
+  "pre": {
+    "response": "Inspect ingress."
+  },
+  "post": {
+    "presence": null,
+    "effort": null,
+    "transfer": "Inspect the receiver input and compare its negotiated format.",
+    "agency": "4"
+  },
+  "clock": 7538.399999976158,
+  "visible": 7538.399999976158,
+  "segments": [
+    {
+      "id": "2f02fcc4-3ec6-42cc-b363-479acfaee05f",
+      "display": "desktop",
+      "input": "mouse",
+      "start_seq": 1
+    }
+  ]
+}

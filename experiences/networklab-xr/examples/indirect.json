@@ -1,0 +1,597 @@
+{
+  "schema_version": 1,
+  "app_version": "1.0.0",
+  "simulation_version": "broadcast-1",
+  "id": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+  "source": "developer_test",
+  "condition": "indirect",
+  "set": "A",
+  "mode": "guided",
+  "input": "mouse",
+  "device": "desktop",
+  "assignment": "operator-selected",
+  "started_at": "2026-12-07T13:38:23.307Z",
+  "status": "ended",
+  "attempts": [
+    {
+      "id": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "set": "A",
+      "stage": 0,
+      "status": "completed",
+      "prediction": "A capture input and a transport link are open.",
+      "explanation": "Capture returned at the encoder and platform ingress returned after the uplink was seated.",
+      "readings": [
+        {
+          "device": "enc",
+          "active": false,
+          "detail": "Missing capture input",
+          "headroom": null,
+          "revision": 0,
+          "stage": 0
+        }
+      ],
+      "tests": [
+        {
+          "stage": 0,
+          "revision": 2,
+          "playback": true,
+          "video": 5,
+          "headroom": 1.5591999999999997,
+          "platform": true
+        }
+      ],
+      "cases": [
+        {
+          "stage": 0,
+          "prediction": "A capture input and a transport link are open.",
+          "explanation": "Capture returned at the encoder and platform ingress returned after the uplink was seated."
+        }
+      ],
+      "hints": 0,
+      "state": {
+        "links": {
+          "audio": "enc-audio",
+          "lan": "sw-lan",
+          "trunk": "rt-trunk",
+          "stream": "rx-stream",
+          "video": "enc-video",
+          "wan": "srv-wan"
+        },
+        "codec": "AVC",
+        "decoder": "AVC",
+        "video": 5,
+        "audio": 0.128,
+        "nominal": 8,
+        "factor": 0.9,
+        "revision": 2
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "743f6418-495b-4140-923c-195dc5be343e",
+      "seq": 1,
+      "time_ms": 0,
+      "visible_ms": 0,
+      "timestamp": "2026-12-07T13:38:23.308Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "session_started",
+      "detail": {}
+    },
+    {
+      "id": "f4d1752b-8f04-4327-b061-ff0f3a0e0d00",
+      "seq": 2,
+      "time_ms": 0,
+      "visible_ms": 0,
+      "timestamp": "2026-12-07T13:38:23.308Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "task_started",
+      "detail": {
+        "state": {
+          "links": {
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        }
+      }
+    },
+    {
+      "id": "34c7d534-1ce2-4680-b5e8-9089cc08c72d",
+      "seq": 3,
+      "time_ms": 67,
+      "visible_ms": 67,
+      "timestamp": "2026-12-07T13:38:23.374Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "hypothesis_recorded",
+      "detail": {
+        "text": "A capture input and a transport link are open."
+      }
+    },
+    {
+      "id": "a18932ec-b5d4-4dc4-aab4-fc3ac1227e1f",
+      "seq": 4,
+      "time_ms": 139,
+      "visible_ms": 139,
+      "timestamp": "2026-12-07T13:38:23.447Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "signal_checkpoint_inspected",
+      "detail": {
+        "device": "enc",
+        "active": false,
+        "detail": "Missing capture input",
+        "headroom": null,
+        "revision": 0,
+        "stage": 0
+      }
+    },
+    {
+      "id": "f4ace4c3-e3fb-40a1-a546-079c1aa5e314",
+      "seq": 5,
+      "time_ms": 147,
+      "visible_ms": 147,
+      "timestamp": "2026-12-07T13:38:23.455Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "source_port_selected",
+      "detail": {
+        "id": "video"
+      }
+    },
+    {
+      "id": "0a1214d0-2b0f-47f4-abf1-fef58252f2c7",
+      "seq": 6,
+      "time_ms": 151,
+      "visible_ms": 151,
+      "timestamp": "2026-12-07T13:38:23.459Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "destination_port_selected",
+      "detail": {
+        "id": "enc-audio"
+      }
+    },
+    {
+      "id": "44a20145-5850-411b-8f58-502146d63052",
+      "seq": 7,
+      "time_ms": 216,
+      "visible_ms": 216,
+      "timestamp": "2026-12-07T13:38:23.523Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "connection_confirmed",
+      "detail": {
+        "id": "video",
+        "target": "enc-audio"
+      }
+    },
+    {
+      "id": "e1766f83-f7eb-4e36-bd34-b404bae9c0cf",
+      "seq": 8,
+      "time_ms": 216,
+      "visible_ms": 216,
+      "timestamp": "2026-12-07T13:38:23.523Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "connection_attempted",
+      "detail": {
+        "kind": "connect",
+        "id": "video",
+        "target": "enc-audio"
+      }
+    },
+    {
+      "id": "6be3cc57-ead4-4712-ae21-caab6aac8f02",
+      "seq": 9,
+      "time_ms": 216,
+      "visible_ms": 216,
+      "timestamp": "2026-12-07T13:38:23.523Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "connection_rejected",
+      "detail": {
+        "kind": "connect",
+        "id": "video",
+        "target": "enc-audio",
+        "reason": "Connector type mismatch"
+      }
+    },
+    {
+      "id": "3addb95e-ed98-45b7-b752-0fdabdc72713",
+      "seq": 10,
+      "time_ms": 223,
+      "visible_ms": 223,
+      "timestamp": "2026-12-07T13:38:23.530Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "source_port_selected",
+      "detail": {
+        "id": "video"
+      }
+    },
+    {
+      "id": "44cae7e3-b0b2-44f5-b408-7434da4ce029",
+      "seq": 11,
+      "time_ms": 226,
+      "visible_ms": 226,
+      "timestamp": "2026-12-07T13:38:23.534Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "destination_port_selected",
+      "detail": {
+        "id": "enc-video"
+      }
+    },
+    {
+      "id": "8c31afe9-3d0a-4369-8bdf-848eaa0c532f",
+      "seq": 12,
+      "time_ms": 295,
+      "visible_ms": 295,
+      "timestamp": "2026-12-07T13:38:23.602Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "connection_confirmed",
+      "detail": {
+        "id": "video",
+        "target": "enc-video"
+      }
+    },
+    {
+      "id": "aa3fec00-fb6a-43d6-82c3-f98557dbf418",
+      "seq": 13,
+      "time_ms": 295,
+      "visible_ms": 295,
+      "timestamp": "2026-12-07T13:38:23.602Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "connection_attempted",
+      "detail": {
+        "kind": "connect",
+        "id": "video",
+        "target": "enc-video"
+      }
+    },
+    {
+      "id": "a9debec8-2faa-44bf-a1fb-e7540551d796",
+      "seq": 14,
+      "time_ms": 295,
+      "visible_ms": 295,
+      "timestamp": "2026-12-07T13:38:23.602Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "connection_created",
+      "detail": {
+        "kind": "connect",
+        "id": "video",
+        "target": "enc-video",
+        "before": {
+          "links": {
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 0
+        },
+        "after": {
+          "links": {
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream",
+            "video": "enc-video"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        }
+      }
+    },
+    {
+      "id": "0bbaead9-5577-4754-ab43-413971ed4ac7",
+      "seq": 15,
+      "time_ms": 302,
+      "visible_ms": 302,
+      "timestamp": "2026-12-07T13:38:23.609Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "source_port_selected",
+      "detail": {
+        "id": "wan"
+      }
+    },
+    {
+      "id": "f5afbf94-ae66-467a-8a47-a943b512c3b6",
+      "seq": 16,
+      "time_ms": 305,
+      "visible_ms": 305,
+      "timestamp": "2026-12-07T13:38:23.612Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "destination_port_selected",
+      "detail": {
+        "id": "srv-wan"
+      }
+    },
+    {
+      "id": "bd3b5d8d-200c-4552-b0c9-b3b534238be8",
+      "seq": 17,
+      "time_ms": 396,
+      "visible_ms": 396,
+      "timestamp": "2026-12-07T13:38:23.704Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "connection_confirmed",
+      "detail": {
+        "id": "wan",
+        "target": "srv-wan"
+      }
+    },
+    {
+      "id": "3717c19f-3c26-4472-aae1-7921d71a839d",
+      "seq": 18,
+      "time_ms": 396,
+      "visible_ms": 396,
+      "timestamp": "2026-12-07T13:38:23.704Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "connection_attempted",
+      "detail": {
+        "kind": "connect",
+        "id": "wan",
+        "target": "srv-wan"
+      }
+    },
+    {
+      "id": "a37973a4-cf26-4ace-a486-9d8592e1ac5e",
+      "seq": 19,
+      "time_ms": 396,
+      "visible_ms": 396,
+      "timestamp": "2026-12-07T13:38:23.704Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "connection_created",
+      "detail": {
+        "kind": "connect",
+        "id": "wan",
+        "target": "srv-wan",
+        "before": {
+          "links": {
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream",
+            "video": "enc-video"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 1
+        },
+        "after": {
+          "links": {
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream",
+            "video": "enc-video",
+            "wan": "srv-wan"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 2
+        }
+      }
+    },
+    {
+      "id": "16059f63-34ff-4cad-b74f-1841c579fc85",
+      "seq": 20,
+      "time_ms": 438,
+      "visible_ms": 438,
+      "timestamp": "2026-12-07T13:38:23.746Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "system_tested",
+      "detail": {
+        "stage": 0,
+        "revision": 2,
+        "playback": true,
+        "video": 5,
+        "headroom": 1.5591999999999997,
+        "platform": true,
+        "state": {
+          "links": {
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream",
+            "video": "enc-video",
+            "wan": "srv-wan"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 2
+        }
+      }
+    },
+    {
+      "id": "7ee2d90c-36b7-4a76-b030-f845760d55e5",
+      "seq": 21,
+      "time_ms": 530,
+      "visible_ms": 530,
+      "timestamp": "2026-12-07T13:38:23.837Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "explanation_submitted",
+      "detail": {
+        "case": 0,
+        "text": "Capture returned at the encoder and platform ingress returned after the uplink was seated."
+      }
+    },
+    {
+      "id": "b96182b8-2cf3-4754-95df-bad343da78e1",
+      "seq": 22,
+      "time_ms": 530,
+      "visible_ms": 530,
+      "timestamp": "2026-12-07T13:38:23.837Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "task_completed",
+      "detail": {
+        "state": {
+          "links": {
+            "audio": "enc-audio",
+            "lan": "sw-lan",
+            "trunk": "rt-trunk",
+            "stream": "rx-stream",
+            "video": "enc-video",
+            "wan": "srv-wan"
+          },
+          "codec": "AVC",
+          "decoder": "AVC",
+          "video": 5,
+          "audio": 0.128,
+          "nominal": 8,
+          "factor": 0.9,
+          "revision": 2
+        }
+      }
+    },
+    {
+      "id": "ad75d018-028f-4803-8103-2f98dae1ce46",
+      "seq": 23,
+      "time_ms": 685,
+      "visible_ms": 685,
+      "timestamp": "2026-12-07T13:38:23.993Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "post_submitted",
+      "detail": {}
+    },
+    {
+      "id": "65549dc8-947c-46e4-bae0-e3aea3bf8a41",
+      "seq": 24,
+      "time_ms": 685,
+      "visible_ms": 685,
+      "timestamp": "2026-12-07T13:38:23.993Z",
+      "session": "a1c4d44d-cf75-4ddb-9a24-9f6a595bd89b",
+      "condition": "indirect",
+      "attempt": "d21ffb09-ac4d-434f-ae62-309de2f850f6",
+      "task": "build",
+      "stage": 0,
+      "type": "session_ended",
+      "detail": {}
+    }
+  ],
+  "poses": [],
+  "pre": null,
+  "post": {
+    "transfer": "Inspect decoder format.",
+    "agency": null
+  },
+  "clock": 894.1999999284744,
+  "visible": 894.1999999284744
+}

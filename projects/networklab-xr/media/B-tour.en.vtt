@@ -1,0 +1,70 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.333
+Inspect the acquisition hardware, switch representations and open the session record.
+
+2
+00:00:06.333 --> 00:00:12.000
+An independent diagnosis can start at the router. The operator reconnects the uplink and tests playback.
+
+3
+00:00:12.000 --> 00:00:16.434
+The receiver is dark. Follow the uplink from router output to platform input.
+
+4
+00:00:16.434 --> 00:00:21.212
+Carry the plug across the patch strip. Its position follows the held offset.
+
+5
+00:00:21.212 --> 00:00:24.672
+The socket ring marks a compatible target. Release issues the patch command.
+
+6
+00:00:24.672 --> 00:00:30.133
+One accepted link updates the topology and signal display. The receiver now plays the field feed.
+
+7
+00:00:30.133 --> 00:00:32.738
+The receiver is dark. Follow the uplink from router output to platform input.
+
+8
+00:00:32.738 --> 00:00:36.888
+Select the same uplink and the same platform input. The cable stays at rest.
+
+9
+00:00:36.888 --> 00:00:40.500
+Confirm the endpoint pair to submit the command.
+
+10
+00:00:40.500 --> 00:00:45.933
+One accepted link updates the topology and signal display. The receiver now plays the field feed.
+
+11
+00:00:45.933 --> 00:00:49.400
+Compare router margin across two saved tests. The explanation refers to the revised test.
+
+12
+00:00:49.400 --> 00:00:57.757
+Inspect a frozen developer run. Its rejected patch and accepted patch have separate event records.
+
+13
+00:00:57.757 --> 00:00:59.904
+The path connects measured plug positions within each grab. Exported JSON keeps the original events.
+
+14
+00:00:59.904 --> 00:01:03.733
+Independent Python checks reject altered records, including false test links and incorrect pose provenance.
+
+15
+00:01:03.733 --> 00:01:06.933
+The second developer route uses endpoint selection and confirmation.
+
+16
+00:01:06.933 --> 00:01:14.933
+Open the capacity record. Inspect the response timing, tested settings and selected changes.
+
+17
+00:01:14.933 --> 00:01:19.800
+An explanation retains its test reference. The mixed XR record also preserves three display segments.
+
